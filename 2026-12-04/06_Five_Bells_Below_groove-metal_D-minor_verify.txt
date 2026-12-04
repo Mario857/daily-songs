@@ -1,0 +1,200 @@
+== 06_Five_Bells_Below_groove-metal_D-minor.gp5
+   title "Five Bells Below"  tempo 112
+   bars 84; duration 3:00.0
+   time signatures: {'4/4': 84} -> all 4/4
+   markers: 1:Intro (bell motif, five bells); 5:Riff A (theme: 2+3 / 3+2 quintuplets); 13:Verse 1; 21:Chorus 1; 29:Riff A (quintuplets cross the barline); 33:Verse 2; 41:Chorus 2; 49:Breakdown (half-time, quarter-quintuplets); 57:Solo (quintuplet lead over the theme groove); 69:Chorus 3 (final); 77:Outro (motif on the bell, quintuplet chain over the barline); 83:Outro (final hit)
+
+[1] bar-sum check (tuplet durations included via tick length): OK - every bar in every track sums to 4/4 (3840 ticks) (84 bars x 6 tracks)
+
+[2] 5:4 tuplet beats found in file (track, base value, dotted) -> count:
+     ('Bass', 2, False) 6
+     ('Bass', 4, False) 27
+     ('Bass', 8, False) 24
+     ('Bass', 8, True) 1
+     ('Bass', 16, False) 873
+     ('Bell (synth)', 16, False) 50
+     ('Drums', 2, False) 4
+     ('Drums', 4, False) 27
+     ('Drums', 8, False) 17
+     ('Drums', 8, True) 109
+     ('Drums', 16, False) 1179
+     ('Lead Guitar', 4, False) 1
+     ('Lead Guitar', 8, False) 5
+     ('Lead Guitar', 8, True) 3
+     ('Lead Guitar', 16, False) 172
+     ('Rhythm Guitar', 2, False) 6
+     ('Rhythm Guitar', 4, False) 27
+     ('Rhythm Guitar', 8, False) 24
+     ('Rhythm Guitar', 8, True) 1
+     ('Rhythm Guitar', 16, False) 873
+     ('Vocal Melody', 2, False) 4
+     ('Vocal Melody', 4, False) 32
+     ('Vocal Melody', 16, False) 60
+
+   tracks: 1:Rhythm Guitar (prog 30), 2:Lead Guitar (prog 30), 3:Bass (prog 34), 4:Drums (prog 0, drums), 5:Vocal Melody (prog 53), 6:Bell (synth) (prog 14)
+
+[3] scale check (D natural minor: D E F G A Bb C): all pitched notes in key
+
+[4] half-step overlaps between pitched tracks:
+     ('Rhythm Guitar', 'Lead Guitar'): close-register bars []; compound (>= octave apart) bars [59, 60, 63, 64, 65, 66, 67, 68]
+     ('Rhythm Guitar', 'Vocal Melody'): close-register bars []; compound (>= octave apart) bars [21, 25, 41, 45, 69, 73]
+     ('Lead Guitar', 'Bass'): close-register bars []; compound (>= octave apart) bars [59, 63, 67]
+     ('Bass', 'Vocal Melody'): close-register bars []; compound (>= octave apart) bars [21, 25, 41, 45, 69, 73]
+
+[5] fret ranges:
+     Rhythm Guitar: frets 1-15; fast same-string jumps >7 frets: 0 []
+     Lead Guitar: frets 8-22; fast same-string jumps >7 frets: 0 []
+     Bass: frets 1-6; fast same-string jumps >7 frets: 0 []
+     Vocal Melody: frets 1-13; fast same-string jumps >7 frets: 0 []
+     Bell (synth): frets 10-18; fast same-string jumps >7 frets: 0 []
+
+[6] lyrics on track 5 Vocal Melody: syllables 208, sung notes 208, MATCH
+     text: Be-neath the har-bor old lights sleep Div-ers chase the gold through the deeps Five bells ring be-low me count the years Ev-ery toll a sto-ry told in tears Five bells be-low five bells be-low ring for the ones lost home five bells be-low Five bells be-low tide won't let go hear them call me down five bells be-low Fa-ther rang the bell through stormy nights Now the sea took him and the lights Five bells keep his prom-ise in the deep I will pull the rust-ed rope from sleep Five bells be-low five bells be-low ring for the ones lost home five bells be-low Five bells be-low tide won't let go hear them call me down five bells be-low Five bells Five bells Five bells Five bells down be-low cold tides go Hold on, let go Five bells call me home Five bells be-low five bells be-low ring for the ones lost home five bells be-low Five bells be-low tide won't let go hear them call me down five bells be-low Five bells ring be-low Five bells ring be-low Five bells    
+
+[4b] half-step overlap details (bar, trackA note, trackB note, interval in semitones):
+     bar 59  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 59  Rhythm Guitar: Bb2   Lead Guitar: A4   (23 semitones apart)
+     bar 59  Rhythm Guitar: Bb2   Lead Guitar: A4   (23 semitones apart)
+     bar 60  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 63  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 63  Rhythm Guitar: Bb2   Lead Guitar: A4   (23 semitones apart)
+     bar 64  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 64  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 65  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 65  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 66  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 67  Rhythm Guitar: Bb2   Lead Guitar: A4   (23 semitones apart)
+     bar 67  Rhythm Guitar: Bb2   Lead Guitar: A4   (23 semitones apart)
+     bar 68  Rhythm Guitar: A2   Lead Guitar: Bb4   (25 semitones apart)
+     bar 21  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 21  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 25  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 25  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 41  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 41  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 45  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 45  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 69  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 69  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 73  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 73  Rhythm Guitar: Bb2   Vocal Melody: A4   (23 semitones apart)
+     bar 59  Lead Guitar: A4   Bass: Bb1   (35 semitones apart)
+     bar 59  Lead Guitar: A4   Bass: Bb1   (35 semitones apart)
+     bar 63  Lead Guitar: A4   Bass: Bb1   (35 semitones apart)
+     bar 67  Lead Guitar: A4   Bass: Bb1   (35 semitones apart)
+     bar 67  Lead Guitar: A4   Bass: Bb1   (35 semitones apart)
+     bar 21  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 21  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 25  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 25  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 41  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 41  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 45  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 45  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 69  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 69  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 73  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+     bar 73  Bass: Bb1   Vocal Melody: A4   (35 semitones apart)
+
+[7] quintuplet attack positions (in 16th-quintuplet slots; 5 slots = 1 quarter-note beat, 20 slots = 1 bar):
+   bar 5:
+      Rhythm Guitar  0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Bass           0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Drums          0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+   bar 17:
+      Rhythm Guitar  0.00  1.00  3.00  4.00  | 0.00  | 0.00  1.00  2.00  4.00  | 2.00  4.00 
+      Bass           0.00  1.00  3.00  4.00  | 0.00  | 0.00  1.00  2.00  4.00  | 2.00  4.00 
+      Drums          0.00  1.00  3.00  4.00  | 0.00  | 0.00  1.00  2.00  4.00  | 0.00  2.00  4.00 
+      Vocal Melody   0.00  1.00  2.00  3.00  4.00  |   -   | 0.00  |   -  
+   bar 30:
+      Rhythm Guitar  0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  |   -   | 1.00  2.00  4.00 
+      Bass           0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  |   -   | 1.00  2.00  4.00 
+      Drums          0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  | 0.00  1.00  2.00  4.00 
+   bar 31:
+      Rhythm Guitar  0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Bass           0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Drums          0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+   bar 49:
+      Rhythm Guitar  0.00  | 3.00  |   -   |   -  
+      Bass           0.00  | 3.00  |   -   |   -  
+      Drums          0.00  | 0.00  3.00  | 0.00  | 0.00 
+      Vocal Melody   0.00  | 3.00  |   -   |   -  
+   bar 50:
+      Rhythm Guitar  0.00  |   -   | 2.00  |   -  
+      Bass           0.00  |   -   | 2.00  |   -  
+      Drums          0.00  | 0.00  | 0.00  2.00  | 0.00 
+      Vocal Melody   0.00  | 3.00  |   -   |   -  
+   bar 56:
+      Rhythm Guitar  0.00  4.00  | 3.00  |   -   | 1.00 
+      Bass           0.00  4.00  | 3.00  |   -   | 1.00 
+      Drums          0.00  4.00  | 0.00  3.00  | 0.00  | 0.00  1.00  2.00  3.00  4.00 
+      Vocal Melody   0.00  4.00  | 3.00  | 2.00  | 1.00 
+   bar 68:
+      Rhythm Guitar  0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Bass           0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00 
+      Drums          0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  3.00  4.00  | 0.00  1.00  2.00  3.00  4.00 
+      Lead Guitar    0.00  1.00  2.00  3.00  4.00  | 0.00  1.00  2.00  3.00  4.00  | 0.00  1.00  2.00  3.00  4.00  | 0.00  1.00  2.00  3.00 
+   bar 69:
+      Rhythm Guitar  0.00  | 0.00  | 0.00  | 0.00 
+      Bass           0.00  | 0.00  | 0.00  | 0.00 
+      Drums          0.00  | 0.00  | 0.00  | 0.00 
+      Lead Guitar    0.00  |   -   |   -   |   -  
+      Vocal Melody   0.00  | 0.00  2.50  | 0.00  |   -  
+   bar 81:
+      Rhythm Guitar  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+      Bass           1.00  2.00  4.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+      Drums          0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+      Vocal Melody   0.00  |   -   |   -   |   -  
+   bar 82:
+      Rhythm Guitar  0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+      Bass           0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+      Drums          0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  3.00  | 0.00  1.00  2.00  4.00  | 0.00  1.00  2.00  3.00 
+   bar 83:
+      Rhythm Guitar  0.00  |   -   |   -   |   -  
+      Bass           0.00  |   -   |   -   |   -  
+      Drums          0.00  |   -   |   -   |   -  
+      Vocal Melody   0.00  |   -   |   -   |   -  
+
+[8] lock: guitar attacks doubled by kick: 796/796; guitar attacks doubled by bass: 796/796; kick hits without a guitar attack: 2
+    snare positions (beat numbers, 1-based): {'2': 72, '21/5': 1, '23/5': 2, '3': 8, '4': 72}
+    hi-hat/ride positions (beat numbers): {'1': 82, '2': 82, '3': 82, '4': 82}
+
+[9] bass check: {'bass pc is a guitar-chord tone (on beat)': 273, 'bass pc is a guitar-chord tone (off beat)': 523}
+
+[10] barline-crossing quintuplet groups: attacks as bar:slot (slot in 16th-quintuplets, 0-19 per bar)
+   Riff A return (bars 30-31): 30:0, 30:1, 30:3, 30:4, 30:5, 30:6, 30:7, 30:9, 30:16, 30:17, 30:19, 31:0, 31:1, 31:3, 31:4, 31:5, 31:6, 31:7, 31:9, 31:10, 31:11, 31:13, 31:14, 31:15, 31:16, 31:17, 31:19
+      absolute quintuplet slots from bar 30: [0.0, 1.0, 3.0, 4.0, 5.0, 6.0, 7.0, 9.0, 16.0, 17.0, 19.0, 20.0, 21.0, 23.0, 24.0, 25.0, 26.0, 27.0, 29.0, 30.0, 31.0, 33.0, 34.0, 35.0, 36.0, 37.0, 39.0]
+      gaps between consecutive attacks (slots): [1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 7.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0]
+   Riff A return (bars 32-33): 32:0, 32:1, 32:3, 32:4, 32:5, 32:6, 32:7, 32:9, 32:16, 32:17, 32:19, 33:0, 33:1, 33:3, 33:4, 33:5, 33:10, 33:11, 33:12, 33:14, 33:17, 33:19
+      absolute quintuplet slots from bar 32: [0.0, 1.0, 3.0, 4.0, 5.0, 6.0, 7.0, 9.0, 16.0, 17.0, 19.0, 20.0, 21.0, 23.0, 24.0, 25.0, 30.0, 31.0, 32.0, 34.0, 37.0, 39.0]
+      gaps between consecutive attacks (slots): [1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 7.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 5.0, 1.0, 1.0, 2.0, 3.0, 2.0]
+   Chorus 2 -> breakdown (48-49): 48:0, 48:5, 48:16, 48:17, 48:18, 49:0, 49:8
+      absolute quintuplet slots from bar 48: [0.0, 5.0, 16.0, 17.0, 18.0, 20.0, 28.0]
+      gaps between consecutive attacks (slots): [5.0, 11.0, 1.0, 1.0, 2.0, 8.0]
+   Chorus 3 -> outro (76-77): 76:0, 76:5, 76:16, 76:17, 76:18, 77:0, 77:1, 77:3, 77:4, 77:5, 77:6, 77:7, 77:9, 77:10, 77:11, 77:13, 77:14, 77:15, 77:16, 77:17, 77:19
+      absolute quintuplet slots from bar 76: [0.0, 5.0, 16.0, 17.0, 18.0, 20.0, 21.0, 23.0, 24.0, 25.0, 26.0, 27.0, 29.0, 30.0, 31.0, 33.0, 34.0, 35.0, 36.0, 37.0, 39.0]
+      gaps between consecutive attacks (slots): [5.0, 11.0, 1.0, 1.0, 2.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0]
+   Outro chain (81-83): 81:1, 81:2, 81:4, 81:5, 81:6, 81:7, 81:8, 81:10, 81:11, 81:12, 81:14, 81:15, 81:16, 81:17, 81:18, 82:0, 82:1, 82:2, 82:3, 82:5, 82:6, 82:7, 82:8, 82:10, 82:11, 82:12, 82:14, 82:15, 82:16, 82:17, 82:18, 83:0
+      absolute quintuplet slots from bar 81: [1.0, 2.0, 4.0, 5.0, 6.0, 7.0, 8.0, 10.0, 11.0, 12.0, 14.0, 15.0, 16.0, 17.0, 18.0, 20.0, 21.0, 22.0, 23.0, 25.0, 26.0, 27.0, 28.0, 30.0, 31.0, 32.0, 34.0, 35.0, 36.0, 37.0, 38.0, 40.0]
+      gaps between consecutive attacks (slots): [1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 2.0, 1.0, 1.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0]
+
+[9b] bass within a 4th of lowest guitar note, grouped:
+
+[11] raw beat durations carrying Tuplet(5,4):
+     base 1/2  5:4  -> 1536 ticks  (8 quintuplet-16ths)   x20
+     base 1/4  5:4  -> 768 ticks  (4 quintuplet-16ths)   x114
+     base 1/8  5:4  -> 384 ticks  (2 quintuplet-16ths)   x70
+     base 1/8 dotted  5:4  -> 576 ticks  (3 quintuplet-16ths)   x114
+     base 1/16  5:4  -> 192 ticks  (1 quintuplet-16ths)   x3207
+
+[12] quarter-quintuplet grid (5:4 per bar, 768 ticks) in breakdown bars 49-56, rhythm guitar:
+     bar 49: positions in quarter-quintuplet units: ['0', '2']
+     bar 50: positions in quarter-quintuplet units: ['0', '3']
+     bar 51: positions in quarter-quintuplet units: ['0', '2']
+     bar 52: positions in quarter-quintuplet units: ['0', '3']
+     bar 53: positions in quarter-quintuplet units: ['0', '2']
+     bar 54: positions in quarter-quintuplet units: ['0', '3']
+     bar 55: positions in quarter-quintuplet units: ['0', '2', '3']
+     bar 56: positions in quarter-quintuplet units: ['0', '1', '2', '4']
+
+[13] drums: 26 distinct drum bars out of 84; longest run of identical drum bars: 7
