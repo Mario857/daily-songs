@@ -1,0 +1,100 @@
+== 07_Five_Suns_West_stoner-metal_G-minor.gp5
+   title "Five Suns West"  tempo 80
+   bars 60; duration 3:00.0
+   time signatures: {'4/4': 60} -> all 4/4
+   markers: 1:Intro (motif in eighth-quintuplets, chug preview); 5:Riff A (theme: rest-and-chug quintuplets 2+3 / 3+2); 13:Verse 1; 21:Chorus 1 (rolling quarter-quintuplets); 29:Verse 2; 37:Desert jam / psychedelic solo (wah lead over drone riff); 47:Doom (crushing slow, half-time, quarter-quintuplets); 55:Outro (final chorus, motif returns, let-ring)
+
+[1] bar-sum check (tuplet durations included via tick length): OK - every bar in every track sums to 4/4 (3840 ticks) (60 bars x 6 tracks)
+
+[2] 5:4 tuplet beats found in file (track, base value, dotted) -> count:
+     ('Bass', 2, False) 15
+     ('Bass', 4, False) 65
+     ('Bass', 8, False) 88
+     ('Bass', 8, True) 54
+     ('Bass', 16, False) 192
+     ('Drums', 2, False) 2
+     ('Drums', 4, False) 9
+     ('Drums', 8, False) 82
+     ('Drums', 8, True) 93
+     ('Drums', 16, False) 705
+     ('Lead Guitar (wah)', 2, False) 9
+     ('Lead Guitar (wah)', 4, False) 10
+     ('Lead Guitar (wah)', 8, False) 34
+     ('Lead Guitar (wah)', 8, True) 4
+     ('Lead Guitar (wah)', 16, False) 38
+     ('Organ (pad)', 8, False) 20
+     ('Organ (pad)', 16, False) 10
+     ('Rhythm Guitar', 2, False) 15
+     ('Rhythm Guitar', 4, False) 65
+     ('Rhythm Guitar', 8, False) 88
+     ('Rhythm Guitar', 8, True) 54
+     ('Rhythm Guitar', 16, False) 192
+     ('Vocal Melody', 2, False) 6
+     ('Vocal Melody', 4, False) 53
+     ('Vocal Melody', 8, False) 20
+     ('Vocal Melody', 8, True) 8
+     ('Vocal Melody', 16, False) 31
+
+   tracks: 1:Rhythm Guitar (prog 30), 2:Lead Guitar (wah) (prog 29), 3:Bass (prog 34), 4:Drums (prog 0, drums), 5:Vocal Melody (prog 53), 6:Organ (pad) (prog 18)
+
+[3] scale check (G natural minor: G A Bb C D Eb F): all pitched notes in key (excluding the blues b5)
+    blues b5 (Db) occurrences, intentional passing tone: {('Bass', 5, 'C#'): 1, ('Bass', 7, 'C#'): 1, ('Bass', 9, 'C#'): 1, ('Bass', 11, 'C#'): 1, ('Bass', 32, 'C#'): 1, ('Bass', 36, 'C#'): 1, ('Bass', 38, 'C#'): 1, ('Bass', 40, 'C#'): 1, ('Bass', 42, 'C#'): 1, ('Bass', 44, 'C#'): 1, ('Bass', 46, 'C#'): 1, ('Bass', 59, 'C#'): 1, ('Lead Guitar (wah)', 2, 'C#'): 1, ('Lead Guitar (wah)', 4, 'C#'): 1, ('Lead Guitar (wah)', 37, 'C#'): 1, ('Lead Guitar (wah)', 39, 'C#'): 1, ('Lead Guitar (wah)', 42, 'C#'): 1, ('Lead Guitar (wah)', 43, 'C#'): 1, ('Lead Guitar (wah)', 46, 'C#'): 1, ('Organ (pad)', 1, 'C#'): 1, ('Organ (pad)', 2, 'C#'): 1, ('Organ (pad)', 3, 'C#'): 1, ('Organ (pad)', 4, 'C#'): 1, ('Organ (pad)', 59, 'C#'): 1, ('Rhythm Guitar', 5, 'C#'): 1, ('Rhythm Guitar', 7, 'C#'): 1, ('Rhythm Guitar', 9, 'C#'): 1, ('Rhythm Guitar', 11, 'C#'): 1, ('Rhythm Guitar', 32, 'C#'): 1, ('Rhythm Guitar', 36, 'C#'): 1, ('Rhythm Guitar', 38, 'C#'): 1, ('Rhythm Guitar', 40, 'C#'): 1, ('Rhythm Guitar', 42, 'C#'): 1, ('Rhythm Guitar', 44, 'C#'): 1, ('Rhythm Guitar', 46, 'C#'): 1, ('Rhythm Guitar', 59, 'C#'): 1}
+
+[4] half-step overlaps between pitched tracks:
+     ('Rhythm Guitar', 'Lead Guitar (wah)'): close-register bars []; compound (>= octave apart) bars [4, 37, 39, 42, 43, 44, 46]
+     ('Rhythm Guitar', 'Vocal Melody'): close-register bars []; compound (>= octave apart) bars [19, 21, 25, 35, 55]
+     ('Rhythm Guitar', 'Organ (pad)'): close-register bars []; compound (>= octave apart) bars [3, 4, 59]
+     ('Lead Guitar (wah)', 'Bass'): close-register bars []; compound (>= octave apart) bars [44]
+     ('Bass', 'Vocal Melody'): close-register bars []; compound (>= octave apart) bars [19, 21, 25, 35, 55]
+     ('Vocal Melody', 'Organ (pad)'): close-register bars []; compound (>= octave apart) bars [59]
+
+[5] fret ranges:
+     Rhythm Guitar: frets 3-12; fast same-string jumps >7 frets: 0 []
+     Lead Guitar (wah): frets 7-14; fast same-string jumps >7 frets: 0 []
+     Bass: frets 0-3; fast same-string jumps >7 frets: 0 []
+     Vocal Melody: frets 0-7; fast same-string jumps >7 frets: 0 []
+     Organ (pad): frets 7-19; fast same-string jumps >7 frets: 0 []
+
+[6] lyrics on track 5 Vocal Melody: syllables 137, sung notes 137, MATCH
+     text: Dust on the wind-shield ra-di-o low Head-lights cut the haze the road glows Five suns burn-ing o-ver-head smoke hangs low Roll west through the des-ert a-gain Five suns west five suns west The smoke rolls out slow slow down, five suns west Five suns west stars a mess en-gine hum-ming so low, five suns west Mo-tel sign flick-ers in the sand Cas-sette tape hiss-es songs we planned Five suns melt in-to one let it go We chase light past can-yons be-low Five suns Five suns sink-ing down low Five suns burn slow Take me west now home Five suns west five suns west The smoke rolls out slow slow down, five suns west Five suns burn-ing west    
+
+[4b] half-step overlap details (bar, trackA note, trackB note, interval in semitones):
+     bar  4  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar  4  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 37  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 39  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 42  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 43  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 44  Rhythm Guitar: C#3   Lead Guitar (wah): D4   (13 semitones apart)
+     bar 46  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 46  Rhythm Guitar: D3   Lead Guitar (wah): C#5   (23 semitones apart)
+     bar 19  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 19  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 21  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 25  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 35  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 35  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar 55  Rhythm Guitar: Eb2   Vocal Melody: D4   (23 semitones apart)
+     bar  3  Rhythm Guitar: D3   Organ (pad): C#5   (23 semitones apart)
+     bar  4  Rhythm Guitar: D3   Organ (pad): C#5   (23 semitones apart)
+     bar  4  Rhythm Guitar: D3   Organ (pad): C#5   (23 semitones apart)
+     bar 59  Rhythm Guitar: D3   Organ (pad): C#5   (23 semitones apart)
+     bar 59  Rhythm Guitar: D3   Organ (pad): C#5   (23 semitones apart)
+     bar 44  Lead Guitar (wah): D4   Bass: C#1   (37 semitones apart)
+     bar 19  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 19  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 21  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 25  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 35  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 35  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 55  Bass: Eb1   Vocal Melody: D4   (35 semitones apart)
+     bar 59  Vocal Melody: C4   Organ (pad): C#5   (13 semitones apart)
+
+[7] quintuplet attack positions (in 16th-quintuplet slots; 5 slots = 1 quarter-note beat, 20 slots = 1 bar):
+   bar 1:
+      Drums          0.00  | 0.00  | 0.00  | 0.00 
+Traceback (most recent call last):
+  File "/workspace/songs/2026-12-04/verify_s07.py", line 169, in <module>
+    a = attacks(TI[tn], bar)
+                ~~^^^^
+KeyError: 'Lead Guitar'
