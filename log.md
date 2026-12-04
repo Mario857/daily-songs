@@ -35,3 +35,12 @@ One entry per song so later days can avoid repeats (style, key, tempo, metre, tu
 - Tuning: standard
 - Story: a night-shift corner-store clerk who buried his own rhymes meets a kid writing verses by the corner light, helps him, and ends up back on stage at an open mic. Hook "Corner store, three A.M., keep the light on for them".
 - Doc ideas: 3-against-4 polymeter hook (accents every 3rd sixteenth: polymeter sheet) played by keys/lead synth, doubled by bass and chanted by the rap hook, cross-stick accents in verse 3; swung 16th hats built on a triplet grid (Slow Triplets sheet: 16th triplets); loop i - bVI - bVII (Cm, Ab, Bb); breakdown half-time.
+
+### 05 — Sextuplet Engine
+- File: 2026-12-04/05_Sextuplet_Engine_prog-djent-metal_F-sharp-minor_dropB.gp5 (build: build_song5_sextuplet_engine.py; helpers gpcore_sext.py + gpcore_xgrid.py)
+- Style: progressive / djent-leaning experimental metal built on 6:4 sextuplets
+- Key: F# natural minor | Tempo: 120 BPM | Metre: 4/4 | Length: 88 bars, 2:56
+- Tuning: drop B, 6-string (low to high B F# B E G# C#); 4-string drop B bass (B E A D)
+- Theme: instrumental, no lyrics. One sextuplet motif (call, answer, and a full-sextuplet "run" bar) that opens the song, states the theme, returns in the final theme and closes the outro.
+- Sections: 1 Intro (motif) | 9 Riff A (theme) | 17 Build (straight eighth chugs, sextuplet bursts) | 25 Theme statement (full band) | 33 Sextuplets vs straight 16ths (friction) | 41 Breakdown (half-time) | 49 Melodic sextuplet lead | 57 Grouping battle 2x3 vs 3x2 | 65 Final theme + sextuplet storm (65-72 theme, 73-80 storm) | 81 Outro (motif)
+- Doc ideas: sextuplet subdivisions / nested triplets (Slow Triplets sheet); sextuplets against straight sixteenths = 3:2 (6:4) friction and accent grouping (Polymeter sheet); palm-muted chugs, accents (RRG); djent-style low tuning and double-kick bursts.
