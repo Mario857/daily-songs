@@ -1,0 +1,172 @@
+{
+ "file": "04_Hollow_Pass_melodic-metal_C-sharp-minor_3-4_dropCsharp.gp5",
+ "title": "Hollow Pass",
+ "tempo": 176,
+ "bars": 176,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "3/4 x176",
+ "markers": [
+  "1:Intro (twin-lead theme)",
+  "17:Verse 1 (gallop riff)",
+  "41:Pre-chorus 1 (hemiola)",
+  "49:Chorus 1",
+  "65:Interlude (theme)",
+  "73:Verse 2",
+  "97:Pre-chorus 2 (hemiola)",
+  "105:Chorus 2",
+  "121:Bridge (avalanche, hemiola)",
+  "137:Guitar solo",
+  "153:Chorus 3 (final)",
+  "169:Outro (theme)"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (prog 30)",
+  "2:Lead Guitar 1 (prog 29)",
+  "3:Lead Guitar 2 (harmony) (prog 29)",
+  "4:Bass (prog 34)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 187,
+  "sung_notes": 187,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar 1": {
+   "min": 0,
+   "max": 18,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar 2 (harmony)": {
+   "min": 3,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 3,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar / Lead Guitar 1": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 19,
+   "compound_bars": [
+    1,
+    5,
+    9,
+    13,
+    65,
+    69,
+    147,
+    148,
+    149,
+    169
+   ]
+  },
+  "Rhythm Guitar / Lead Guitar 2 (harmony)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 18,
+   "compound_bars": [
+    9,
+    11,
+    13,
+    15,
+    65,
+    67,
+    69,
+    71,
+    149,
+    151,
+    169,
+    171
+   ]
+  },
+  "Rhythm Guitar / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 16,
+   "compound_bars": [
+    22,
+    38,
+    49,
+    57,
+    78,
+    94,
+    105,
+    113,
+    153,
+    161
+   ]
+  },
+  "Lead Guitar 2 (harmony) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    9,
+    13,
+    65,
+    69,
+    149,
+    169
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 400,
+  "other_chord_tone": 33,
+  "passing/approach": 12
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 304,
+  "doubled_by_bass": 304,
+  "bass_attacks": 445,
+  "bass_attacks_in_guitar_rests": 141
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 23,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

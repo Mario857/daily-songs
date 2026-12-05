@@ -1,0 +1,110 @@
+{
+ "file": "03_Fourteen_Floors_funk-rap_Eb-dorian_D-standard.gp5",
+ "title": "Fourteen Floors",
+ "tempo": 96,
+ "bars": 74,
+ "seconds": 182.5,
+ "length": "3:02.5",
+ "length_ok": true,
+ "metres": "4/4 x12, 2/4 x1, 4/4 x24, 2/4 x1, 4/4 x36",
+ "markers": [
+  "1:Intro (hook riff)",
+  "5:Hook 1",
+  "14:Verse 1",
+  "30:Hook 2",
+  "39:Verse 2",
+  "55:Breakdown (half-time chant)",
+  "63:Hook 3",
+  "71:Outro"
+ ],
+ "tracks": [
+  "1:Funk Guitar (prog 27)",
+  "2:Rhodes (prog 4)",
+  "3:Bass (prog 33)",
+  "4:Drums (prog 0, drums)",
+  "5:Voice (rap + hook) (prog 53)",
+  "6:Synth (doubles hook) (prog 81)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 484,
+  "sung_notes": 484,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Funk Guitar": {
+   "min": 1,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes": {
+   "min": 1,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 1,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth (doubles hook)": {
+   "min": 6,
+   "max": 14,
+   "fast_jumps_gt4": 3,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhodes / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    60
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 327,
+  "passing/approach": 3,
+  "other_chord_tone": 1
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 145,
+  "doubled_by_bass": 145,
+  "bass_attacks": 331,
+  "bass_attacks_in_guitar_rests": 176
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 20,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

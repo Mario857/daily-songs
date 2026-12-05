@@ -1,0 +1,192 @@
+{
+ "file": "02_The_Comet_Comes_Back_cinematic-ballad_G-lydian_9-8.gp5",
+ "title": "The Comet Comes Back",
+ "tempo": 99,
+ "bars": 66,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "9/8 x66",
+ "markers": [
+  "1:Intro (orbit ostinato + theme)",
+  "7:Verse 1",
+  "19:Chorus 1",
+  "27:Interlude (theme)",
+  "31:Verse 2",
+  "43:Chorus 2",
+  "51:Bridge (clouds - ostinato alone, crescendo)",
+  "57:Chorus 3 (climax)",
+  "65:Outro"
+ ],
+ "tracks": [
+  "1:Clean Guitar (prog 27)",
+  "2:Distorted Guitar (prog 30)",
+  "3:Piano (prog 0)",
+  "4:Strings (prog 48)",
+  "5:Bass (prog 33)",
+  "6:Drums (prog 0, drums)",
+  "7:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 7,
+  "syllables": 189,
+  "sung_notes": 189,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Guitar": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Distorted Guitar": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 147,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 17,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 8,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Clean Guitar / Distorted Guitar": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    29
+   ]
+  },
+  "Clean Guitar / Strings": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    5,
+    29
+   ]
+  },
+  "Clean Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    65,
+    66
+   ]
+  },
+  "Clean Guitar / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 10,
+   "compound_bars": [
+    7,
+    11,
+    15,
+    19,
+    31,
+    35,
+    39,
+    43,
+    57
+   ]
+  },
+  "Distorted Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    27
+   ]
+  },
+  "Distorted Guitar / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 8,
+   "compound_bars": [
+    43,
+    57
+   ]
+  },
+  "Strings / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    3,
+    27,
+    65
+   ]
+  },
+  "Bass / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    19,
+    43,
+    53,
+    57
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 227,
+  "other_chord_tone": 14,
+  "passing/approach": 6
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 143,
+  "doubled_by_bass": 142,
+  "bass_attacks": 247,
+  "bass_attacks_in_guitar_rests": 16
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 20,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

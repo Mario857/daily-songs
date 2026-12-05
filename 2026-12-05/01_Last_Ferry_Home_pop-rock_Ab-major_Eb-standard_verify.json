@@ -1,0 +1,168 @@
+{
+ "file": "01_Last_Ferry_Home_pop-rock_Ab-major_Eb-standard.gp5",
+ "title": "Last Ferry Home",
+ "tempo": 138,
+ "bars": 104,
+ "seconds": 180.9,
+ "length": "3:00.9",
+ "length_ok": true,
+ "metres": "4/4 x104",
+ "markers": [
+  "1:Intro (ferry-horn hook)",
+  "9:Verse 1",
+  "25:Pre-chorus 1",
+  "33:Chorus 1",
+  "41:Interlude (hook)",
+  "45:Verse 2",
+  "61:Pre-chorus 2",
+  "69:Chorus 2",
+  "77:Bridge (half-time)",
+  "85:Chorus 3 (double)",
+  "101:Outro (hook)"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (prog 29)",
+  "2:Acoustic Guitar (prog 25)",
+  "3:Lead Guitar (prog 27)",
+  "4:Bass (prog 34)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 294,
+  "sung_notes": 294,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Acoustic Guitar": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 4,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 1,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar / Lead Guitar": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 12,
+   "compound_bars": [
+    1,
+    3,
+    5,
+    41,
+    43,
+    101
+   ]
+  },
+  "Rhythm Guitar / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    17,
+    45,
+    53
+   ]
+  },
+  "Acoustic Guitar / Lead Guitar": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    5,
+    101
+   ]
+  },
+  "Acoustic Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    18,
+    46,
+    54
+   ]
+  },
+  "Acoustic Guitar / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    9,
+    17,
+    45,
+    53
+   ]
+  },
+  "Lead Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    43,
+    46,
+    54
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 431,
+  "passing/approach": 9,
+  "other_chord_tone": 3
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 188,
+  "doubled_by_bass": 188,
+  "bass_attacks": 443,
+  "bass_attacks_in_guitar_rests": 139
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 33,
+  "longest_identical_run": 5
+ },
+ "PASS": true
+}
