@@ -1,0 +1,146 @@
+{
+ "file": "02_Route_Five_pop-rock_E-major_5-4_standard.gp5",
+ "title": "Route Five",
+ "tempo": 132,
+ "bars": 80,
+ "seconds": 181.8,
+ "length": "3:01.8",
+ "length_ok": true,
+ "metres": "5/4 x80",
+ "markers": [
+  "1:Intro (lead motif)",
+  "5:Verse 1",
+  "13:Pre-chorus 1",
+  "17:Chorus 1",
+  "25:Interlude (motif)",
+  "29:Verse 2",
+  "37:Pre-chorus 2",
+  "41:Chorus 2",
+  "49:Bridge (4:5 polymeter)",
+  "57:Guitar solo",
+  "65:Final chorus + tag",
+  "77:Outro"
+ ],
+ "tracks": [
+  "1:Electric Guitar (rhythm) (prog 29)",
+  "2:Acoustic Guitar (prog 25)",
+  "3:Lead Guitar (prog 27)",
+  "4:Bass (prog 34)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 239,
+  "sung_notes": 239,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Electric Guitar (rhythm)": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Acoustic Guitar": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 4,
+   "max": 19,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 11,
+   "fast_jumps_gt4": 7,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 19,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar / Lead Guitar": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    27
+   ]
+  },
+  "Acoustic Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 26,
+   "compound_bars": [
+    7,
+    11,
+    12,
+    17,
+    21,
+    31,
+    35,
+    36,
+    41,
+    45,
+    57,
+    61,
+    65,
+    69
+   ]
+  },
+  "Bass / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    7,
+    11,
+    31,
+    35
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 316,
+  "other_chord_tone": 25,
+  "passing/approach": 28
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 249,
+  "doubled_by_bass": 248,
+  "bass_attacks": 369,
+  "bass_attacks_in_guitar_rests": 68
+ },
+ "bass_within_fourth_of_guitar": 8,
+ "drums": {
+  "distinct_bars": 25,
+  "longest_identical_run": 7
+ },
+ "PASS": true
+}

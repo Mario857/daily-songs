@@ -1,0 +1,164 @@
+{
+ "file": "04_Before_the_Snow_cinematic-folk-rock_D-mixolydian_12-8_DADGAD.gp5",
+ "title": "Before the Snow",
+ "tempo": 90,
+ "bars": 46,
+ "seconds": 184.0,
+ "length": "3:04.0",
+ "length_ok": true,
+ "metres": "12/8 x46",
+ "markers": [
+  "1:Intro (the pass motif)",
+  "5:Verse 1",
+  "13:Chorus 1",
+  "21:Verse 2",
+  "29:Storm (3:2 hemiola)",
+  "37:Final chorus",
+  "45:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (DADGAD) (prog 25)",
+  "2:Electric Guitar (DADGAD) (prog 29)",
+  "3:Strings (prog 48)",
+  "4:Bass (prog 33)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)",
+  "7:Lead Guitar (DADGAD) (prog 27)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 134,
+  "sung_notes": 134,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (DADGAD)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (DADGAD)": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Strings": {
+   "min": 3,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 2,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 11,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Lead Guitar (DADGAD)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (DADGAD) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 7,
+   "compound_bars": [
+    7,
+    11,
+    13,
+    23,
+    27,
+    35,
+    37
+   ]
+  },
+  "Electric Guitar (DADGAD) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    34
+   ]
+  },
+  "Strings / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 12,
+   "compound_bars": [
+    6,
+    7,
+    10,
+    11,
+    13,
+    22,
+    23,
+    26,
+    27,
+    34,
+    35,
+    37
+   ]
+  },
+  "Bass / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    7,
+    11,
+    13,
+    23,
+    27,
+    37
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 180,
+  "passing/approach": 20,
+  "other_chord_tone": 4
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 180,
+  "doubled_by_bass": 123,
+  "bass_attacks": 204,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 16,
+  "longest_identical_run": 7
+ },
+ "PASS": true
+}

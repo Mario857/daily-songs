@@ -1,0 +1,102 @@
+{
+ "file": "01_Ember_Relay_groove-metal_E-minor_dropD.gp5",
+ "title": "Ember Relay",
+ "tempo": 96,
+ "bars": 72,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x72",
+ "markers": [
+  "1:Intro (clean motif, bass joins)",
+  "9:Verse 1 (hook riff)",
+  "17:Chorus 1",
+  "25:Verse 2",
+  "33:Chorus 2",
+  "41:Trade: bass leads, guitar answers",
+  "53:Solo",
+  "61:Final chorus",
+  "69:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (drop D) (prog 30)",
+  "2:Lead Guitar (drop D) (prog 29)",
+  "3:Clean Guitar (drop D) (prog 27)",
+  "4:Bass (4-string drop D) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 164,
+  "sung_notes": 164,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (drop D)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 4,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (drop D)": {
+   "min": 3,
+   "max": 19,
+   "fast_jumps_gt4": 8,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Guitar (drop D)": {
+   "min": 0,
+   "max": 17,
+   "fast_jumps_gt4": 4,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (4-string drop D)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 507,
+  "other_chord_tone": 22,
+  "passing/approach": 22
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 366,
+  "doubled_by_bass": 354,
+  "bass_attacks": 551,
+  "bass_attacks_in_guitar_rests": 161
+ },
+ "bass_within_fourth_of_guitar": 16,
+ "drums": {
+  "distinct_bars": 19,
+  "longest_identical_run": 5
+ },
+ "PASS": true
+}

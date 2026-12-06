@@ -1,0 +1,158 @@
+{
+ "file": "03_Second_Hand_Strings_rap-rock_F-minor_C-standard.gp5",
+ "title": "Second-Hand Strings",
+ "tempo": 80,
+ "bars": 60,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x60",
+ "markers": [
+  "1:Intro (riff)",
+  "5:Hook 1",
+  "13:Verse 1",
+  "25:Hook 2",
+  "33:Verse 2",
+  "45:Break: bass leads, guitar answers",
+  "53:Final hook"
+ ],
+ "tracks": [
+  "1:Guitar (C standard) (prog 30)",
+  "2:Clean Guitar (C standard) (prog 27)",
+  "3:Bass (C standard) (prog 33)",
+  "4:Keys (prog 4)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (rap + hook) (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 323,
+  "sung_notes": 323,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Guitar (C standard)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Guitar (C standard)": {
+   "min": 1,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (C standard)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Keys": {
+   "min": 1,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Guitar (C standard) / Bass (C standard)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    6,
+    10,
+    26,
+    30,
+    54,
+    58
+   ]
+  },
+  "Clean Guitar (C standard) / Bass (C standard)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    11,
+    31
+   ]
+  },
+  "Bass (C standard) / Keys": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 12,
+   "compound_bars": [
+    6,
+    7,
+    10,
+    11,
+    26,
+    27,
+    30,
+    31,
+    54,
+    55,
+    58,
+    59
+   ]
+  },
+  "Bass (C standard) / Voice (rap + hook)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    7,
+    11,
+    27,
+    31,
+    55,
+    59
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 211,
+  "passing/approach": 17,
+  "other_chord_tone": 9
+ },
+ "bass_onbeat_nonchord_bars": [
+  48,
+  52
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 219,
+  "doubled_by_bass": 162,
+  "bass_attacks": 237,
+  "bass_attacks_in_guitar_rests": 40
+ },
+ "bass_within_fourth_of_guitar": 49,
+ "drums": {
+  "distinct_bars": 16,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
