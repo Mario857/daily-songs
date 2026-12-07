@@ -1,0 +1,138 @@
+{
+ "file": "02_The_Seven_Fifteen_pop-rock_G-major_7-4_openG.gp5",
+ "title": "The Seven-Fifteen",
+ "tempo": 128,
+ "bars": 56,
+ "seconds": 183.8,
+ "length": "3:03.8",
+ "length_ok": true,
+ "metres": "7/4 x56",
+ "markers": [
+  "1:Intro (lead hook)",
+  "5:Verse 1",
+  "13:Pre-chorus 1",
+  "17:Chorus 1",
+  "25:Verse 2",
+  "33:Pre-chorus 2",
+  "37:Chorus 2",
+  "45:Bridge (3-beat bass loop over 7/4)",
+  "49:Final chorus"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open G) (prog 25)",
+  "2:Electric Guitar (rhythm) (prog 29)",
+  "3:Lead Guitar (prog 27)",
+  "4:Bass (prog 33)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 227,
+  "sung_notes": 227,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open G)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (rhythm)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 6,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 6,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (open G) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 13,
+   "compound_bars": [
+    5,
+    9,
+    17,
+    20,
+    21,
+    25,
+    29,
+    37,
+    40,
+    41,
+    49,
+    52,
+    53
+   ]
+  },
+  "Electric Guitar (rhythm) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    20,
+    40,
+    52
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 372,
+  "passing/approach": 27,
+  "other_chord_tone": 19
+ },
+ "bass_onbeat_nonchord_bars": [
+  45,
+  46,
+  47,
+  48
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 205,
+  "doubled_by_bass": 203,
+  "bass_attacks": 418,
+  "bass_attacks_in_guitar_rests": 87
+ },
+ "bass_within_fourth_of_guitar": 7,
+ "drums": {
+  "distinct_bars": 13,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

@@ -1,0 +1,117 @@
+{
+ "file": "03_Night_Owl_88-1_trap-metal-rap_Bb-minor_7string.gp5",
+ "title": "Night Owl, 88.1",
+ "tempo": 100,
+ "bars": 76,
+ "seconds": 182.4,
+ "length": "3:02.4",
+ "length_ok": true,
+ "metres": "4/4 x76",
+ "markers": [
+  "1:Intro (riff + bell)",
+  "5:Verse 1",
+  "17:Hook 1",
+  "25:Verse 2",
+  "37:Hook 2",
+  "45:Break: 5-cycle trade (5:4)",
+  "55:Verse 3",
+  "67:Final hook",
+  "75:Outro"
+ ],
+ "tracks": [
+  "1:Guitar (7-string B) (prog 30)",
+  "2:Keys (bell + pad) (prog 88)",
+  "3:Bass (5-string, 808 role) (prog 38)",
+  "4:Drums (prog 0, drums)",
+  "5:Voice (rap + hook) (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 430,
+  "sung_notes": 430,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Guitar (7-string B)": {
+   "min": 1,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Keys (bell + pad)": {
+   "min": 1,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (5-string, 808 role)": {
+   "min": 1,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 1,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Keys (bell + pad) / Bass (5-string, 808 role)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    19,
+    23,
+    39,
+    43,
+    69,
+    73
+   ]
+  },
+  "Bass (5-string, 808 role) / Voice (rap + hook)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    19,
+    39,
+    69
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 232,
+  "passing/approach": 12,
+  "other_chord_tone": 16
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 174,
+  "doubled_by_bass": 155,
+  "bass_attacks": 260,
+  "bass_attacks_in_guitar_rests": 73
+ },
+ "bass_within_fourth_of_guitar": 24,
+ "drums": {
+  "distinct_bars": 23,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

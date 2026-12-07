@@ -1,0 +1,134 @@
+{
+ "file": "04_Radiosonde_cinematic-art-rock_C-lydian_6-4_openC.gp5",
+ "title": "Radiosonde",
+ "tempo": 76,
+ "bars": 38,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "6/4 x38",
+ "markers": [
+  "1:Launch (clean ostinato)",
+  "5:Rising (verse 1)",
+  "13:Jet stream (hemiola 2+2+2 vs 3+3)",
+  "21:Stratosphere (stillness)",
+  "27:Burst",
+  "31:Descent and found"
+ ],
+ "tracks": [
+  "1:Clean Guitar (open C) (prog 27)",
+  "2:Electric Guitar (open C) (prog 29)",
+  "3:Strings (prog 48)",
+  "4:Bass (prog 33)",
+  "5:Drums (prog 0, drums)",
+  "6:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 140,
+  "sung_notes": 140,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Guitar (open C)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (open C)": {
+   "min": 0,
+   "max": 11,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Strings": {
+   "min": 3,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 2,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Clean Guitar (open C) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    9,
+    13,
+    17,
+    35
+   ]
+  },
+  "Electric Guitar (open C) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    16
+   ]
+  },
+  "Strings / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 8,
+   "compound_bars": [
+    9,
+    13,
+    16,
+    17,
+    35
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 127,
+  "passing/approach": 10,
+  "other_chord_tone": 3
+ },
+ "bass_onbeat_nonchord_bars": [
+  22,
+  24
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 86,
+  "doubled_by_bass": 84,
+  "bass_attacks": 140,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 15,
+  "longest_identical_run": 6
+ },
+ "PASS": true
+}

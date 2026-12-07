@@ -1,0 +1,102 @@
+{
+ "file": "01_Last_Kiln_on_Furnace_Street_groove-metal_A-minor_dropC.gp5",
+ "title": "Last Kiln on Furnace Street",
+ "tempo": 92,
+ "bars": 68,
+ "seconds": 177.4,
+ "length": "2:57.4",
+ "length_ok": true,
+ "metres": "4/4 x68",
+ "markers": [
+  "1:Intro (kiln flicker motif)",
+  "5:Verse 1 (hook riff)",
+  "13:Chorus 1",
+  "21:Verse 2",
+  "29:Chorus 2",
+  "37:Trade: bass leads, guitar answers",
+  "49:Bridge (space, lead)",
+  "57:Final chorus",
+  "65:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (drop C) (prog 30)",
+  "2:Lead Guitar (drop C) (prog 29)",
+  "3:Clean Guitar (drop C) (prog 27)",
+  "4:Bass (4-string drop C) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 190,
+  "sung_notes": 190,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (drop C)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (drop C)": {
+   "min": 3,
+   "max": 14,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Guitar (drop C)": {
+   "min": 2,
+   "max": 19,
+   "fast_jumps_gt4": 13,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (4-string drop C)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 12,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 421,
+  "other_chord_tone": 22,
+  "passing/approach": 22
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 300,
+  "doubled_by_bass": 288,
+  "bass_attacks": 465,
+  "bass_attacks_in_guitar_rests": 141
+ },
+ "bass_within_fourth_of_guitar": 24,
+ "drums": {
+  "distinct_bars": 23,
+  "longest_identical_run": 5
+ },
+ "PASS": true
+}
