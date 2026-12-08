@@ -1,0 +1,136 @@
+{
+ "file": "02_Leave_the_Lights_Off_pop-rock_F-major_openD-capo3.gp5",
+ "title": "Leave the Lights Off",
+ "tempo": 116,
+ "bars": 88,
+ "seconds": 182.1,
+ "length": "3:02.1",
+ "length_ok": true,
+ "metres": "4/4 x88",
+ "markers": [
+  "1:Intro",
+  "5:Verse 1 (the block goes dark)",
+  "13:Pre-chorus 1",
+  "17:Chorus 1 (quarter-triplet hook)",
+  "25:Verse 2 (the roof)",
+  "33:Pre-chorus 2",
+  "37:Chorus 2",
+  "45:Bridge (half-note triplets: the clock stops)",
+  "53:Instrumental (hook on guitar)",
+  "61:Pre-chorus 3 (stop-time, lights flicker)",
+  "65:Final chorus x2",
+  "81:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open D, capo 3) (prog 25)",
+  "2:Electric Guitar (prog 29)",
+  "3:Electric Piano (prog 4)",
+  "4:Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 270,
+  "sung_notes": 270,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open D, capo 3)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Piano": {
+   "min": 0,
+   "max": 19,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (open D, capo 3) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 9,
+   "compound_bars": [
+    5,
+    7,
+    9,
+    12,
+    25,
+    27,
+    29,
+    32,
+    50
+   ]
+  },
+  "Electric Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    9,
+    27,
+    29,
+    50
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 459,
+  "passing/approach": 12,
+  "other_chord_tone": 1
+ },
+ "bass_onbeat_nonchord_bars": [
+  46,
+  50
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 145,
+  "doubled_by_bass": 129,
+  "bass_attacks": 472,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 36,
+ "drums": {
+  "distinct_bars": 20,
+  "longest_identical_run": 6
+ },
+ "PASS": true
+}

@@ -1,0 +1,186 @@
+{
+ "file": "03_The_Ledger_jazz-rap_G-sharp-minor_dropDb.gp5",
+ "title": "The Ledger",
+ "tempo": 88,
+ "bars": 66,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x66",
+ "markers": [
+  "1:Intro (ledger motif)",
+  "5:Verse 1 (rap: the radio goes)",
+  "13:Hook 1",
+  "21:Verse 2 (rap: lawns and cars)",
+  "29:Hook 2",
+  "37:Bridge: 5-beat bass vs 4-beat keys (polymeter)",
+  "47:Verse 3 (rap: bringing it home)",
+  "55:Hook 3",
+  "63:Outro (radio on)"
+ ],
+ "tracks": [
+  "1:Clean Guitar (drop Db) (prog 27)",
+  "2:Rhodes (prog 4)",
+  "3:Bass (drop Db) (prog 33)",
+  "4:Voice (rap + hook) (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 385,
+  "sung_notes": 385,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Guitar (drop Db)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (drop Db)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 7,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Clean Guitar (drop Db) / Rhodes": {
+   "close": 22,
+   "close_bars": [
+    3,
+    4,
+    5,
+    9,
+    16,
+    20,
+    21,
+    25,
+    32,
+    36,
+    39,
+    40,
+    43,
+    44,
+    45,
+    47,
+    51,
+    58,
+    62,
+    63
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Clean Guitar (drop Db) / Bass (drop Db)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 31,
+   "compound_bars": [
+    6,
+    10,
+    13,
+    17,
+    22,
+    26,
+    29,
+    33,
+    48,
+    52,
+    55,
+    59,
+    64
+   ]
+  },
+  "Clean Guitar (drop Db) / Voice (rap + hook)": {
+   "close": 4,
+   "close_bars": [
+    43,
+    44,
+    64
+   ],
+   "compound": 1,
+   "compound_bars": [
+    64
+   ]
+  },
+  "Rhodes / Bass (drop Db)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    40,
+    41,
+    45,
+    46
+   ]
+  },
+  "Rhodes / Voice (rap + hook)": {
+   "close": 6,
+   "close_bars": [
+    5,
+    9,
+    21,
+    25,
+    47,
+    51
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Bass (drop Db) / Voice (rap + hook)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    43,
+    44
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 250,
+  "passing/approach": 21,
+  "other_chord_tone": 23
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 123,
+  "doubled_by_bass": 74,
+  "bass_attacks": 294,
+  "bass_attacks_in_guitar_rests": 123
+ },
+ "bass_within_fourth_of_guitar": 69,
+ "drums": {
+  "distinct_bars": 18,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

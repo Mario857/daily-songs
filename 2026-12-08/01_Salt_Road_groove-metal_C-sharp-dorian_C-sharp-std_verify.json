@@ -1,0 +1,149 @@
+{
+ "file": "01_Salt_Road_groove-metal_C-sharp-dorian_C-sharp-std.gp5",
+ "title": "Salt Road",
+ "tempo": 104,
+ "bars": 78,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x78",
+ "markers": [
+  "1:Intro (five stars motif)",
+  "5:Verse 1 (hook riff)",
+  "13:Chorus 1",
+  "21:Verse 2",
+  "29:Chorus 2",
+  "37:Trade: bass leads, guitar answers",
+  "49:Bridge: sandstorm (half-time)",
+  "57:Solo (stars return)",
+  "63:Final chorus (dawn)",
+  "71:Outro (the well)"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (C# std) (prog 30)",
+  "2:Lead Guitar (C# std) (prog 29)",
+  "3:Clean Guitar (C# std) (prog 27)",
+  "4:Bass (4-string C# std) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 195,
+  "sung_notes": 195,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (C# std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (C# std)": {
+   "min": 7,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Guitar (C# std)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (4-string C# std)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Lead Guitar (C# std) / Bass (4-string C# std)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 11,
+   "compound_bars": [
+    14,
+    16,
+    18,
+    30,
+    32,
+    34,
+    57,
+    64,
+    66,
+    68,
+    69
+   ]
+  },
+  "Clean Guitar (C# std) / Bass (4-string C# std)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    50,
+    52
+   ]
+  },
+  "Bass (4-string C# std) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    11,
+    27,
+    49,
+    51
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 407,
+  "passing/approach": 111,
+  "other_chord_tone": 22
+ },
+ "bass_onbeat_nonchord_bars": [
+  37,
+  38,
+  39,
+  40,
+  47,
+  48
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 287,
+  "doubled_by_bass": 253,
+  "bass_attacks": 540,
+  "bass_attacks_in_guitar_rests": 243
+ },
+ "bass_within_fourth_of_guitar": 10,
+ "drums": {
+  "distinct_bars": 26,
+  "longest_identical_run": 5
+ },
+ "PASS": true
+}

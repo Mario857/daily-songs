@@ -1,0 +1,373 @@
+{
+ "file": "04_Atlas_of_Small_Rivers_cinematic_Bb-major_7-8_openDm.gp5",
+ "title": "Atlas of Small Rivers",
+ "tempo": 84,
+ "bars": 70,
+ "seconds": 178.6,
+ "length": "2:58.6",
+ "length_ok": true,
+ "metres": "7/8 x44, 4/4 x10, 7/8 x16",
+ "markers": [
+  "1:Intro (the spring)",
+  "5:Verse 1 (Mara walks the river)",
+  "13:Chorus 1 (3+2+2)",
+  "21:Verse 2 (the dam)",
+  "29:Chorus 2",
+  "37:Flood (polymeter: 4 against 7)",
+  "45:Release (4/4: under the water)",
+  "55:Verse 3 (the map remembers)",
+  "59:Final chorus",
+  "67:Outro (the sea)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open Dm) (prog 25)",
+  "2:Electric Guitar (open Dm) (prog 27)",
+  "3:Piano (prog 0)",
+  "4:Strings (prog 48)",
+  "5:Bass (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 195,
+  "sung_notes": 195,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open Dm)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (open Dm)": {
+   "min": 0,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 1,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (open Dm) / Electric Guitar (open Dm)": {
+   "close": 27,
+   "close_bars": [
+    13,
+    17,
+    19,
+    20,
+    29,
+    33,
+    35,
+    36,
+    39,
+    40,
+    41,
+    42,
+    59,
+    63,
+    65,
+    66,
+    68
+   ],
+   "compound": 25,
+   "compound_bars": [
+    3,
+    4,
+    13,
+    16,
+    17,
+    29,
+    32,
+    33,
+    37,
+    38,
+    39,
+    40,
+    43,
+    44,
+    59,
+    62,
+    63,
+    67,
+    69
+   ]
+  },
+  "Acoustic Guitar (open Dm) / Piano": {
+   "close": 2,
+   "close_bars": [
+    10,
+    26
+   ],
+   "compound": 7,
+   "compound_bars": [
+    13,
+    17,
+    29,
+    33,
+    59,
+    63,
+    70
+   ]
+  },
+  "Acoustic Guitar (open Dm) / Strings": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 5,
+   "compound_bars": [
+    41,
+    45,
+    49,
+    53,
+    54
+   ]
+  },
+  "Acoustic Guitar (open Dm) / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 26,
+   "compound_bars": [
+    3,
+    4,
+    5,
+    11,
+    19,
+    20,
+    21,
+    27,
+    35,
+    36,
+    39,
+    40,
+    45,
+    48,
+    49,
+    51,
+    53,
+    54,
+    65,
+    66
+   ]
+  },
+  "Acoustic Guitar (open Dm) / Voice": {
+   "close": 4,
+   "close_bars": [
+    16,
+    32,
+    57,
+    62
+   ],
+   "compound": 12,
+   "compound_bars": [
+    13,
+    17,
+    20,
+    29,
+    33,
+    36,
+    48,
+    59,
+    63,
+    66
+   ]
+  },
+  "Electric Guitar (open Dm) / Piano": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 12,
+   "compound_bars": [
+    13,
+    17,
+    29,
+    33,
+    59,
+    63
+   ]
+  },
+  "Electric Guitar (open Dm) / Strings": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 24,
+   "compound_bars": [
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+   ]
+  },
+  "Electric Guitar (open Dm) / Bass": {
+   "close": 6,
+   "close_bars": [
+    19,
+    20,
+    35,
+    36,
+    65,
+    66
+   ],
+   "compound": 17,
+   "compound_bars": [
+    13,
+    17,
+    19,
+    20,
+    29,
+    33,
+    35,
+    36,
+    39,
+    40,
+    59,
+    63,
+    65,
+    66,
+    69
+   ]
+  },
+  "Electric Guitar (open Dm) / Voice": {
+   "close": 6,
+   "close_bars": [
+    16,
+    32,
+    62
+   ],
+   "compound": 29,
+   "compound_bars": [
+    13,
+    16,
+    17,
+    19,
+    20,
+    29,
+    32,
+    33,
+    35,
+    36,
+    43,
+    59,
+    62,
+    63,
+    65,
+    66
+   ]
+  },
+  "Piano / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 8,
+   "compound_bars": [
+    13,
+    17,
+    29,
+    33,
+    48,
+    51,
+    59,
+    63
+   ]
+  },
+  "Strings / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 5,
+   "compound_bars": [
+    39,
+    45,
+    49,
+    53,
+    54
+   ]
+  },
+  "Bass / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 11,
+   "compound_bars": [
+    5,
+    13,
+    17,
+    21,
+    29,
+    33,
+    48,
+    55,
+    59,
+    63,
+    66
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 193,
+  "passing/approach": 8,
+  "other_chord_tone": 7
+ },
+ "bass_onbeat_nonchord_bars": [
+  6,
+  22,
+  42,
+  44,
+  45,
+  48,
+  49,
+  55
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 169,
+  "doubled_by_bass": 157,
+  "bass_attacks": 208,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 42,
+ "drums": {
+  "distinct_bars": 24,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
