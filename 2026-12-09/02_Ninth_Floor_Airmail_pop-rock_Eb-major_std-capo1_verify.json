@@ -1,0 +1,117 @@
+{
+ "file": "02_Ninth_Floor_Airmail_pop-rock_Eb-major_std-capo1.gp5",
+ "title": "Ninth Floor Airmail",
+ "tempo": 150,
+ "bars": 112,
+ "seconds": 179.2,
+ "length": "2:59.2",
+ "length_ok": true,
+ "metres": "4/4 x112",
+ "markers": [
+  "1:Intro (glockenspiel motif)",
+  "9:Verse 1 (ninth floor)",
+  "17:Pre-chorus 1 (stop-time)",
+  "21:Chorus 1 (tresillo pushes)",
+  "29:Turnaround 1",
+  "33:Verse 2 (a plane comes back)",
+  "41:Pre-chorus 2 (stop-time)",
+  "45:Chorus 2",
+  "53:Turnaround 2",
+  "57:Instrumental (motif on lead guitar)",
+  "65:Verse 3 (the whole ward folds)",
+  "73:Bridge (discharge day, half-time)",
+  "81:Pre-chorus 3 (stop-time)",
+  "85:Final chorus x2 (the street of planes)",
+  "101:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (capo 1) (prog 25)",
+  "2:Electric Guitar (prog 29)",
+  "3:Lead Guitar (prog 29)",
+  "4:Glockenspiel (prog 9)",
+  "5:Bass (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 265,
+  "sung_notes": 265,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (capo 1)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar": {
+   "min": 1,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 6,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Glockenspiel": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 16,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 6,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 445,
+  "passing/approach": 19,
+  "other_chord_tone": 12
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 212,
+  "doubled_by_bass": 204,
+  "bass_attacks": 476,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 1,
+ "drums": {
+  "distinct_bars": 34,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

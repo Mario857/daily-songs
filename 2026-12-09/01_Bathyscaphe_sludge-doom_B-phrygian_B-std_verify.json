@@ -1,0 +1,107 @@
+{
+ "file": "01_Bathyscaphe_sludge-doom_B-phrygian_B-std.gp5",
+ "title": "Bathyscaphe",
+ "tempo": 138,
+ "bars": 104,
+ "seconds": 180.9,
+ "length": "3:00.9",
+ "length_ok": true,
+ "metres": "4/4 x104",
+ "markers": [
+  "1:Intro (hatch closes, sonar)",
+  "9:Descent riff",
+  "17:Verse 1 (the cable)",
+  "25:Pre-chorus 1 (count the fathoms)",
+  "29:Chorus 1 (half-time)",
+  "37:Verse 2 (lamps failing)",
+  "45:Pre-chorus 2",
+  "49:Chorus 2 (half-time)",
+  "57:Trade: something huge glides past (bass leads)",
+  "69:Bridge: the floor (half-time)",
+  "77:Solo over the descent riff",
+  "85:Final chorus (first living light)",
+  "93:Descent riff reprise",
+  "97:Outro (the light)"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (B std) (prog 30)",
+  "2:Lead Guitar (B std) (prog 29)",
+  "3:Clean Guitar (B std) (prog 27)",
+  "4:Bass (4-string B std) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 192,
+  "sung_notes": 192,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (B std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (B std)": {
+   "min": 7,
+   "max": 17,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Guitar (B std)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (4-string B std)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 396,
+  "passing/approach": 53,
+  "other_chord_tone": 2
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 170,
+  "doubled_by_bass": 163,
+  "bass_attacks": 451,
+  "bass_attacks_in_guitar_rests": 139
+ },
+ "bass_within_fourth_of_guitar": 2,
+ "drums": {
+  "distinct_bars": 48,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

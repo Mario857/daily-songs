@@ -1,0 +1,91 @@
+{
+ "file": "03_Rook_to_the_Light_drill-rap_F-sharp-harmonic-minor_dropCsharp.gp5",
+ "title": "Rook to the Light",
+ "tempo": 142,
+ "bars": 104,
+ "seconds": 175.8,
+ "length": "2:55.8",
+ "length_ok": true,
+ "metres": "4/4 x104",
+ "markers": [
+  "1:Intro (the concrete tables)",
+  "9:Verse 1 (rap: Rufus)",
+  "25:Hook 1 (sung)",
+  "33:Verse 2 (rap: three moves)",
+  "49:Hook 2",
+  "57:Bridge (slow triplets: the empty table)",
+  "65:Verse 3 (rap: twenty years on)",
+  "81:Hook 3 x2",
+  "97:Outro (rook to the light)"
+ ],
+ "tracks": [
+  "1:Clean Guitar (drop C#) (prog 27)",
+  "2:Strings (prog 48)",
+  "3:808 Bass (drop C#) (prog 38)",
+  "4:Voice (rap + hook) (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 579,
+  "sung_notes": 579,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Guitar (drop C#)": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Strings": {
+   "min": 1,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "808 Bass (drop C#)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 333
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 0,
+  "doubled_by_bass": 0,
+  "bass_attacks": 333,
+  "bass_attacks_in_guitar_rests": 244
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 19,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

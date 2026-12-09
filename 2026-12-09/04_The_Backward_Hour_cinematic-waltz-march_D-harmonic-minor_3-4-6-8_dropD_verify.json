@@ -1,0 +1,119 @@
+{
+ "file": "04_The_Backward_Hour_cinematic-waltz-march_D-harmonic-minor_3-4-6-8_dropD.gp5",
+ "title": "The Backward Hour",
+ "tempo": 108,
+ "bars": 108,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "3/4 x21, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x13, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x12, 6/8 x16, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x1, 6/8 x1, 3/4 x8",
+ "markers": [
+  "1:Intro (music box, 3/4)",
+  "9:Verse 1 (the tower room, waltz)",
+  "21:Chorus 1 (hemiola: 3/4 | 6/8)",
+  "33:Verse 2 (New Year's Eve, the hands go back)",
+  "45:Chorus 2 (3/4 | 6/8)",
+  "57:Bridge (the backward hour, half-note hemiolas)",
+  "69:March (6/8: midnight, twelve strikes, the gears catch)",
+  "85:Final chorus (3/4 | 6/8) + tag",
+  "101:Outro (music box, time moves on)"
+ ],
+ "tracks": [
+  "1:Nylon Guitar (drop D) (prog 24)",
+  "2:Piano (prog 0)",
+  "3:Celesta (prog 8)",
+  "4:Strings (prog 48)",
+  "5:Bass (drop D) (prog 32)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 233,
+  "sung_notes": 233,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Nylon Guitar (drop D)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 5,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Celesta": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (drop D)": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Nylon Guitar (drop D) / Celesta": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    72
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 208,
+  "passing/approach": 4
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 110,
+  "doubled_by_bass": 110,
+  "bass_attacks": 212,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 22,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}
