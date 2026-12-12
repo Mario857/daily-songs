@@ -1,0 +1,93 @@
+{
+ "file": "03_Paint_It_Before_It_Falls_dembow-rap_E-dorian_std-nylon_5str-bass.gp5",
+ "title": "Paint It Before It Falls",
+ "tempo": 96,
+ "bars": 76,
+ "seconds": 190.0,
+ "length": "3:10.0",
+ "length_ok": true,
+ "metres": "4/4 x76",
+ "markers": [
+  "1:Intro (the notice on the wall)",
+  "9:Verse 1 (rap: seven nights)",
+  "25:Hook 1 (sung)",
+  "33:Verse 2 (rap: the foreman)",
+  "45:Hook 2",
+  "53:Bridge (slow triplets: Friday morning)",
+  "61:Trade (808 leads, nylon answers)",
+  "65:Hook 3 (a brick on every windowsill)",
+  "73:Outro (motif)"
+ ],
+ "tracks": [
+  "1:Nylon Guitar (prog 24)",
+  "2:Marimba (prog 12)",
+  "3:808 Bass (5-str) (prog 38)",
+  "4:Voice (rap + hook) (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 394,
+  "sung_notes": 394,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Nylon Guitar": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Marimba": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "808 Bass (5-str)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + hook)": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 233,
+  "passing/approach": 17,
+  "other_chord_tone": 9
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 82,
+  "doubled_by_bass": 47,
+  "bass_attacks": 259,
+  "bass_attacks_in_guitar_rests": 120
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 40,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

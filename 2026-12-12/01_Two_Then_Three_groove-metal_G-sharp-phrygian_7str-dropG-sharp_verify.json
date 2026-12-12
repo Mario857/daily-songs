@@ -1,0 +1,96 @@
+{
+ "file": "01_Two_Then_Three_groove-metal_G-sharp-phrygian_7str-dropG-sharp.gp5",
+ "title": "Two Then Three",
+ "tempo": 100,
+ "bars": 76,
+ "seconds": 182.4,
+ "length": "3:02.4",
+ "length_ok": true,
+ "metres": "4/4 x76",
+ "markers": [
+  "1:Intro: 4:09 (the knocks)",
+  "5:Rubble riff",
+  "13:Verse 1 (the fall)",
+  "21:Pre-chorus 1 (everybody quiet)",
+  "25:Chorus 1 (her side)",
+  "33:Rubble riff 2",
+  "37:Verse 2 (the code)",
+  "45:Chorus 2 (their side)",
+  "53:Trade: tapping through the concrete (bass leads)",
+  "61:Breakdown (half-time): three, then two",
+  "65:Final chorus (dawn)",
+  "73:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (7-str drop G#) (prog 30)",
+  "2:Lead Guitar (7-str drop G#) (prog 29)",
+  "3:Bass (5-str drop G#) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 159,
+  "sung_notes": 159,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (7-str drop G#)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (7-str drop G#)": {
+   "min": 13,
+   "max": 20,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (5-str drop G#)": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 344,
+  "passing/approach": 54,
+  "other_chord_tone": 7
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 244,
+  "doubled_by_bass": 224,
+  "bass_attacks": 405,
+  "bass_attacks_in_guitar_rests": 109
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 56,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

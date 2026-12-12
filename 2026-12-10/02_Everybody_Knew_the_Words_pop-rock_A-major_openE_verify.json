@@ -1,0 +1,115 @@
+{
+ "file": "02_Everybody_Knew_the_Words_pop-rock_A-major_openE.gp5",
+ "title": "Everybody Knew the Words",
+ "tempo": 126,
+ "bars": 96,
+ "seconds": 182.9,
+ "length": "3:02.9",
+ "length_ok": true,
+ "metres": "4/4 x96",
+ "markers": [
+  "1:Intro (the busker's tune)",
+  "9:Verse 1 (half-time: Kestrel Lane)",
+  "17:Pre-chorus 1 (3+3+2 push)",
+  "21:Chorus 1 (full time)",
+  "29:Turnstile riff",
+  "33:Verse 2 (half-time: plywood and tape)",
+  "41:Pre-chorus 2 (3+3+2 push)",
+  "45:Chorus 2 (full time)",
+  "53:Trade (bass leads the riff, guitar answers)",
+  "61:Bridge (half-time: the last train)",
+  "69:Pre-chorus 3 (hold the doors)",
+  "73:Final chorus x2 (the whole hall sings)",
+  "89:Outro (the tune alone)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open E) (prog 25)",
+  "2:Electric Guitar (prog 29)",
+  "3:Lead Guitar (prog 27)",
+  "4:Piano (prog 0)",
+  "5:Bass (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 241,
+  "sung_notes": 241,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open E)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 10,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 5,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 378,
+  "passing/approach": 29,
+  "other_chord_tone": 27
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 209,
+  "doubled_by_bass": 164,
+  "bass_attacks": 434,
+  "bass_attacks_in_guitar_rests": 30
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 46,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

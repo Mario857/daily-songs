@@ -1,0 +1,111 @@
+{
+ "file": "04_Eleven_Poles_cinematic_F-sharp-mixolydian_11-8_C-sharp-modal.gp5",
+ "title": "Eleven Poles",
+ "tempo": 110,
+ "bars": 60,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "11/8 x60",
+ "markers": [
+  "1:Intro (low tide, 11/8 = 3+3+3+2)",
+  "5:Verse 1 (forty years)",
+  "13:Chorus 1 (count the poles)",
+  "19:Verse 2 (the fog)",
+  "27:Chorus 2",
+  "33:The tide (11/8 = 2+2+2+2+3)",
+  "41:The refuge (all night)",
+  "47:Final chorus (dawn)",
+  "55:Outro (the mail goes through)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (C# modal) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings (prog 48)",
+  "4:Horn (prog 60)",
+  "5:Bass (5-str) (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 151,
+  "sung_notes": 151,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (C# modal)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 20,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 1,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Horn": {
+   "min": 0,
+   "max": 20,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (5-str)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 180,
+  "other_chord_tone": 9,
+  "passing/approach": 10
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 120,
+  "doubled_by_bass": 104,
+  "bass_attacks": 199,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 17,
+  "longest_identical_run": 8
+ },
+ "PASS": true
+}

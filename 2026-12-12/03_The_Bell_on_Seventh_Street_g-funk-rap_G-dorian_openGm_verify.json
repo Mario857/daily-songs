@@ -1,0 +1,110 @@
+{
+ "file": "03_The_Bell_on_Seventh_Street_g-funk-rap_G-dorian_openGm.gp5",
+ "title": "The Bell on Seventh Street",
+ "tempo": 92,
+ "bars": 70,
+ "seconds": 182.6,
+ "length": "3:02.6",
+ "length_ok": true,
+ "metres": "4/4 x70",
+ "markers": [
+  "1:Intro (the truck tune)",
+  "5:Hook 1",
+  "13:Verse 1 (104 degrees)",
+  "25:Hook 2",
+  "33:Verse 2 (free today)",
+  "45:Bridge: blackout (3 against 4, no swing)",
+  "53:Verse 3 (midnight)",
+  "57:Hook 3",
+  "65:Outro"
+ ],
+ "tracks": [
+  "1:Clean Guitar (open Gm) (prog 27)",
+  "2:Rhodes (prog 4)",
+  "3:Music Box (truck chime) (prog 10)",
+  "4:Synth Lead (whine) (prog 80)",
+  "5:Synth Bass (prog 38)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 382,
+  "sung_notes": 382,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Guitar (open Gm)": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes": {
+   "min": 2,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Music Box (truck chime)": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth Lead (whine)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 395,
+  "passing/approach": 14
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 0,
+  "doubled_by_bass": 0,
+  "bass_attacks": 409,
+  "bass_attacks_in_guitar_rests": 60
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 15,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

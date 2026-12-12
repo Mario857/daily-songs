@@ -1,0 +1,120 @@
+{
+ "file": "04_Ten_Months_on_the_Wing_cinematic-folk_C-mixolydian_10-8_orkney.gp5",
+ "title": "Ten Months on the Wing",
+ "tempo": 105,
+ "bars": 64,
+ "seconds": 178.3,
+ "length": "2:58.3",
+ "length_ok": true,
+ "metres": "10/8 x56, 4/4 x8",
+ "markers": [
+  "1:Intro (the first wingbeat, 10/8 = 3+3+2+2)",
+  "5:Verse 1 (the crack in the slate)",
+  "13:Chorus 1 (regrouped 2+2+3+3)",
+  "19:Verse 2 (no one shows the way)",
+  "27:Chorus 2 (2+2+3+3)",
+  "33:Polymeter (asleep on the wing: 4-eighth ostinato vs 10/8)",
+  "43:Verse 3 (May, the pull north)",
+  "49:Final chorus (2+2+3+3)",
+  "57:Release (4/4: feet on the slate)"
+ ],
+ "tracks": [
+  "1:Fingerpicked Guitar (Orkney) (prog 25)",
+  "2:Electric (Orkney, ringing) (prog 27)",
+  "3:Piano (prog 0)",
+  "4:Strings (prog 48)",
+  "5:Flute (prog 73)",
+  "6:Bass (prog 33)",
+  "7:Voice (prog 53)",
+  "8:Drums / frame drum / toms (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 7,
+  "syllables": 152,
+  "sung_notes": 152,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Fingerpicked Guitar (Orkney)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric (Orkney, ringing)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Flute": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 3,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 213,
+  "other_chord_tone": 20,
+  "passing/approach": 20
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 161,
+  "doubled_by_bass": 115,
+  "bass_attacks": 253,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 30,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

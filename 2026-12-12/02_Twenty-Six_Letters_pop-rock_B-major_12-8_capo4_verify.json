@@ -1,0 +1,103 @@
+{
+ "file": "02_Twenty-Six_Letters_pop-rock_B-major_12-8_capo4.gp5",
+ "title": "Twenty-Six Letters",
+ "tempo": 108,
+ "bars": 54,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "12/8 x54",
+ "markers": [
+  "1:Intro (the box of letters)",
+  "3:Verse 1 (an X for a name)",
+  "11:Pre-chorus 1 (A is for the anchor)",
+  "15:Chorus 1",
+  "23:Verse 2 (night school)",
+  "31:Pre-chorus 2 (M is for Maria)",
+  "35:Chorus 2",
+  "43:Bridge (her last letter, 3 against 4)",
+  "47:Final chorus",
+  "53:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (capo 4) (prog 25)",
+  "2:Electric Guitar (prog 29)",
+  "3:Piano (prog 0)",
+  "4:Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 172,
+  "sung_notes": 172,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (capo 4)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar": {
+   "min": 7,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 1,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 158,
+  "passing/approach": 5,
+  "other_chord_tone": 4
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 74,
+  "doubled_by_bass": 74,
+  "bass_attacks": 167,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 23,
+  "longest_identical_run": 6
+ },
+ "PASS": true
+}

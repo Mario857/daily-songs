@@ -1,0 +1,107 @@
+{
+ "file": "01_The_Last_Pylon_groove-metal_A-phrygian-dominant_A-std.gp5",
+ "title": "The Last Pylon",
+ "tempo": 120,
+ "bars": 92,
+ "seconds": 184.0,
+ "length": "3:04.0",
+ "length_ok": true,
+ "metres": "4/4 x92",
+ "markers": [
+  "1:Intro: the sky catches fire",
+  "5:Pylon riff",
+  "9:Verse 1 (blackout)",
+  "17:Pre-chorus 1 (hands on the steel)",
+  "21:Chorus 1",
+  "29:Pylon riff 2",
+  "33:Verse 2 (the last line)",
+  "41:Pre-chorus 2 (ice on the bolts)",
+  "45:Chorus 2",
+  "53:Trade: storm talk (bass leads)",
+  "65:Breakdown (half-time): ground the storm",
+  "73:Solo over the pylon riff",
+  "81:Final chorus (the city comes back)",
+  "89:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar L (A std) (prog 30)",
+  "2:Rhythm Guitar R (harmony) (prog 30)",
+  "3:Lead Guitar (A std) (prog 29)",
+  "4:Bass (4-str A std) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 174,
+  "sung_notes": 174,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar L (A std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhythm Guitar R (harmony)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (A std)": {
+   "min": 12,
+   "max": 20,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (4-str A std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 402,
+  "passing/approach": 77,
+  "other_chord_tone": 33
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 238,
+  "doubled_by_bass": 220,
+  "bass_attacks": 512,
+  "bass_attacks_in_guitar_rests": 176
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 69,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}
