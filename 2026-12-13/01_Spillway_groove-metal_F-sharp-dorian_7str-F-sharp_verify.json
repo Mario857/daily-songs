@@ -1,0 +1,95 @@
+{
+ "file": "01_Spillway_groove-metal_F-sharp-dorian_7str-F-sharp.gp5",
+ "title": "Spillway",
+ "tempo": 108,
+ "bars": 80,
+ "seconds": 177.8,
+ "length": "2:57.8",
+ "length_ok": true,
+ "metres": "4/4 x80",
+ "markers": [
+  "1:Intro: nine days of rain (bass alone)",
+  "5:Riff: the lake at the lip",
+  "13:Verse 1",
+  "21:Pre-chorus 1 (the concrete groans)",
+  "25:Chorus 1",
+  "33:Verse 2 (the ladder)",
+  "41:Pre-chorus 2",
+  "45:Chorus 2",
+  "53:Trade: the iron wheel (bass leads)",
+  "61:Breakdown (half-time, half-note triplets)",
+  "69:Final chorus (morning)",
+  "77:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (7-str F#) (prog 30)",
+  "2:Lead Guitar (7-str F#) (prog 29)",
+  "3:Bass (5-str F#) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 166,
+  "sung_notes": 166,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (7-str F#)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (7-str F#)": {
+   "min": 14,
+   "max": 18,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (5-str F#)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 315,
+  "passing/approach": 63
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 231,
+  "doubled_by_bass": 219,
+  "bass_attacks": 378,
+  "bass_attacks_in_guitar_rests": 96
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 42,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

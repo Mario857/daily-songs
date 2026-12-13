@@ -1,0 +1,113 @@
+{
+ "file": "02_Last_Skate_at_the_Rollerdrome_pop-rock-waltz_D-flat-major_3-4_nashville.gp5",
+ "title": "Last Skate at the Rollerdrome",
+ "tempo": 144,
+ "bars": 144,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "3/4 x144",
+ "markers": [
+  "1:Intro (the rink organ)",
+  "9:Verse 1 (closing Sunday)",
+  "25:Pre-chorus 1",
+  "33:Chorus 1",
+  "49:Verse 2 (1974)",
+  "65:Pre-chorus 2",
+  "73:Chorus 2",
+  "89:Bridge: mirror ball (4-beat figures over 3/4)",
+  "105:Last couples skate",
+  "113:Final chorus",
+  "129:Outro (lights down)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (capo 1) (prog 25)",
+  "2:Nashville Acoustic (capo 1) (prog 25)",
+  "3:Electric Guitar (prog 29)",
+  "4:Rink Organ (prog 16)",
+  "5:Bass (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 180,
+  "sung_notes": 180,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (capo 1)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Nashville Acoustic (capo 1)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Electric Guitar": {
+   "min": 2,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rink Organ": {
+   "min": 1,
+   "max": 13,
+   "fast_jumps_gt4": 5,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 1,
+   "max": 6,
+   "fast_jumps_gt4": 3,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 6,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 362,
+  "passing/approach": 8,
+  "other_chord_tone": 4
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 220,
+  "doubled_by_bass": 170,
+  "bass_attacks": 374,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 19,
+  "longest_identical_run": 6
+ },
+ "PASS": true
+}

@@ -1,0 +1,122 @@
+{
+ "file": "04_Ilijas_Kite_cinematic_F-lydian_2-4_6-8_standard.gp5",
+ "title": "Ilija's Kite",
+ "tempo": 90,
+ "bars": 116,
+ "seconds": 186.7,
+ "length": "3:06.7",
+ "length_ok": true,
+ "metres": "2/4 x32, 6/8 x12, 2/4 x24, 6/8 x20, 2/4 x1, 6/8 x1, 2/4 x1, 6/8 x1, 2/4 x1, 6/8 x1, 2/4 x1, 6/8 x13, 2/4 x8",
+ "markers": [
+  "1:Intro: the workshop (2/4)",
+  "9:Verse 1: paper wings (2/4)",
+  "25:Pre-chorus 1: the bura (2/4)",
+  "33:Chorus 1: up (6/8)",
+  "45:Verse 2: above the town (2/4)",
+  "61:Pre-chorus 2 (2/4)",
+  "69:Chorus 2 (6/8)",
+  "81:Bridge: the string (6/8, 4-eighth bass figure = polymeter)",
+  "89:Letting go (2/4 | 6/8 alternating)",
+  "97:Final chorus (6/8)",
+  "109:Outro: walking home (2/4)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings (prog 48)",
+  "4:Clarinet (prog 71)",
+  "5:Bass (prog 33)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 178,
+  "sung_notes": 178,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Clarinet": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar / Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    115
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 173,
+  "other_chord_tone": 55,
+  "passing/approach": 23
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 44,
+  "doubled_by_bass": 36,
+  "bass_attacks": 251,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 24,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

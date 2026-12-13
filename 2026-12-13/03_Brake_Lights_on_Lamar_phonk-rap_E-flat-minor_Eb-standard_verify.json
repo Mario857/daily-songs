@@ -1,0 +1,103 @@
+{
+ "file": "03_Brake_Lights_on_Lamar_phonk-rap_E-flat-minor_Eb-standard.gp5",
+ "title": "Brake Lights on Lamar",
+ "tempo": 132,
+ "bars": 100,
+ "seconds": 181.8,
+ "length": "3:01.8",
+ "length_ok": true,
+ "metres": "4/4 x100",
+ "markers": [
+  "1:Intro (cowbell alone)",
+  "5:Hook",
+  "13:Verse 1 (big bro)",
+  "29:Hook 2",
+  "37:Verse 2 (the call)",
+  "53:Bridge: green light (stripped)",
+  "61:Drift: 808 and guitar trade (808 leads)",
+  "69:Verse 3 (home slow)",
+  "85:Final hook",
+  "93:Outro"
+ ],
+ "tracks": [
+  "1:Cowbell (agogo) (prog 113)",
+  "2:Guitar (Eb standard) (prog 29)",
+  "3:808 Bass (prog 38)",
+  "4:Pad (choir) (prog 52)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 539,
+  "sung_notes": 539,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Cowbell (agogo)": {
+   "min": 1,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Guitar (Eb standard)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "808 Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Pad (choir)": {
+   "min": 1,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Voice": {
+   "min": 1,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 276,
+  "passing/approach": 70,
+  "other_chord_tone": 28
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 111,
+  "doubled_by_bass": 97,
+  "bass_attacks": 374,
+  "bass_attacks_in_guitar_rests": 175
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 21,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}
