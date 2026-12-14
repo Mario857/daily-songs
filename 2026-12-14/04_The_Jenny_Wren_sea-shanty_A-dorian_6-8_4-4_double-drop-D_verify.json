@@ -1,0 +1,102 @@
+{
+ "file": "04_The_Jenny_Wren_sea-shanty_A-dorian_6-8_4-4_double-drop-D.gp5",
+ "title": "The Jenny Wren",
+ "tempo": 99,
+ "bars": 88,
+ "seconds": 179.4,
+ "length": "2:59.4",
+ "length_ok": true,
+ "metres": "6/8 x20, 4/4 x8, 6/8 x12, 4/4 x8, 6/8 x20, 4/4 x16, 6/8 x4",
+ "markers": [
+  "1:Intro: leaving harbour (fiddle theme)",
+  "9:Verse 1: sixty tons of salt",
+  "21:Chorus 1: heave and haul (4/4 stomp)",
+  "29:Verse 2: the storm",
+  "41:Chorus 2",
+  "49:Bridge: the mast (polymeter, 4 eighths against 6/8)",
+  "57:Verse 3: Salt Head light",
+  "69:Final chorus x2",
+  "85:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (double drop D) (prog 25)",
+  "2:Fiddle (prog 40)",
+  "3:Accordion (prog 21)",
+  "4:Bass (acoustic, drop D) (prog 32)",
+  "5:Voice (prog 53)",
+  "6:Drums (stomp) (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 287,
+  "sung_notes": 287,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (double drop D)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Fiddle": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Accordion": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (acoustic, drop D)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 238,
+  "passing/approach": 18,
+  "other_chord_tone": 2
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 64,
+  "doubled_by_bass": 64,
+  "bass_attacks": 258,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 24,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

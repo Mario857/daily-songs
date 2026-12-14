@@ -1,0 +1,163 @@
+{
+ "file": "03_Blackout_Delivery_drill-rap_F-sharp-phrygian_open-F-sharp-minor.gp5",
+ "title": "Blackout Delivery",
+ "tempo": 140,
+ "bars": 104,
+ "seconds": 178.3,
+ "length": "2:58.3",
+ "length_ok": true,
+ "metres": "4/4 x104",
+ "markers": [
+  "1:Intro (piano loop, then 808)",
+  "9:Hook 1",
+  "17:Verse 1 (blackout)",
+  "29:Hook 2",
+  "37:Verse 2 (the scooter dies)",
+  "49:Trade: 808 and guitar (808 leads)",
+  "57:Bridge: the stairs (half-time, 3-against-4)",
+  "65:Verse 3 (third floor)",
+  "77:Hook 3",
+  "85:Drop (guitar riff, no voice)",
+  "93:Final hook",
+  "101:Outro"
+ ],
+ "tracks": [
+  "1:Piano (loop) (prog 4)",
+  "2:Guitar (open F# minor) (prog 29)",
+  "3:808 Bass (prog 38)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 460,
+  "sung_notes": 460,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Piano (loop)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Guitar (open F# minor)": {
+   "min": 0,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "808 Bass": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Piano (loop) / Guitar (open F# minor)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 9,
+   "compound_bars": [
+    49,
+    50,
+    51,
+    52,
+    56,
+    60,
+    64
+   ]
+  },
+  "Piano (loop) / 808 Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 10,
+   "compound_bars": [
+    18,
+    26,
+    38,
+    46,
+    51,
+    52,
+    55,
+    56,
+    66,
+    74
+   ]
+  },
+  "Guitar (open F# minor) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    60,
+    64
+   ]
+  },
+  "808 Bass / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 27,
+   "compound_bars": [
+    17,
+    18,
+    19,
+    21,
+    23,
+    25,
+    26,
+    27,
+    37,
+    38,
+    39,
+    41,
+    43,
+    45,
+    46,
+    47,
+    60,
+    64,
+    65,
+    66
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 305,
+  "passing/approach": 73
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 158,
+  "doubled_by_bass": 138,
+  "bass_attacks": 378,
+  "bass_attacks_in_guitar_rests": 163
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 30,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

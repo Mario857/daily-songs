@@ -1,0 +1,125 @@
+{
+ "file": "02_Last_Bus_Out_of_Tarn_Hollow_punk-hard-rock_E-mixolydian_4-4_2-4_drop-D.gp5",
+ "title": "Last Bus Out of Tarn Hollow",
+ "tempo": 136,
+ "bars": 103,
+ "seconds": 179.1,
+ "length": "2:59.1",
+ "length_ok": true,
+ "metres": "4/4 x24, 2/4 x1, 4/4 x20, 2/4 x1, 4/4 x52, 2/4 x1, 4/4 x4",
+ "markers": [
+  "1:Intro: the engine riff",
+  "5:Verse 1: eleven-forty",
+  "13:Pre-chorus 1",
+  "17:Chorus 1",
+  "26:Verse 2: Mill Street",
+  "34:Pre-chorus 2",
+  "38:Chorus 2",
+  "47:Trade: the engine idles (bass leads)",
+  "55:Solo: the highway",
+  "63:Breakdown: one minute (half-time)",
+  "71:Verse 3: window glass (stripped)",
+  "79:Pre-chorus 3",
+  "83:Final chorus x2",
+  "100:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (drop D) (prog 30)",
+  "2:Lead Guitar (prog 29)",
+  "3:Bass (drop D) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 261,
+  "sung_notes": 261,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (drop D)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar": {
+   "min": 10,
+   "max": 19,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (drop D)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar (drop D) / Lead Guitar": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    4
+   ]
+  },
+  "Lead Guitar / Bass (drop D)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    3,
+    4
+   ]
+  },
+  "Bass (drop D) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    7,
+    28,
+    73
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 680,
+  "passing/approach": 16
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 214,
+  "doubled_by_bass": 206,
+  "bass_attacks": 696,
+  "bass_attacks_in_guitar_rests": 65
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 26,
+  "longest_identical_run": 7
+ },
+ "PASS": true
+}

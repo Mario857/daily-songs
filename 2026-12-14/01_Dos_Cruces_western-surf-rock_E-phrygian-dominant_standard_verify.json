@@ -1,0 +1,159 @@
+{
+ "file": "01_Dos_Cruces_western-surf-rock_E-phrygian-dominant_standard.gp5",
+ "title": "Dos Cruces",
+ "tempo": 112,
+ "bars": 84,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x84",
+ "markers": [
+  "1:Intro: dust (bass and toms, then twang)",
+  "5:Riff: hoofbeats",
+  "13:Verse 1: the road",
+  "21:Pre-chorus 1 (the bell)",
+  "25:Chorus 1",
+  "33:Verse 2: the saloon steps",
+  "41:Pre-chorus 2",
+  "45:Chorus 2",
+  "53:Trade: the standoff (bass leads)",
+  "61:Breakdown: noon (half-time, half-note triplets)",
+  "69:Bridge: the badge",
+  "73:Final chorus",
+  "81:Outro"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (overdrive) (prog 29)",
+  "2:Twang Guitar (clean) (prog 27)",
+  "3:Trumpet (prog 56)",
+  "4:Bass (picked) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 205,
+  "sung_notes": 205,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (overdrive)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Twang Guitar (clean)": {
+   "min": 7,
+   "max": 12,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Trumpet": {
+   "min": 2,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (picked)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar (overdrive) / Twang Guitar (clean)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    3
+   ]
+  },
+  "Rhythm Guitar (overdrive) / Trumpet": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 14,
+   "compound_bars": [
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    81,
+    82,
+    83
+   ]
+  },
+  "Rhythm Guitar (overdrive) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    68
+   ]
+  },
+  "Twang Guitar (clean) / Bass (picked)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    3
+   ]
+  },
+  "Trumpet / Bass (picked)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 7,
+   "compound_bars": [
+    5,
+    7,
+    9,
+    11,
+    81,
+    83
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 304,
+  "passing/approach": 46
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 192,
+  "doubled_by_bass": 186,
+  "bass_attacks": 350,
+  "bass_attacks_in_guitar_rests": 100
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 42,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
