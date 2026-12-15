@@ -1,0 +1,176 @@
+{
+ "file": "03_Learner_Plates_pop-rock_C-major_4-4_3-4_open-C.gp5",
+ "title": "Learner Plates",
+ "tempo": 132,
+ "bars": 100,
+ "seconds": 178.2,
+ "length": "2:58.2",
+ "length_ok": true,
+ "metres": "4/4 x11, 3/4 x1, 4/4 x3, 3/4 x1, 4/4 x3, 3/4 x1, 4/4 x19, 3/4 x1, 4/4 x3, 3/4 x1, 4/4 x3, 3/4 x1, 4/4 x27, 3/4 x1, 4/4 x19, 3/4 x1, 4/4 x4",
+ "markers": [
+  "1:Intro: the car park",
+  "9:Verse 1: sixty-one",
+  "21:Pre-chorus 1",
+  "25:Chorus 1",
+  "33:Post-chorus riff",
+  "37:Verse 2: the first stall",
+  "49:Pre-chorus 2",
+  "53:Chorus 2",
+  "61:Guitar solo",
+  "69:Bridge: three months on (quarter-note triplets)",
+  "77:Final chorus",
+  "93:Tag",
+  "97:Outro"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open C) (prog 25)",
+  "2:Electric Guitar (overdrive) (prog 29)",
+  "3:Lead Guitar (clean boost) (prog 27)",
+  "4:Bass (fingered) (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 266,
+  "sung_notes": 266,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open C)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (overdrive)": {
+   "min": 0,
+   "max": 17,
+   "fast_jumps_gt4": 4,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (clean boost)": {
+   "min": 12,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (fingered)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (open C) / Electric Guitar (overdrive)": {
+   "close": 6,
+   "close_bars": [
+    2,
+    6,
+    34,
+    72,
+    98
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Acoustic Guitar (open C) / Lead Guitar (clean boost)": {
+   "close": 3,
+   "close_bars": [
+    85,
+    88,
+    89
+   ],
+   "compound": 2,
+   "compound_bars": [
+    85,
+    89
+   ]
+  },
+  "Acoustic Guitar (open C) / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    93,
+    95,
+    96
+   ]
+  },
+  "Electric Guitar (overdrive) / Lead Guitar (clean boost)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    85,
+    89
+   ]
+  },
+  "Electric Guitar (overdrive) / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    93
+   ]
+  },
+  "Lead Guitar (clean boost) / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    85,
+    89
+   ]
+  },
+  "Bass (fingered) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    93
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 439,
+  "passing/approach": 25,
+  "other_chord_tone": 20
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 210,
+  "doubled_by_bass": 185,
+  "bass_attacks": 484,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 21,
+  "longest_identical_run": 4
+ },
+ "PASS": true
+}

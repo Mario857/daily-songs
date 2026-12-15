@@ -1,0 +1,213 @@
+{
+ "file": "02_Crate_of_Sundays_jazz-rap_F-dorian_C-standard.gp5",
+ "title": "Crate of Sundays",
+ "tempo": 88,
+ "bars": 66,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x66",
+ "markers": [
+  "1:Intro: needle drop",
+  "5:Hook 1",
+  "13:Verse 1: Ruza's Sundays (16th flow)",
+  "25:Hook 2",
+  "33:Verse 2: the tape (triplet flow)",
+  "45:Bridge: Sunday lunch (3 against 4)",
+  "53:Hook 3",
+  "61:Outro: her tune"
+ ],
+ "tracks": [
+  "1:Rhodes (prog 4)",
+  "2:Guitar (clean, C standard) (prog 27)",
+  "3:Vibraphone (the hummed tune) (prog 11)",
+  "4:Bass (fingered) (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 348,
+  "sung_notes": 348,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhodes": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Guitar (clean, C standard)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Vibraphone (the hummed tune)": {
+   "min": 1,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (fingered)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhodes / Guitar (clean, C standard)": {
+   "close": 26,
+   "close_bars": [
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Rhodes / Vibraphone (the hummed tune)": {
+   "close": 1,
+   "close_bars": [
+    65
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Rhodes / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 21,
+   "compound_bars": [
+    5,
+    9,
+    25,
+    29,
+    45,
+    46,
+    53,
+    57
+   ]
+  },
+  "Rhodes / Voice": {
+   "close": 39,
+   "close_bars": [
+    7,
+    11,
+    13,
+    17,
+    19,
+    21,
+    23,
+    27,
+    31,
+    33,
+    35,
+    37,
+    39,
+    41,
+    43,
+    55,
+    59
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Guitar (clean, C standard) / Vibraphone (the hummed tune)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    6,
+    10,
+    26,
+    30,
+    54,
+    58
+   ]
+  },
+  "Vibraphone (the hummed tune) / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    46
+   ]
+  },
+  "Vibraphone (the hummed tune) / Voice": {
+   "close": 2,
+   "close_bars": [
+    35
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Bass (fingered) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    45
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 204,
+  "passing/approach": 14,
+  "other_chord_tone": 14
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 0,
+  "doubled_by_bass": 0,
+  "bass_attacks": 232,
+  "bass_attacks_in_guitar_rests": 232
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 24,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

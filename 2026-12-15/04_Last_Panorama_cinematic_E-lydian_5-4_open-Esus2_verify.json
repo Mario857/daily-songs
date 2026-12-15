@@ -1,0 +1,102 @@
+{
+ "file": "04_Last_Panorama_cinematic_E-lydian_5-4_open-Esus2.gp5",
+ "title": "Last Panorama",
+ "tempo": 100,
+ "bars": 60,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "5/4 x60",
+ "markers": [
+  "1:Intro: control room (piano 4 against 5)",
+  "5:Verse 1: six hundred days",
+  "13:Chorus 1: turn your face to the sun",
+  "21:Interlude: the dish listens",
+  "25:Verse 2: a clean white room",
+  "33:Chorus 2",
+  "41:Bridge: the picture arrives (2+3)",
+  "49:Final chorus",
+  "57:Outro: sleep"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open Esus2) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings (prog 48)",
+  "4:Bass (fingered) (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (toms and kit) (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 183,
+  "sung_notes": 183,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open Esus2)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 1,
+   "max": 18,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 1,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (fingered)": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 144,
+  "other_chord_tone": 20,
+  "passing/approach": 14
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 32,
+  "doubled_by_bass": 32,
+  "bass_attacks": 178,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 27,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}
