@@ -1,0 +1,191 @@
+{
+ "file": "03_Ferrylights_at_Half_Past_Two_afrobeat-rap_G-mixolydian_standard.gp5",
+ "title": "Ferrylights at Half Past Two",
+ "tempo": 98,
+ "bars": 74,
+ "seconds": 181.2,
+ "length": "3:01.2",
+ "length_ok": true,
+ "metres": "4/4 x74",
+ "markers": [
+  "1:Intro: the engine turns over",
+  "5:Hook 1",
+  "13:Verse 1: half past two (rap)",
+  "25:Hook 2",
+  "33:Verse 2: the girl with the trumpet case (rap)",
+  "45:Bridge: fog, the bell (3 against 4)",
+  "53:Hook 3",
+  "61:Guitar break: the harbour lights",
+  "67:Final hook"
+ ],
+ "tracks": [
+  "1:Guitar (clean, chicken scratch) (prog 27)",
+  "2:Lead Guitar (highlife line) (prog 27)",
+  "3:Organ (prog 16)",
+  "4:Bass (fingered) (prog 33)",
+  "5:Voice (rap + sung hook) (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 386,
+  "sung_notes": 386,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Guitar (clean, chicken scratch)": {
+   "min": 1,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (highlife line)": {
+   "min": 8,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Organ": {
+   "min": 0,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (fingered)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice (rap + sung hook)": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Guitar (clean, chicken scratch) / Lead Guitar (highlife line)": {
+   "close": 12,
+   "close_bars": [
+    3,
+    42,
+    57,
+    59,
+    62,
+    63,
+    71,
+    73
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Guitar (clean, chicken scratch) / Voice (rap + sung hook)": {
+   "close": 4,
+   "close_bars": [
+    11,
+    31,
+    59,
+    73
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Lead Guitar (highlife line) / Organ": {
+   "close": 12,
+   "close_bars": [
+    2,
+    3,
+    42,
+    57,
+    59,
+    63,
+    71,
+    73
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Lead Guitar (highlife line) / Bass (fingered)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 10,
+   "compound_bars": [
+    3,
+    58,
+    59,
+    63,
+    72,
+    73
+   ]
+  },
+  "Lead Guitar (highlife line) / Voice (rap + sung hook)": {
+   "close": 1,
+   "close_bars": [
+    42
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Organ / Voice (rap + sung hook)": {
+   "close": 7,
+   "close_bars": [
+    11,
+    31,
+    47,
+    49,
+    51,
+    59,
+    73
+   ],
+   "compound": 0,
+   "compound_bars": []
+  },
+  "Bass (fingered) / Voice (rap + sung hook)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 5,
+   "compound_bars": [
+    11,
+    31,
+    47,
+    59,
+    73
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 343,
+  "passing/approach": 40,
+  "other_chord_tone": 1
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 0,
+  "doubled_by_bass": 0,
+  "bass_attacks": 384,
+  "bass_attacks_in_guitar_rests": 246
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 22,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}

@@ -1,0 +1,147 @@
+{
+ "file": "01_The_Salt_Steps_groove-metal_B-dorian_drop-B.gp5",
+ "title": "The Salt Steps",
+ "tempo": 106,
+ "bars": 80,
+ "seconds": 181.1,
+ "length": "3:01.1",
+ "length_ok": true,
+ "metres": "4/4 x80",
+ "markers": [
+  "1:Intro: the pans at dusk",
+  "5:Riff: the rake (quintuplet cells)",
+  "13:Verse 1: the last harvester",
+  "21:Pre-chorus 1 (3 against 4)",
+  "25:Chorus 1",
+  "33:Verse 2: the tide comes in",
+  "41:Pre-chorus 2",
+  "45:Chorus 2",
+  "53:Trade: bass leads, guitar answers",
+  "61:Breakdown: the big tide (half-time)",
+  "69:Final chorus",
+  "77:Outro: white gold"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (distortion) (prog 30)",
+  "2:Lead Guitar (overdrive) (prog 29)",
+  "3:Bass (picked) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 179,
+  "sung_notes": 179,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (distortion)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (overdrive)": {
+   "min": 5,
+   "max": 19,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (picked)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar (distortion) / Lead Guitar (overdrive)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 21,
+   "compound_bars": [
+    40,
+    48,
+    50,
+    51,
+    72,
+    74,
+    75
+   ]
+  },
+  "Rhythm Guitar (distortion) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 19,
+   "compound_bars": [
+    18,
+    21,
+    28,
+    31,
+    38,
+    41,
+    48,
+    51,
+    72,
+    75
+   ]
+  },
+  "Lead Guitar (overdrive) / Bass (picked)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    50,
+    74
+   ]
+  },
+  "Bass (picked) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 4,
+   "compound_bars": [
+    18,
+    21,
+    38,
+    41
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 290,
+  "passing/approach": 54
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 216,
+  "doubled_by_bass": 188,
+  "bass_attacks": 344,
+  "bass_attacks_in_guitar_rests": 84
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 43,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

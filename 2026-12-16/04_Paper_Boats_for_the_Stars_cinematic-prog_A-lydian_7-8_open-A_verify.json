@@ -1,0 +1,158 @@
+{
+ "file": "04_Paper_Boats_for_the_Stars_cinematic-prog_A-lydian_7-8_open-A.gp5",
+ "title": "Paper Boats for the Stars",
+ "tempo": 105,
+ "bars": 90,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "7/8 x90",
+ "markers": [
+  "1:Intro: paper and tide",
+  "7:Verse 1: the keeper's lamp",
+  "19:Chorus 1: paper boats (3+2+2)",
+  "31:Verse 2: the November gale",
+  "43:Chorus 2 (3+2+2)",
+  "55:Storm: the lamp goes out (8th triplets)",
+  "65:Trade: bass leads, guitar answers",
+  "73:Final chorus (3+2+2)",
+  "85:Outro: one last boat"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (open A, fingerpicked) (prog 25)",
+  "2:Bass (fingered) (prog 33)",
+  "3:Piano (prog 0)",
+  "4:Strings (prog 48)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 276,
+  "sung_notes": 276,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (open A, fingerpicked)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (fingered)": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 0,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings": {
+   "min": 0,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Voice": {
+   "min": 5,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (open A, fingerpicked) / Voice": {
+   "close": 3,
+   "close_bars": [
+    22,
+    46,
+    76
+   ],
+   "compound": 6,
+   "compound_bars": [
+    22,
+    24,
+    46,
+    48,
+    76,
+    78
+   ]
+  },
+  "Bass (fingered) / Strings": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 2,
+   "compound_bars": [
+    70
+   ]
+  },
+  "Bass (fingered) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 3,
+   "compound_bars": [
+    22,
+    46,
+    76
+   ]
+  },
+  "Strings / Voice": {
+   "close": 4,
+   "close_bars": [
+    22,
+    33,
+    46,
+    76
+   ],
+   "compound": 3,
+   "compound_bars": [
+    24,
+    48,
+    78
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 230,
+  "passing/approach": 11,
+  "other_chord_tone": 7
+ },
+ "bass_onbeat_nonchord_bars": [
+  57,
+  58,
+  69,
+  70
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 18,
+  "doubled_by_bass": 18,
+  "bass_attacks": 248,
+  "bass_attacks_in_guitar_rests": 20
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 25,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}
