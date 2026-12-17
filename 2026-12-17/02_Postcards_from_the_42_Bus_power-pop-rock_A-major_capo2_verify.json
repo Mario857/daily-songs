@@ -1,0 +1,149 @@
+{
+ "file": "02_Postcards_from_the_42_Bus_power-pop-rock_A-major_capo2.gp5",
+ "title": "Postcards from the 42 Bus",
+ "tempo": 136,
+ "bars": 102,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x102",
+ "markers": [
+  "1:Intro: waiting at the curb",
+  "9:Verse 1: Tuesday morning on the 42",
+  "25:Pre-chorus 1: the window frame",
+  "33:Chorus 1: postcards from the 42",
+  "49:Verse 2: bakery cat and neon sign",
+  "65:Pre-chorus 2",
+  "73:Bridge: every stop along the line",
+  "83:Final chorus",
+  "99:Outro: slipped under his door"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (capo 2) (prog 25)",
+  "2:Electric Guitar (overdrive) (prog 29)",
+  "3:Bass (finger) (prog 33)",
+  "4:Hammond Organ (prog 16)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 311,
+  "sung_notes": 311,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (capo 2)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Guitar (overdrive)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (finger)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Hammond Organ": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (capo 2) / Bass (finger)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 14,
+   "compound_bars": [
+    25,
+    29,
+    36,
+    37,
+    44,
+    65,
+    69,
+    86,
+    87,
+    94
+   ]
+  },
+  "Electric Guitar (overdrive) / Bass (finger)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 8,
+   "compound_bars": [
+    36,
+    44,
+    86,
+    94
+   ]
+  },
+  "Bass (finger) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 6,
+   "compound_bars": [
+    25,
+    29,
+    37,
+    65,
+    69,
+    87
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 494,
+  "passing/approach": 36,
+  "other_chord_tone": 17
+ },
+ "bass_onbeat_nonchord_bars": [
+  5,
+  8,
+  99,
+  101
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 64,
+  "doubled_by_bass": 64,
+  "bass_attacks": 547,
+  "bass_attacks_in_guitar_rests": 90
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 26,
+  "longest_identical_run": 5
+ },
+ "PASS": true
+}

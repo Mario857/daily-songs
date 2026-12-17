@@ -1,0 +1,105 @@
+{
+ "file": "03_Midnight_Bodega_Chess_boom-bap-rap_G-minor_standard.gp5",
+ "title": "Midnight Bodega Chess",
+ "tempo": 92,
+ "bars": 69,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x69",
+ "markers": [
+  "1:Intro: neon awning at midnight",
+  "5:Hook 1: milk crate throne",
+  "13:Verse 1: Tarek and Devon",
+  "25:Hook 2",
+  "33:Verse 2: move twelve (triplet flow)",
+  "45:Bridge: clock ticking (3-against-16)",
+  "53:Trade: bass leads, guitar answers",
+  "58:Final hook: checkmate on the curb",
+  "66:Outro: folded board"
+ ],
+ "tracks": [
+  "1:Clean Funk Guitar (prog 27)",
+  "2:Rhodes Electric Piano (prog 4)",
+  "3:Bass (finger) (prog 33)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 246,
+  "sung_notes": 246,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Funk Guitar": {
+   "min": 1,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes Electric Piano": {
+   "min": 1,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Bass (finger)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 3,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhodes Electric Piano / Bass (finger)": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    67
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 248,
+  "other_chord_tone": 40,
+  "passing/approach": 15
+ },
+ "bass_onbeat_nonchord_bars": [
+  67,
+  69
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 0,
+  "doubled_by_bass": 0,
+  "bass_attacks": 303,
+  "bass_attacks_in_guitar_rests": 170
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 27,
+  "longest_identical_run": 6
+ },
+ "PASS": true
+}

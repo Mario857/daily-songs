@@ -1,0 +1,114 @@
+{
+ "file": "01_Iron_Foundry_groove-metal_C-sharp-phrygian_C-sharp-standard.gp5",
+ "title": "Iron Foundry",
+ "tempo": 104,
+ "bars": 78,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x78",
+ "markers": [
+  "1:Intro: the ladle floor",
+  "5:Riff: the foundry hook (quintuplet cells)",
+  "11:Verse 1: forty winters on the floor",
+  "19:Pre-chorus 1 (3 against 4)",
+  "23:Chorus 1: pour the iron red",
+  "31:Verse 2: the last shift",
+  "39:Pre-chorus 2",
+  "43:Chorus 2",
+  "51:Trade: bass leads, guitar answers",
+  "59:Breakdown: the final pour (half-time)",
+  "67:Final chorus",
+  "75:Outro: cold iron"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (distortion) (prog 30)",
+  "2:Lead Guitar (overdrive) (prog 29)",
+  "3:Bass (picked) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 193,
+  "sung_notes": 193,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (distortion)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (overdrive)": {
+   "min": 3,
+   "max": 17,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Bass (picked)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Rhythm Guitar (distortion) / Voice": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    37
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 381,
+  "passing/approach": 42
+ },
+ "bass_onbeat_nonchord_bars": [
+  2,
+  12,
+  14,
+  16,
+  36,
+  51,
+  53,
+  55,
+  57
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 250,
+  "doubled_by_bass": 250,
+  "bass_attacks": 423,
+  "bass_attacks_in_guitar_rests": 100
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 48,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
