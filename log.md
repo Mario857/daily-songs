@@ -932,3 +932,73 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: 8th-note triplet (e3) swells in the Flight climax.
   - RRG L15 crescendo (strings swell across the Flight) and L16 fingerpicking vs strumming (picked verses, strummed choruses); Mario: bass-led trade.
 - Verification (read-back): PASS. All 120 bars sum to their time signatures (5/8 or 6/8) in all 6 tracks; markers at 1/9/25/41/57/73/81/93/109; 0 notes outside G Lydian; lyrics 333 syllables = 333 sung notes; same-string collisions 0; frets acoustic 0-4, piano staff 0-15, strings staff 0-5, fretless bass 0-7, voice staff 0-14; 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar 0.
+
+## 2026-12-18
+
+### 01 — Intake Valve Five
+- File: 2026-12-18/01_Intake_Valve_Five_groove-metal_D-dorian_drop-C.gp5 (build: build_song01_intake_valve_five.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 01_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: progressive groove metal / Tool-influenced riff battle, groove-first in 4/4. Hooky repeating riff built on palm-muted power-chord 16th-quintuplets (5:4) with rests in alternating 2+3 / 3+2 permutation cells ('5D.Dd. 5dd.D. C--- D---', '5D.Dd. 5C..Dd d... G---', '5.Dd.D 5dd.C. D... F---', '5D..Dd 5d.Dd. E--- D---'), answered by wide open quarter-note power chords (D5, C5, G5, F5, E5, A5 — no B5 since F# is outside D Dorian). Verses strip back to plain palm-muted quarter notes (V1) and dotted-8th syncopated pushes (V2) with clean atmospheric swells; pre-choruses ride a 3-against-4 accent cycle; bass leads a Tool-style 4/4 trade; breakdown slams in half-time with quarter-note (T) and half-note (H) triplets.
+- Key: D Dorian (D E F G A B C; B natural is the Dorian 6th) | Tempo: 112 BPM (half-time breakdown) | Metre: 4/4 throughout | Length: 84 bars, 3:00.0
+- Tuning: Drop C guitars (D4 A3 F3 C3 G2 C2, high to low; every open string is in D Dorian); 4-string Drop C bass (F2 C2 G1 C1) an octave below
+- Tracks: Rhythm Guitar (distortion 30), Lead Guitar (overdrive 29), Clean Atmospheric Guitar (clean 27), Picked Bass (34), Voice (53, lyrics), Drums (ch 9)
+- Story: Diver-welder Miro repairs a cracked hydroelectric dam intake valve 40 metres under a frozen reservoir in winter, counting the five-pulse pressure thumps of the turbine gate overhead while his dive-bell cable hums. Hook: "In-take valve five holds / hear the tur-bine beat / welds burn white be-low / hold tight / Count the five-pulse thump / through the fro-zen stone / Mi-ro seals the seam / stay calm (C2: hold fast; Final: home now)".
+- Sections: 1 Intro: forty metres down | 5 Riff: five-pulse intake hook | 13 Verse 1: the frozen dam | 21 Pre-chorus 1: pressure rising (3 against 4) | 25 Chorus 1: intake valve five | 33 Verse 2: weld the hairline seam | 41 Pre-chorus 2: turbine overhead | 45 Chorus 2: count the five-pulse thump | 53 Trade: bass leads, guitar answers | 61 Breakdown: half-time dive bell | 69 Final chorus: surface through the ice | 77 Outro: cable humming
+- Rhythm: 16th-quintuplet (5:4) hit/chug/rest permutation cells in 2+3 / 3+2 groupings answered by open quarter-note power chords; 3-against-4 pre-chorus accent cycle; half-time breakdown with quarter-note triplets (TDDd, TGDd) and half-note triplets (HCDD, HEDC, HFED). Drums 46 distinct bars, longest identical run 3.
+- Bass approach: picked bass states the quintuplet hook solo in bars 1-2, leads odd bars (53/55/57/59) of the Tool-style 4/4 trade, and drops 55 pushes and 83 attacks into guitar rests (375 roots/5ths, 40 passing/approach, 12 other chord tones, 0 within a 4th of the guitars).
+- Doc ideas:
+  - Slow Triplets (extended to 5:4 quintuplets in the hook, plus quarter-note and half-note triplets in the half-time breakdown).
+  - Sixteenth-note permutations (varied hit/chug/rest permutation cells in 2+3 / 3+2 groupings).
+  - Polymeter sheet: 3-against-4 accent cycle in pre-choruses.
+  - Real Rhythm Guitar (Lizzio): L3 accents, L6 palm mutes, L13 rests, L15 half-time feel & crescendo fills.
+  - Understanding Meter: 4/4 simple quadruple throughout.
+- Verification (read-back): PASS. All 84 bars sum to 4/4 in all 6 tracks; 12 markers at 1/5/13/21/25/33/41/45/53/61/69/77; 0 notes outside D Dorian; lyrics 216 syllables = 216 sung notes; same-string collisions 0; frets rhythm 0-7, lead 10-15, clean 0-11, bass 0-5, voice 0-14 (0 fast jumps > 4); 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar 0.
+
+### 02 — Tandem Down the Cobbles
+- File: 2026-12-18/02_Tandem_Down_the_Cobbles_indie-pop-rock_E-major_standard.gp5 (build: build_song02_tandem_down_the_cobbles.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 02_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: upbeat indie / alt-rock pop-rock storytelling song with open-string ringing E-major voicings (E, Aadd9, C#m7, Bsus4, F#m11, G#m), three-loudness-level acoustic strumming, sparkling chord-top lead guitar, overdrive chorus punch, and four 3/4 turnaround/breath bars.
+- Key: E major (E F# G# A B C# D#) | Tempo: 124 BPM | Metre: 4/4 (90 bars) + 3/4 (4 breath bars) | Length: 94 bars, 3:00.0
+- Tuning: Standard guitars (E4 B3 G3 D3 A2 E2) and 4-string standard bass (G2 D2 A1 E1)
+- Tracks: Acoustic Guitar (25), Overdrive Rhythm Guitar (29), Clean Lead Guitar (27), Fingered Bass (33), Voice (53, lyrics), Drums (ch 9)
+- Story: Sisters Petra and Nina fix a rusted tandem bicycle from their grandfather's shed in Zagreb and race it down the cobbled Upper Town hill at sunrise before the first tram wakes up, wobbling around corners until they coast past the bakery with warm bread in the basket. Hook: "Tan-dem down the cob-bles / ring the lit-tle brass bell / wind through sis-ters hair now / fast and free / Ped-al side by side through / Za-greb wak-ing up slow".
+- Sections: 1 Intro: cobbles at sunrise | 5 Verse 1: grandpa's shed | 17 Breath 1 (3/4) | 18 Pre-chorus 1: chain clicks tight | 22 Chorus 1: tandem down the cobbles | 34 Breath 2 (3/4) | 35 Verse 2: before the first tram | 47 Breath 3 (3/4) | 48 Pre-chorus 2: bells and cobblestones | 52 Chorus 2: pedal side by side | 64 Bridge: coasting past the bakery | 74 Breath 4 (3/4) | 75 Final chorus: Upper Town at dawn | 87 Outro: freewheel to the square
+- Rhythm: A-B-A-C call-and-response sixteenth-note permutation strums (gallop 1 . & a, reverse gallop 1 e & ., off-beat . e & a) with three loudness levels (111 accent / 79 medium / 47 ghost), chord changes pushed an eighth early ('and of 4'), and four 3/4 breath bars. Drums 30 distinct bars, longest identical run 2.
+- Bass approach: bouncing fingered bass anchors changes, anticipates pushed 'and of 4' chords, and drops melodic fills into acoustic guitar's verse gaps (477 roots/5ths, 93 other chord tones, 0 on-beat non-chord bars, 28 attacks in guitar rests, 0 within a 4th of guitars).
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three loudness levels (111/79/47), chord-top melody on high strings, eighth-note anticipation pushes ('and of 4'), A-B-A-C call-and-response rhythm bars.
+  - Sixteenth-note permutations: gallop, reverse gallop, and off-beat cells.
+  - Understanding Meter: simple quadruple (4/4) punctuated by simple triple (3/4) turnaround/breath bars.
+- Verification (read-back): PASS. All 94 bars sum cleanly (90 x 4/4 + 4 x 3/4) in all 6 tracks; 14 markers; 0 notes outside E major; lyrics 354 syllables = 354 sung notes; same-string collisions 0; frets acoustic 0-6, overdrive 0-6, clean lead 7-14 (0 fast jumps > 7), bass 0-7, voice 0-14; 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar 0.
+
+### 03 — Night Train to Split
+- File: 2026-12-18/03_Night_Train_to_Split_funk-rap_C-dorian_standard.gp5 (build: build_song03_night_train_to_split.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 03_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: funk-rap / storytelling boom-bap groove with tight high-register funk guitar chops (frets 5-10), Clavinet stabs, Synth Brass lead hook, slap bass, and contrasting 16th-note vs 8th-note-triplet rap flows.
+- Key: C Dorian (C D Eb F G A Bb; A natural is the Dorian 6th; 100% diatonic funky palette: Cm7, F9, Bb6, G7sus4, Gm7, Eb, Dm7) | Tempo: 96 BPM | Metre: 4/4 throughout | Length: 72 bars, 3:00.0
+- Tuning: Standard guitar (high-register funk voicings frets 5-10) and 4-string standard bass
+- Tracks: Clean Funk Guitar (27), Clavinet (7), Synth Brass Hook (62), Slap Bass (36), Voice (53, lyrics), Drums (ch 9)
+- Story: Street magician Kiko boards the overnight sleeper train from Zagreb to Split with a velvet bag of brass coins and a missing ticket; he wins over the stern conductor and a compartment of sleepless passengers with sleight-of-hand stories until sunrise hits the Adriatic coast. Hook: "Night train roll-ing south / brass coins in his sleeve / Ki-ko deals a smile / watch and be-lieve".
+- Sections: 1 Intro: Zagreb platform nine | 5 Hook 1: night train to Split (double tresillo) | 13 Verse 1: velvet bag of brass coins | 25 Hook 2: sleight of hand in car B | 33 Verse 2: stern conductor (slow triplets) | 45 Breakdown: three coins vanish | 53 Hook 3: sunrise hits the Adriatic | 65 Outro: Split harbour at dawn
+- Rhythm: sixteenth-note permutation off-beat funk cells (. e & a, 1 . & a, . e . a) with dead-note scratches & staccato chanks (three loudness levels 111/79/47) in verses; double tresillo (3+3+3+3+4) accent pattern in hooks; Slow Triplets (8th-note triplets) in Verse 2 rap flow, Breakdown, and turnaround drum fills. Drums 21 distinct bars, longest identical run 1.
+- Bass approach: slap bass anchors beat 1 and drops funky syncopated pushes & fills into guitar rests (353 roots/5ths, 86 other chord tones, 0 on-beat non-chord bars, 132 attacks in guitar rests, 0 within a 4th of guitars).
+- Doc ideas:
+  - Sixteenth-note permutations: off-beat cells (. e & a, 1 . & a, . e . a) + double tresillo (3+3+3+3+4) in hooks.
+  - Real Rhythm Guitar (Lizzio): L6/L13 dead-note scratches, staccato chanks, and three loudness levels.
+  - Slow Triplets: 8th-note triplets in Verse 2 rap flow, Breakdown, and beat-4 drum fills.
+  - Understanding Meter: 4/4 simple quadruple boom-bap pocket.
+- Verification (read-back): PASS. All 72 bars sum to 4/4 in all 6 tracks; 8 markers; 0 notes outside C Dorian; lyrics 279 syllables = 279 sung notes; same-string collisions 0; frets funk guitar 5-10, Clavinet 3-7, Synth Brass 8-15 (0 fast jumps > 7), slap bass 0-3, voice 3-13; 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar 0.
+
+### 04 — Mount Mosor Observatory
+- File: 2026-12-18/04_Mount_Mosor_Observatory_cinematic-prog_B-aeolian_12-8_9-8_DADGAD.gp5 (build: build_song04_mount_mosor_observatory.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 04_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: cinematic progressive storytelling ballad alternating compound quadruple 12/8 and uneven aksak 9/8 (2+2+2+3) with a constant eighth note, open-ringing DADGAD acoustic guitar, polymetric piano ostinato, lush strings ensemble, and lyrical fretless bass.
+- Key: B Aeolian / natural minor (B C# D E F# G A; chords Bm7, Gadd9, D, Asus4, Em7, F#m7 — every open string of DADGAD is in B Aeolian) | Tempo: quarter = 108 BPM (eighth = 216 constant; dotted-quarter = 72 BPM in 12/8) | Metre: 12/8 (42 bars) + 9/8 aksak 2+2+2+3 (16 bars) | Length: 58 bars, 3:00.0
+- Tuning: Acoustic Guitar in DADGAD (D4 A3 G3 D3 A2 D2, high to low); Piano, Strings Ensemble, 4-string Fretless Bass (G2 D2 A1 E1), Voice, Drums
+- Tracks: Acoustic Guitar DADGAD (25), Piano (0), Strings Ensemble (48), Fretless Bass (35), Voice (53, lyrics), Drums (ch 9)
+- Story: On a freezing December night atop Mount Mosor, young astronomer Elena opens the rusted dome of the old mountain observatory during a rare meteor shower to track a comet her late mentor predicted thirty years ago; when the clouds part at 3 a.m., the tail flares green across the Adriatic sky and she logs its coordinates in his old leather notebook. Hook: "Thir-ty years in fad-ed ink / men-tors hand still guides her eye / o-ver Mo-sors fro-zen stone / keep the watch / Through the glass a faint green flare / breaks a-cross the cold sea dark / right where he said it would burn / right on time (Climax: logged in ink)".
+- Sections: 1 Intro: freezing December dome (12/8) | 5 Verse 1: the rusted shutter (12/8) | 13 Pre-chorus 1: clouds across Mosor (9/8) | 17 Chorus 1: thirty years in ink (12/8) | 25 Verse 2: his leather notebook (12/8) | 33 Pre-chorus 2: three a.m. break (9/8) | 37 Trade: comet search (9/8 polymeter) | 45 Climax: green tail over the Adriatic (12/8) | 53 Outro: coordinates logged (12/8)
+- Rhythm: 12/8 fingerpicked DADGAD arpeggios in verses vs 3-loudness-level (111/79/47) ringing strums in choruses & 9/8 aksak (2+2+2+3) pre-choruses; Piano loops a continuous 4-eighth polymetric ostinato across all 9/8 bars (4 against 9 polymeter); Climax introduces a 3-against-2 hemiola (6 quarter notes against 4 dotted-quarters in 12/8) across Piano, Bass, and Drums. Drums 24 distinct bars, longest identical run 2.
+- Bass approach: singing fretless bass leads odd bars (37/39/41/43) of the 9/8 Trade section with lyrical motifs answered by DADGAD acoustic arpeggios on even bars (201 roots/5ths, 51 other chord tones, 0 on-beat non-chord bars, 0 within a 4th of Guitar/Piano/Strings).
+- Doc ideas:
+  - Understanding Meter: compound quadruple 12/8 contrasted with uneven aksak 9/8 (2+2+2+3) at a constant eighth-note pulse.
+  - Polymeter sheet: 4-eighth piano arpeggio ostinato drifting across 9/8 bars in Pre-choruses and Trade.
+  - Slow Triplets: 3-against-2 cross-rhythm hemiola in the 12/8 Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios vs three-loudness-level (111/79/47) ringing strums and dynamic string swells.
+- Verification (read-back): PASS. All 58 bars sum cleanly (42 x 12/8 + 16 x 9/8) in all 6 tracks; 9 markers; 0 notes outside B Aeolian; lyrics 237 syllables = 237 sung notes; same-string collisions 0; frets DADGAD 0-5, piano 0-15, strings 0-12, fretless bass 0-5, voice 0-14 (0 fast jumps > 4 on all tracks); 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar/keys/strings 0.

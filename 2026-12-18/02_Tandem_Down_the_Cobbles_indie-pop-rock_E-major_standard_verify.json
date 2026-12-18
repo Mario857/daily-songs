@@ -1,0 +1,106 @@
+{
+ "file": "02_Tandem_Down_the_Cobbles_indie-pop-rock_E-major_standard.gp5",
+ "title": "Tandem Down the Cobbles",
+ "tempo": 124,
+ "bars": 94,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x16, 3/4 x1, 4/4 x16, 3/4 x1, 4/4 x12, 3/4 x1, 4/4 x26, 3/4 x1, 4/4 x20",
+ "markers": [
+  "1:Intro: cobbles at sunrise",
+  "5:Verse 1: grandpa's shed",
+  "17:Breath 1: wobble at the gate (3/4)",
+  "18:Pre-chorus 1: chain clicks tight",
+  "22:Chorus 1: tandem down the cobbles",
+  "34:Breath 2: round the stone arch (3/4)",
+  "35:Verse 2: before the first tram",
+  "47:Breath 3: tilt into the turn (3/4)",
+  "48:Pre-chorus 2: bells and cobblestones",
+  "52:Chorus 2: pedal side by side",
+  "64:Bridge: coasting past the bakery",
+  "74:Breath 4: warm bread in the basket (3/4)",
+  "75:Final chorus: Upper Town at dawn",
+  "87:Outro: freewheel to the square"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (prog 25)",
+  "2:Overdrive Rhythm Guitar (prog 29)",
+  "3:Clean Lead Guitar (prog 27)",
+  "4:Fingered Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 354,
+  "sung_notes": 354,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Overdrive Rhythm Guitar": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Lead Guitar": {
+   "min": 7,
+   "max": 14,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Fingered Bass": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 477,
+  "other_chord_tone": 93
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 388,
+  "doubled_by_bass": 340,
+  "bass_attacks": 570,
+  "bass_attacks_in_guitar_rests": 28
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 30,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

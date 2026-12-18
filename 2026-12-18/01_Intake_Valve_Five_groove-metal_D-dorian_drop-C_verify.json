@@ -1,0 +1,112 @@
+{
+ "file": "01_Intake_Valve_Five_groove-metal_D-dorian_drop-C.gp5",
+ "title": "Intake Valve Five",
+ "tempo": 112,
+ "bars": 84,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x84",
+ "markers": [
+  "1:Intro: forty metres down",
+  "5:Riff: five-pulse intake hook",
+  "13:Verse 1: the frozen dam",
+  "21:Pre-chorus 1: pressure rising (3 against 4)",
+  "25:Chorus 1: intake valve five",
+  "33:Verse 2: weld the hairline seam",
+  "41:Pre-chorus 2: turbine overhead",
+  "45:Chorus 2: count the five-pulse thump",
+  "53:Trade: bass leads, guitar answers",
+  "61:Breakdown: half-time dive bell",
+  "69:Final chorus: surface through the ice",
+  "77:Outro: cable humming"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (Drop C) (prog 30)",
+  "2:Lead Guitar (Drop C) (prog 29)",
+  "3:Clean Atmospheric Guitar (Drop C) (prog 27)",
+  "4:Picked Bass (Drop C) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 216,
+  "sung_notes": 216,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (Drop C)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Drop C)": {
+   "min": 10,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Atmospheric Guitar (Drop C)": {
+   "min": 0,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Picked Bass (Drop C)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 375,
+  "passing/approach": 40,
+  "other_chord_tone": 12
+ },
+ "bass_onbeat_nonchord_bars": [
+  1,
+  2,
+  53,
+  55,
+  57,
+  83
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 258,
+  "doubled_by_bass": 255,
+  "bass_attacks": 427,
+  "bass_attacks_in_guitar_rests": 83
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 46,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

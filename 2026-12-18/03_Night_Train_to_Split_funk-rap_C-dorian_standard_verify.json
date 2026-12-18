@@ -1,0 +1,100 @@
+{
+ "file": "03_Night_Train_to_Split_funk-rap_C-dorian_standard.gp5",
+ "title": "Night Train to Split",
+ "tempo": 96,
+ "bars": 72,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x72",
+ "markers": [
+  "1:Intro: Zagreb platform nine",
+  "5:Hook 1: night train to Split (double tresillo)",
+  "13:Verse 1: velvet bag of brass coins",
+  "25:Hook 2: sleight of hand in car B",
+  "33:Verse 2: stern conductor (slow triplets)",
+  "45:Breakdown: three coins vanish",
+  "53:Hook 3: sunrise hits the Adriatic",
+  "65:Outro: Split harbour at dawn"
+ ],
+ "tracks": [
+  "1:Clean Funk Guitar (prog 27)",
+  "2:Clavinet (prog 7)",
+  "3:Synth Brass Hook (prog 62)",
+  "4:Slap Bass (prog 36)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 279,
+  "sung_notes": 279,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Funk Guitar": {
+   "min": 5,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clavinet": {
+   "min": 3,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth Brass Hook": {
+   "min": 8,
+   "max": 15,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Slap Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 3,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 353,
+  "other_chord_tone": 86
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 289,
+  "doubled_by_bass": 210,
+  "bass_attacks": 439,
+  "bass_attacks_in_guitar_rests": 132
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 21,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}
