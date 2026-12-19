@@ -1,0 +1,105 @@
+{
+ "file": "01_Copper_Bell_at_Low_Tide_groove-metal_Eb-phrygian_Eb-standard.gp5",
+ "title": "Copper Bell at Low Tide",
+ "tempo": 108,
+ "bars": 81,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x81",
+ "markers": [
+  "1:Intro: fog on the reef",
+  "5:Riff: low-tide quintuplet hook",
+  "13:Verse 1: the crown in the coral",
+  "21:Pre-chorus 1: start the winch",
+  "25:Chorus 1: copper bell at low tide",
+  "33:Verse 2: four long centuries",
+  "41:Pre-chorus 2: through the swell",
+  "45:Chorus 2: swing once through the fog",
+  "53:Trade: bass leads, guitar answers",
+  "61:Breakdown: half-time triplet bell solo",
+  "69:Final chorus: hum across the bay",
+  "77:Outro: the tide swings it once"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar L (Eb std) (prog 30)",
+  "2:Rhythm Guitar R (Eb std, panned) (prog 30)",
+  "3:Lead Guitar (Eb std) (prog 29)",
+  "4:Pick Bass (Eb std) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 194,
+  "sung_notes": 194,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar L (Eb std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhythm Guitar R (Eb std, panned)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Eb std)": {
+   "min": 2,
+   "max": 15,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Pick Bass (Eb std)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 364,
+  "passing/approach": 34,
+  "other_chord_tone": 10
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 274,
+  "doubled_by_bass": 261,
+  "bass_attacks": 408,
+  "bass_attacks_in_guitar_rests": 88
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 45,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

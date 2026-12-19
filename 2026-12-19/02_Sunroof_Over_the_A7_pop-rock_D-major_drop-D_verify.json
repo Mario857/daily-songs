@@ -1,0 +1,117 @@
+{
+ "file": "02_Sunroof_Over_the_A7_pop-rock_D-major_drop-D.gp5",
+ "title": "Sunroof Over the A7",
+ "tempo": 132,
+ "bars": 101,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x16, 2/4 x1, 4/4 x28, 2/4 x1, 4/4 x16, 2/4 x1, 4/4 x16, 2/4 x1, 4/4 x21",
+ "markers": [
+  "1:Intro: four hundred euros",
+  "5:Verse 1: the 98 wagon",
+  "17:Stop 1 (2/4)",
+  "18:Pre-chorus 1: lightning in the mirror",
+  "22:Chorus 1: sunroof over the A7",
+  "34:Verse 2: cassettes on the dash",
+  "46:Stop 2 (2/4)",
+  "47:Pre-chorus 2: static on the radio",
+  "51:Chorus 2: outrun the summer storm",
+  "63:Stop 3 (2/4)",
+  "64:Bridge: bass break & trade past Calpe",
+  "76:Lift: quarter-note triplets",
+  "80:Stop 4 (2/4)",
+  "81:Final chorus: all the way",
+  "93:Outro: tail lights north"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Drop D) (prog 25)",
+  "2:Electric Rhythm Guitar (Drop D) (prog 29)",
+  "3:Lead Guitar (Standard) (prog 27)",
+  "4:Organ (prog 18)",
+  "5:Pick Bass (Drop D) (prog 34)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 376,
+  "sung_notes": 376,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Drop D)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Rhythm Guitar (Drop D)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Standard)": {
+   "min": 5,
+   "max": 14,
+   "fast_jumps_gt4": 1,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Organ": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Pick Bass (Drop D)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 525,
+  "other_chord_tone": 110,
+  "passing/approach": 4
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 389,
+  "doubled_by_bass": 365,
+  "bass_attacks": 639,
+  "bass_attacks_in_guitar_rests": 74
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 34,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

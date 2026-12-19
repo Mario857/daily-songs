@@ -1002,3 +1002,73 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: 3-against-2 cross-rhythm hemiola in the 12/8 Climax.
   - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios vs three-loudness-level (111/79/47) ringing strums and dynamic string swells.
 - Verification (read-back): PASS. All 58 bars sum cleanly (42 x 12/8 + 16 x 9/8) in all 6 tracks; 9 markers; 0 notes outside B Aeolian; lyrics 237 syllables = 237 sung notes; same-string collisions 0; frets DADGAD 0-5, piano 0-15, strings 0-12, fretless bass 0-5, voice 0-14 (0 fast jumps > 4 on all tracks); 3:00.0; true semitone rubs 0 and maj7 rubs 0 on every pair; bass within 4th of guitar/keys/strings 0.
+
+## 2026-12-19
+
+### 01 — Copper Bell at Low Tide
+- File: `2026-12-19/01_Copper_Bell_at_Low_Tide_groove-metal_Eb-phrygian_Eb-standard.gp5` (build script `build_song01_copper_bell_at_low_tide.py`)
+- Style: dark progressive groove metal / Tool-influenced riff battle, groove-first kept in 4/4. Hooky repeating palm-muted power-chord 16th-quintuplet (5:4) riff with rests in alternating 2+3 / 3+2 accent cells (`5E.Ee.` / `5ee.F.`, permuted on the second pass to `5.Ee.E` / `5E..Ee`) answered by wide open quarter-note power chords, a half-time triplet breakdown with a dark Phrygian lead solo, and a 4/4 Schism-style bass-vs-guitar trade.
+- Key: Eb Phrygian (Eb E Gb Ab Bb B Db; E natural is the Phrygian b2; power chords Eb5, E5, Gb5, Ab5, B5, Db5 — no Bb5 since F is outside key) | Tempo: 108 BPM | Metre: 4/4 throughout | Length: 81 bars, 3:00.0
+- Tuning: Eb Standard guitars (Eb2 Ab2 Db3 Gb3 Bb3 Eb4; every open string is in Eb Phrygian) and 4-string Eb Standard bass (Eb1 Ab1 Db2 Gb2)
+- Tracks (6): Rhythm Guitar L (Overdrive/Distortion), Rhythm Guitar R (Distortion, slightly lower velocity double), Lead Guitar (Overdrive), Pick Bass, Voice (lyrics), Drums
+- Story: A salvage crew off the Istrian coast raises a centuries-old sunken bronze bell from a reef at low tide; as the winch chains strain and the bell breaks the surface, the tide swings it once and its low hum echoes across the fog-bound harbour. Hook: "Copper bell at low tide, rise up / chains are humming tight... swing once through the fog, hum across the bay / low tide, copper bell — ring once".
+- Sections: 1 Intro: fog on the reef | 5 Riff: low-tide quintuplet hook | 13 Verse 1 | 21 Pre-chorus 1 | 25 Chorus 1 | 33 Verse 2 | 41 Pre-chorus 2 | 45 Chorus 2 | 53 Trade: bass leads, guitar answers | 61 Breakdown: half-time triplet bell solo | 69 Final chorus | 77 Outro
+- Rhythm: palm-muted 16th-quintuplet riff with rests and alternating 2+3 / 3+2 permutations contrasted with open quarter-note power chords; sparse quarters in Verse 1 vs dotted-8th pushes in Verse 2; half-time breakdown with half-note and quarter-note triplets; 4/4 bass-vs-guitar trade (bass leads odd bars, guitar + lead answer even bars). Drums 45 distinct bars, longest identical run 3.
+- Bass approach: roots under guitar accents plus 88 attacks falling in guitar rests (55 automatic pushes plus verse fills), and a hand-written chord-tone bass riff leading the odd bars of the 4/4 Trade section (0 on-beat non-chord bars, 0 within a 4th of guitar).
+- Doc ideas:
+  - Sixteenth-Note Permutations: alternating 2+3 / 3+2 quintuplet accent cells with varied rest/chug slots.
+  - Real Rhythm Guitar (Lizzio): accented power-chord hits vs palm-muted chugs at contrasting loudness levels.
+  - Slow Triplets: half-note and quarter-note triplets in the half-time breakdown.
+  - Understanding Meter: groove-first 4/4 throughout with Tool-style bass/guitar battle kept in 4/4.
+- Verification (read-back): PASS. All 81 bars sum cleanly to 4/4 in all 6 tracks; 0 notes outside Eb Phrygian; lyrics 194 syllables = 194 sung notes; same-string collisions 0; frets playable (0 jumps > 7; 0 jumps > 4 except 1 on Lead); 3:00.0; 0 semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 02 — Sunroof Over the A7
+- File: `2026-12-19/02_Sunroof_Over_the_A7_pop-rock_D-major_drop-D.gp5` (build script `build_song02_sunroof_over_the_a7.py`)
+- Style: upbeat driving heartland / garage pop-rock storytelling song with open-ringing Drop-D voicings (D, A, Bm7, G, Em7, Asus4, F#m7), three-loudness-level acoustic strumming, permuted electric off-beat stabs, punchy 2/4 stop-bars before pre-choruses/bridge/final chorus, organ lift, and a bass-only bridge break into a bass/guitar trade.
+- Key: D major (D E F# G A B C#) | Tempo: 132 BPM | Metre: 4/4 (97 bars) + 2/4 (4 stop bars at 17, 46, 63, 80) = 99 4/4-bar equivalents | Length: 101 bars, 3:00.0
+- Tuning: Drop D Acoustic Guitar & Drop D Electric Rhythm Guitar (D2 A2 D3 G3 B3 E4; every open string is in D major), Standard Lead Guitar, Organ, 4-string Drop D Pick Bass (D1 A1 D2 G2)
+- Tracks (7): Acoustic Guitar (Drop D), Electric Rhythm Guitar (Drop D), Lead Guitar, Organ, Pick Bass (Drop D), Voice (lyrics), Drums
+- Story: Two friends ("Ivo and me") buy a battered 1998 station wagon for 400 euros with a stuck-open sunroof and drive north up the coastal A-7 past Benidorm and Calpe, outrunning a summer squall while cassettes slide across the dash. Hook: "Sunroof open to the rain on the A-seven / northbound with the radio, loud and wide... Outrun the summer storm on the highway — sunroof sky".
+- Sections: 1 Intro | 5 Verse 1 | 17 Stop 1 (2/4) | 18 Pre-chorus 1 | 22 Chorus 1 | 34 Verse 2 | 46 Stop 2 (2/4) | 47 Pre-chorus 2 | 51 Chorus 2 | 63 Stop 3 (2/4) | 64 Bridge (bass-only break 64-67, bass/guitar trade 68-71, full band 72-75) | 76 Lift (quarter-note triplets) | 80 Stop 4 (2/4) | 81 Final chorus | 93 Outro
+- Rhythm: three-loudness-level acoustic strumming (111/79/47) with dead-note chucks and permuted 16th-note cells; off-beat electric stabs in Verse 2 and anticipated chorus chord pushes; four 2/4 stop-bars; quarter-note triplet vocal and organ climax in the Lift. Drums 34 distinct bars, longest identical run 2.
+- Bass approach: driving root/5th with 74 attacks in guitar rests (melodic verse fills and pickups into every 2/4 stop-bar), solo bass break in bars 64-67, and bass-led trade in bars 68-71 (0 on-beat non-chord bars, 0 within a 4th of guitar/organ).
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three-loudness-level strumming, dead-note chucks, open low-D ringing voicings.
+  - Sixteenth-Note Permutations: permuted 16th acoustic jangle and alternating electric off-beat stab patterns.
+  - Understanding Meter: simple quadruple 4/4 punctuated by four 2/4 stop-bars.
+  - Slow Triplets: quarter-note triplet vocal and organ build in the Lift.
+- Verification (read-back): PASS. All 101 bars sum cleanly (97 x 4/4 + 4 x 2/4) in all 7 tracks; 0 notes outside D major; lyrics 376 syllables = 376 sung notes; same-string collisions 0; frets playable (0 jumps > 7; 0 jumps > 4 except 1 on Lead); 3:00.0; 0 semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 03 — Velvet Static on Channel Nine
+- File: `2026-12-19/03_Velvet_Static_on_Channel_Nine_g-funk-rap_A-dorian_standard.gp5` (build script `build_song03_velvet_static.py`)
+- Style: West-Coast G-funk / jazz-hop storytelling rap groove in 4/4 with clipped high-register funk guitar chops (frets 4-10), warm Rhodes, smooth high G-funk synth lead, bouncy funk bass, and contrasting 16th-note vs 8th-note-triplet rap flows plus a polymetric 5-sixteenth Rhodes bridge.
+- Key: A Dorian (A B C D E F# G; F# is the Dorian 6th; 100% diatonic palette: Am7, D9, Gmaj7, Cmaj7, Em7, Bm7) | Tempo: 88 BPM | Metre: 4/4 throughout | Length: 66 bars, 3:00.0
+- Tuning: Standard Clean Electric Guitar (high-register funk voicings frets 4-10) and 4-string Standard Funk Bass
+- Tracks (6): Clean Electric Guitar, Rhodes, Synth Lead, Funk Bass, Voice (lyrics), Drums
+- Story: Late-night pirate radio DJ Marco broadcasts vinyl soul records from a rooftop laundry shack on Channel 9; when city inspectors triangulate his antenna during a storm, listeners across the neighbourhood tune their car stereos to his frequency and park around the block with headlights on until he finishes spinning the last side of the record. Hook: "Velvet static glow / Channel Nine tonight / park the cars and wait / headlights on / Marco spin the soul / light the rainy block / one more side to play / on the air".
+- Sections: 1 Intro: rooftop laundry shack | 5 Hook 1 | 13 Verse 1 (16th-note cadence) | 25 Hook 2 | 33 Verse 2 (8th-note triplet flow) | 45 Bridge: bass trade + 5-sixteenth Rhodes bells + quarter-note triplets | 53 Hook 3 | 61 Outro (quarter-note triplets)
+- Rhythm: four off-beat 16th-note funk guitar chop cells rotating bar to bar with dead-note scratches at three loudness levels (111/79/47); Verse 1 rides a crisp 16th-note rap grid while Verse 2 switches to an 8th-note triplet flow; Bridge layers a 5-sixteenth Rhodes bell ostinato drifting across 4/4 with quarter-note triplet synth/vocal phrasing. Drums 36 distinct bars, longest identical run 1.
+- Bass approach: anchors beat 1 then drops syncopated pushes and approach notes into guitar rests (107 bass attacks in guitar rests); leads even bars of the Bridge trade while guitar answers odd bars; uses 5ths under Gmaj7 and Cmaj7 (G/D, C/G) for zero maj7/semitone rubs (0 on-beat non-chord bars, 0 within a 4th of guitar/Rhodes).
+- Doc ideas:
+  - Sixteenth-Note Permutations: rotating off-beat 16th guitar chop cells and 16th-grid rap cadence in Verse 1.
+  - Real Rhythm Guitar (Lizzio): muted dead-note scratches and staccato chord stabs at three loudness levels.
+  - Slow Triplets: 8th-note triplet rap flow in Verse 2; quarter-note triplet synth, vocal, and cowbell figures in Bridge and Outro.
+  - Polymeter: 5-sixteenth Rhodes bell cell drifting across the 8-bar 4/4 Bridge.
+- Verification (read-back): PASS. All 66 bars sum cleanly to 4/4 in all 6 tracks; 0 notes outside A Dorian; lyrics 279 syllables = 279 sung notes; same-string collisions 0; frets playable (0 jumps > 4 on every track); 3:00.0; 0 semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 04 — The Glassblower of Murano
+- File: `2026-12-19/04_The_Glassblower_of_Murano_cinematic-prog_C-aeolian_3-4_5-4_open-Cm.gp5` (build script `build_song04_glassblower_of_murano.py`)
+- Style: cinematic chamber-prog storytelling piece alternating simple triple 3/4 and additive 5/4 (grouped 3+2 in choruses/bridge, regrouped 2+3 in the trade and climax) at a constant quarter-note pulse, with Open C Minor acoustic guitar, polymetric 3-eighth piano glass-chimes, lush strings ensemble, and singing fretless bass.
+- Key: C Aeolian / natural minor (C D Eb F G Ab Bb; chords Cm, Abmaj7, Fm7, Bb, Eb, Gm7) | Tempo: quarter = 114 BPM (constant quarter note) | Metre: 3/4 (42 bars) + 5/4 (43 bars) = 341 quarters | Length: 85 bars, 2:59.5
+- Tuning: Acoustic Guitar in Open C Minor (C2 G2 C3 G3 C4 Eb4 — every open string is in C Aeolian; low C2 kept muted so fretless bass stays >= 4th below), Piano, Strings Ensemble, 4-string Standard Fretless Bass (E1 A1 D2 G2)
+- Tracks (6): Acoustic Guitar (Open Cm), Piano, Strings Ensemble, Fretless Bass, Voice (lyrics), Drums
+- Story: On a foggy winter morning on Murano, aging glassblower Lorenzo lights his furnace one last time to blow a single cobalt-blue chandelier before handing the blowpipe to his apprentice Chiara; as the molten glass cools from blinding orange to midnight blue, he teaches her to breathe with the fire rather than fight it. Hook: "Breathe with the fire Chiara / do not fight the flame / let the orange turn to blue / slowly cool / cobalt in the darkness / light above the sea / one breath more then it is yours / hold it true".
+- Sections: 1 Intro (3/4) | 5 Verse 1 (3/4) | 17 Chorus 1 (5/4, 3+2) | 25 Verse 2 (3/4) | 37 Chorus 2 (5/4, 3+2) | 45 Bridge (5/4, 3+2: glass-chime polymeter) | 54 Trade (5/4, 2+3) | 62 Interlude: blowpipe changes hands (3/4) | 68 Climax: orange to midnight blue (5/4, 2+3, quarter-note triplets) | 78 Outro (3/4)
+- Rhythm: fingerpicked Open-Cm arpeggios in 3/4 verses vs three-loudness-level (111/79/47) ringing strums in 5/4 choruses; 5/4 regroups from 3+2 to 2+3 for the Trade and Climax; Piano loops a 3-eighth glass-chime ostinato across the 10 eighths of each 5/4 bar in Bridge and Climax (3 against 10 polymeter); Strings and Voice swell in quarter-note triplets in the Climax. Drums 24 distinct bars, longest identical run 2.
+- Bass approach: lyrical singing fretless bass with chord tones on every beat, leading odd bars (54, 56, 58, 60) of the 5/4 Trade section answered by Open-Cm acoustic arpeggios on even bars (24 bass attacks in guitar rests, 0 on-beat non-chord bars, 0 within a 4th of guitar/piano/strings).
+- Doc ideas:
+  - Understanding Meter: simple triple 3/4 expanding into additive 5/4 (3+2) and regrouping to 2+3 at a constant quarter-note pulse.
+  - Polymeter: 3-eighth piano chime ostinato drifting across 5/4 bars in Bridge and Climax.
+  - Slow Triplets: quarter-note triplet swells in strings and voice during the Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios in verses vs three-loudness-level (111/79/47) ringing strums in choruses.
+- Verification (read-back): PASS. All 85 bars sum cleanly (42 x 3/4 + 43 x 5/4) in all 6 tracks; 0 notes outside C Aeolian; lyrics 266 syllables = 266 sung notes; same-string collisions 0; frets Open-Cm acoustic 0-5, fretless bass 0-4 (0 fast jumps > 4 on all tracks); 2:59.5; 0 semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.

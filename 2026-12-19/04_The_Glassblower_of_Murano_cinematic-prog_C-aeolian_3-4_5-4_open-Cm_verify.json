@@ -1,0 +1,102 @@
+{
+ "file": "04_The_Glassblower_of_Murano_cinematic-prog_C-aeolian_3-4_5-4_open-Cm.gp5",
+ "title": "The Glassblower of Murano",
+ "tempo": 114,
+ "bars": 85,
+ "seconds": 179.5,
+ "length": "2:59.5",
+ "length_ok": true,
+ "metres": "3/4 x16, 5/4 x8, 3/4 x12, 5/4 x25, 3/4 x6, 5/4 x10, 3/4 x8",
+ "markers": [
+  "1:Intro: fog on the lagoon (3/4)",
+  "5:Verse 1: one last fire (3/4)",
+  "17:Chorus 1: breathe with the fire (5/4 3+2)",
+  "25:Verse 2: gather on the pipe (3/4)",
+  "37:Chorus 2: breathe with the fire (5/4 3+2)",
+  "45:Bridge: glass chimes (5/4 3+2, 3-eighth polymeter)",
+  "54:Trade: bass and guitar (5/4 2+3)",
+  "62:Interlude: the blowpipe changes hands (3/4)",
+  "68:Climax: orange to midnight blue (5/4 2+3, q-triplets)",
+  "78:Outro: cobalt chandelier (3/4)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Open Cm) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings Ensemble (prog 48)",
+  "4:Fretless Bass (prog 35)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 266,
+  "sung_notes": 266,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Open Cm)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 3,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings Ensemble": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fretless Bass": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 4,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "other_chord_tone": 80,
+  "root_or_5th": 203
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 70,
+  "doubled_by_bass": 70,
+  "bass_attacks": 283,
+  "bass_attacks_in_guitar_rests": 24
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 24,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

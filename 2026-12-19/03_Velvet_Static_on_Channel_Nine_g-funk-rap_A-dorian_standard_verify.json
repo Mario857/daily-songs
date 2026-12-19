@@ -1,0 +1,100 @@
+{
+ "file": "03_Velvet_Static_on_Channel_Nine_g-funk-rap_A-dorian_standard.gp5",
+ "title": "Velvet Static on Channel Nine",
+ "tempo": 88,
+ "bars": 66,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x66",
+ "markers": [
+  "1:Intro: rooftop laundry shack",
+  "5:Hook 1: velvet static (Channel Nine)",
+  "13:Verse 1: wire on the pipe (16th cadence)",
+  "25:Hook 2: velvet static",
+  "33:Verse 2: storm and inspectors (8th triplets)",
+  "45:Bridge: bass trade + 5/16 Rhodes bells (q-triplets)",
+  "53:Hook 3: headlights round the block",
+  "61:Outro: last side spins (q-triplets)"
+ ],
+ "tracks": [
+  "1:Clean Electric Guitar (prog 27)",
+  "2:Rhodes (prog 4)",
+  "3:Synth Lead (prog 81)",
+  "4:Funk Bass (prog 36)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 279,
+  "sung_notes": 279,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Electric Guitar": {
+   "min": 4,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes": {
+   "min": 3,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth Lead": {
+   "min": 8,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Funk Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 322,
+  "other_chord_tone": 88
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 257,
+  "doubled_by_bass": 154,
+  "bass_attacks": 410,
+  "bass_attacks_in_guitar_rests": 107
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 36,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}
