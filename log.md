@@ -1072,3 +1072,76 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: quarter-note triplet swells in strings and voice during the Climax.
   - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios in verses vs three-loudness-level (111/79/47) ringing strums in choruses.
 - Verification (read-back): PASS. All 85 bars sum cleanly (42 x 3/4 + 43 x 5/4) in all 6 tracks; 0 notes outside C Aeolian; lyrics 266 syllables = 266 sung notes; same-string collisions 0; frets Open-Cm acoustic 0-5, fretless bass 0-4 (0 fast jumps > 4 on all tracks); 2:59.5; 0 semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+## 2026-12-20
+
+### 01 — Anvil of the Fifth Gate
+- File: 2026-12-20/01_Anvil_of_the_Fifth_Gate_groove-metal_F-sharp-aeolian_B-standard.gp5 (build: build_song01_anvil_of_the_fifth_gate.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 01_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: progressive groove metal / Tool-influenced riff battle, groove-first in 4/4. Hooky repeating riff built on palm-muted power-chord 16th-quintuplets (5:4) with rests in varied alternating 2+3 / 3+2 permutation cells answered by wide open quarter-note power chords (F#5, D5, E5, B5, A5, C#5 — no G#5 since D# is outside F# Aeolian); 3-against-4 polymeter pre-chorus accent cycle; Tool-style 4/4 bass-vs-guitar trade; heavy half-time breakdown with quarter-note and half-note triplets.
+- Key: F# Aeolian / natural minor (F# G# A B C# D E) | Tempo: 116 BPM (half-time breakdown) | Metre: 4/4 throughout | Length: 88 bars, 3:02.1
+- Tuning: B Standard guitars (B3 F#3 D3 A2 E2 B1, MIDI [59, 54, 50, 45, 40, 35]; every open string is in F# Aeolian); 4-string B Standard bass (D2 A1 E1 B0, MIDI [38, 33, 28, 23])
+- Tracks: Rhythm Guitar (distortion 30), Lead Guitar (overdrive 29), Clean Atmospheric Guitar (clean 27), Picked Bass (34), Voice (53, lyrics), Drums (ch 9)
+- Story: Blacksmith-apprentice Branko runs the hydraulic drop-hammer at the fifth gate of an old mountain tunnel railway, forging iron tie-plates through a December blizzard while counting the five-pulse steam exhaust of the press. Hook: "Anvil of the fifth gate, strike down / five bursts of the steam / forge the iron through winter on the pass / fifth gate anvil rings."
+- Sections: 1 Intro: steam at the fifth gate | 5 Riff 1: five-pulse drop hammer | 13 Verse 1: Branko at the press | 21 Pre-chorus 1: three-against-four steam | 25 Chorus 1: anvil of the fifth gate | 33 Riff 2: iron tie-plates | 37 Verse 2: snow on the tunnel rails | 45 Pre-chorus 2: pressure on the gauge | 49 Chorus 2: strike the five-pulse iron | 57 Trade: bass leads, guitar answers | 65 Breakdown: half-time triplet forge | 73 Final chorus: anvil of the fifth gate | 81 Outro: five exhausts into the storm
+- Rhythm: 16th-quintuplet (5:4) varied hit/chug/rest permutation cells in 2+3 / 3+2 groupings answered by open quarter-note power chords; 3-against-4 pre-chorus polymeter accent cycle; half-time breakdown with quarter-note and half-note triplets. Drums 55 distinct bars, longest identical run 3.
+- Bass approach: picked bass leads odd bars (57, 59, 61, 63) of the 4/4 Trade while guitars answer even bars, and drops 53 auto-pushes / 66 attacks into guitar rests (0 within a 4th of guitars).
+- Doc ideas:
+  - Slow Triplets: 5:4 quintuplets in the hook, plus quarter-note and half-note triplets in the half-time breakdown.
+  - Sixteenth-note permutations: varied hit/chug/rest permutation cells in 2+3 / 3+2 groupings.
+  - Polymeter: 3-against-4 accent cycle across 4 bars in pre-choruses.
+  - Real Rhythm Guitar (Lizzio): accents, palm mutes, rests, half-time feel & crescendo fills.
+  - Understanding Meter: simple quadruple 4/4 throughout.
+- Verification (read-back): PASS. All 88 bars sum to 4/4 in all 6 tracks; 0 notes outside F# Aeolian; lyrics 194 syllables = 194 sung notes; same-string collisions 0; frets rhythm 0-5, lead 10-15, clean 0-7, bass 0-5, voice 7-15 (0 fast jumps > 4); 3:02.1; 0 true semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 02 — Secondhand Polaroids
+- File: 2026-12-20/02_Secondhand_Polaroids_pop-rock_F-major_capo5.gp5 (build: build_song02_secondhand_polaroids.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 02_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: upbeat surf-inflected indie pop-rock storytelling song. Capo-5 steel acoustic strums 16th-note permutation jangle patterns at three loudness levels (111/79/47) with dead-note chucks while its top string carries a singable chord melody; 3-against-4 polymeter pre-chorus ending in a 2-beat stop; double-tresillo (3+3+3+3+4) chorus hook; half-time bridge with quarter-note triplet swells; 4/4 bass-vs-guitar trade before final chorus.
+- Key: F major (F G A Bb C D E; diatonic chords F, C, Dm7, Bb, Gm7, Csus4, Am7) | Tempo: 134 BPM | Metre: 4/4 throughout | Length: 100 bars, 2:59.1
+- Tuning: Steel Acoustic & Electric Rhythm in Standard with CAPO 5 (offset = 5; open C/G/Am7/F/Dm7/Gsus4/Em7 shapes sound F/C/Dm7/Bb/Gm7/Csus4/Am7); Standard Lead Guitar, Organ, 4-string Standard Bass (no capo)
+- Tracks: Steel Acoustic Guitar Capo 5 (25), Electric Rhythm Guitar Capo 5 (29), Lead Guitar (27), Organ (18), Picked Bass (34), Voice (53, lyrics), Drums (ch 9)
+- Story: Cleaning out a flea-market camera box in Valencia, Marta finds an undeveloped 1994 instant film pack showing a stranger's coastal summer road trip, retraces the landmarks on a sunny Sunday, and leaves copies at the old harbour post office. Hook: "Secondhand Polaroids, shining in the bright sun / coastal road from back then / follow every landmark down Valencia harbour / ninety-four still smiling."
+- Sections: 1 Intro: flea-market camera box | 5 Verse 1: Valencia Sunday market | 17 Pre-chorus 1: three-against-four shutter | 21 Chorus 1: secondhand Polaroids | 33 Verse 2: retracing the 94 coast | 45 Pre-chorus 2: sunlight on the print | 49 Chorus 2: ninety-four summer road | 61 Bridge: half-time triplet swells | 69 Trade: bass leads, guitar answers | 77 Final chorus: leave them by the harbour | 89 Outro: harbour post office
+- Rhythm: 16th-note permutation jangle cells at 111/79/47 with dead-note chucks on 2 & 4 and top-string melody (A4/C5/Bb4); 3-against-4 pre-chorus with 2-beat stop; double-tresillo (3+3+3+3+4) chorus; half-time quarter-note triplet bridge swells. Drums 41 distinct bars, longest identical run 2.
+- Bass approach: picked bass drops melodic pushes/fills into guitar rests throughout (70 attacks in guitar rests) and leads odd bars (69, 71, 73, 75) of the 4/4 Trade (0 within a 4th of guitars).
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three-loudness-level strumming (111/79/47), dead-note chucks, top-string chord melody, rests & stops.
+  - Sixteenth-note permutations: jangle cells & double-tresillo (3+3+3+3+4) chorus.
+  - Polymeter: 3-against-4 pre-chorus accent figure.
+  - Slow Triplets: quarter-note triplet swells in the half-time bridge.
+  - Understanding Meter: simple quadruple 4/4 throughout.
+- Verification (read-back): PASS. All 100 bars sum to 4/4 in all 7 tracks; 0 notes outside F major (Capo-5 pitch offset verified); lyrics 327 syllables = 327 sung notes; same-string collisions 0; frets acoustic 0-3, electric 0-3, lead 6-13, organ 3-8, bass 0-3, voice 1-14 (0 fast jumps > 4); 2:59.1; 0 true semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 03 — Subway Sax on Line Four
+- File: 2026-12-20/03_Subway_Sax_on_Line_Four_jazz-rap_E-dorian_standard.gp5 (build: build_song03_subway_sax.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 03_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: East-Coast jazz-rap / boom-bap storytelling groove in 4/4. Clean guitar plays rotated off-beat high-register 16th-note funk/jazz chops (frets 5-10) with dead-note chucks (111/79/47) and rests; Rhodes plays warm Dorian extended voicings (Em7, A9, Dmaj7, Gmaj7, Bm7, F#m7); Tenor Sax carries the recurring jazz-rap motif and 3-against-4 dotted-eighth bridge syncopations; rap-sung verses contrast 16th-note permutation flows (V1) with 8th-note triplet flows (V2); Hook 3 layers platform handclaps.
+- Key: E Dorian (E F# G A B C# D; C# is the Dorian 6th) | Tempo: 94 BPM | Metre: 4/4 throughout | Length: 72 bars, 3:03.8
+- Tuning: Standard Clean Jazz Guitar (high-register voicings frets 5-10) and 4-string Standard Fingered Bass
+- Tracks: Clean Jazz Guitar (27), Rhodes Electric Piano (4), Tenor Sax (66), Fingered Bass (33), Voice (53, lyrics), Drums (ch 9)
+- Story: Retired brass player Oscar plays warm Dorian riffs under the tiled archway on Metro Line 4 during rainy rush hour while commuters rush past—until a power outage stalls the trains for twenty minutes and the whole platform claps a pocket groove in the amber emergency lights. Hook: "Subway sax on Line Four / rain on the stairs / warm brass in the tile arch / pause if you dare..."
+- Sections: 1 Intro: Line Four tiled archway | 5 Hook 1: subway sax on Line Four | 13 Verse 1: Oscar in the rain (16th flow) | 25 Hook 2: subway sax on Line Four | 33 Verse 2: power outage on the line (8th triplets) | 45 Bridge: amber emergency lights (3v4 dotted-8th + q3) | 53 Trade: bass vs guitar pocket battle | 61 Hook 3: whole platform claps together | 69 Outro: train doors roll open
+- Rhythm: rotated 16th-note permutation guitar chops with dead-note chucks at 111/79/47; Verse 1 16th-note rap flow vs Verse 2 8th-note triplet flow; 3-against-4 dotted-eighth Rhodes/sax bridge syncopation + quarter-note triplet horn/vocal swells. Drums 52 distinct bars, longest identical run 1.
+- Bass approach: fingered pocket bass drops syncopated pushes and stepwise fills into guitar gaps (100 attacks in guitar rests, 29 stepwise approaches, 0 onbeat non-chord bars, 0 within a 4th of guitar) and leads odd bars (53, 55, 57, 59) of the 4/4 Trade.
+- Doc ideas:
+  - Sixteenth-note permutations: rotated 16th guitar chop cells & Verse 1 rap flow.
+  - Real Rhythm Guitar (Lizzio): dead-note chucks, accents, rests & space.
+  - Polymeter: 3-against-4 dotted-eighth Rhodes & Tenor Sax syncopation in Bridge.
+  - Slow Triplets: 8th-note triplet rap flow in Verse 2 + quarter-note triplet horn/vocal swells in Bridge & Outro.
+  - Understanding Meter: simple quadruple 4/4 boom-bap pocket.
+- Verification (read-back): PASS. All 72 bars sum to 4/4 in all 6 tracks; 0 notes outside E Dorian; lyrics 278 syllables = 278 sung notes; same-string collisions 0; frets guitar 5-10, bass 0-5 (0 fast jumps > 4 on all tracks); 3:03.8; 0 true semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 04 — Lanterns on the Salt Marsh
+- File: 2026-12-20/04_Lanterns_on_the_Salt_Marsh_cinematic-prog_D-lydian_6-8_7-8_open-D.gp5 (build: build_song04_lanterns_on_the_salt_marsh.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 04_..._verify.json, rubs_exact.py, bass_approach.py, check_strings.py)
+- Style: cinematic progressive folk-rock storytelling ballad alternating compound double 6/8 (Intro, Verses, Outro) and additive 7/8 (grouped 2+2+3 in Choruses/Bridge, regrouped 3+2+2 in Trade/Climax) at a constant eighth-note pulse. Open-D steel acoustic fingerpicks flowing 6/8 arpeggios and opens into three-loudness-level (111/79/47) ringing 7/8 strums; Piano loops a shimmering 5-eighth lantern-chime ostinato across 7/8 (5v7) and 6/8 (5v6); Strings & Voice swell in quarter-note triplets in the Climax.
+- Key: D Lydian (D E F# G# A B C#; G# is the Lydian #4; signature I-II lift D - E, plus Bm7, F#m7, A, C#m7) | Tempo: quarter = 112 BPM (constant eighth = 224 BPM) | Metre: 6/8 (52 bars) + 7/8 (52 bars) = 104 bars (676 eighths) | Length: 3:01.1
+- Tuning: Steel Acoustic Guitar in Open D (D4 A3 F#3 D3 A2 D2; every open string is in D Lydian; low D2 muted so fretless bass stays >= 4th below); Piano, Strings Ensemble, 4-string Standard Fretless Bass
+- Tracks: Acoustic Guitar Open D (25), Piano (0), Strings Ensemble (48), Fretless Bass (35), Voice (53, lyrics), Drums (ch 9)
+- Story: On the shortest night of December, two siblings walk the wooden boardwalk over the Camargue salt marshes with paper lanterns to guide the winter flamingos back from the fog-bound lagoon before the frost sets in. Hook: "Lanterns on the marsh / burn through winter fog / follow the warm light / back to shore..."
+- Sections: 1 Intro: wooden boardwalk in the fog (6/8) | 9 Verse 1: shortest night of December (6/8) | 25 Chorus 1: paper lanterns over the marsh (7/8, 2+2+3) | 37 Verse 2: wingbeats in the winter mist (6/8) | 53 Chorus 2: paper lanterns over the marsh (7/8, 2+2+3) | 65 Bridge: five-eighth lantern chime (7/8, 2+2+3, 5v7 polymeter) | 73 Trade: fretless bass vs Open-D acoustic (7/8, 3+2+2) | 81 Climax: flamingos rise through frost (7/8, 3+2+2, 5v7 + q3 swells) | 93 Outro: frost on the boardwalk (6/8, 5v6 chime fade)
+- Rhythm: fingerpicked Open-D arpeggios in 6/8 vs three-loudness-level (111/79/47) ringing strums in 7/8; 7/8 regroups 2+2+3 -> 3+2+2 for Trade & Climax; Piano loops a 5-eighth lantern-chime ostinato across 7/8 and 6/8 bars (5v7 / 5v6 polymeter); Strings & Voice swell in quarter-note triplets in Climax. Drums 48 distinct bars, longest identical run 1.
+- Bass approach: lyrical fretless bass with 42 stepwise approaches (all 1-2 semitones, 0 non-stepwise jumps, 0 onbeat non-chord bars, 0 within a 4th of acoustic), leading odd bars (73, 75, 77, 79) of the 7/8 (3+2+2) Trade answered by Open-D acoustic on even bars.
+- Doc ideas:
+  - Understanding Meter: compound double 6/8 alternating with additive 7/8 (2+2+3 and regrouped 3+2+2) at a constant eighth-note pulse.
+  - Polymeter: 5-eighth piano lantern-chime ostinato drifting across 7/8 (Bridge/Climax) and 6/8 (Outro).
+  - Slow Triplets: quarter-note triplet swells in Strings Ensemble & Voice during the Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios in 6/8 verses vs three-loudness-level (111/79/47) ringing strums in 7/8 choruses.
+- Verification (read-back): PASS. All 104 bars sum cleanly (52 x 6/8 + 52 x 7/8) in all 6 tracks; 0 notes outside D Lydian; lyrics 318 syllables = 318 sung notes; same-string collisions 0; frets Open-D acoustic 0-4, fretless bass 0-9 (0 fast jumps > 4 on all tracks); 3:01.1; 0 true semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.

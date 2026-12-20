@@ -1,0 +1,144 @@
+{
+ "file": "02_Secondhand_Polaroids_pop-rock_F-major_capo5.gp5",
+ "title": "Secondhand Polaroids",
+ "tempo": 134,
+ "bars": 100,
+ "seconds": 179.1,
+ "length": "2:59.1",
+ "length_ok": true,
+ "metres": "4/4 x100",
+ "markers": [
+  "1:Intro: flea-market camera box",
+  "5:Verse 1: Valencia Sunday market",
+  "17:Pre-chorus 1: three-against-four shutter",
+  "21:Chorus 1: secondhand Polaroids",
+  "33:Verse 2: retracing the 94 coast",
+  "45:Pre-chorus 2: sunlight on the print",
+  "49:Chorus 2: ninety-four summer road",
+  "61:Bridge: half-time triplet swells",
+  "69:Trade: bass leads, guitar answers",
+  "77:Final chorus: leave them by the harbour",
+  "89:Outro: harbour post office"
+ ],
+ "tracks": [
+  "1:Steel Acoustic Guitar (Capo 5) (prog 25)",
+  "2:Electric Rhythm Guitar (Capo 5) (prog 29)",
+  "3:Lead Guitar (Standard) (prog 27)",
+  "4:Organ (prog 18)",
+  "5:Picked Bass (Standard) (prog 34)",
+  "6:Voice (prog 53)",
+  "7:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 6,
+  "syllables": 327,
+  "sung_notes": 327,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Steel Acoustic Guitar (Capo 5)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Rhythm Guitar (Capo 5)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Standard)": {
+   "min": 6,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Organ": {
+   "min": 3,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Picked Bass (Standard)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 1,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 444,
+  "passing/approach": 78,
+  "other_chord_tone": 37
+ },
+ "bass_onbeat_nonchord_bars": [
+  4,
+  5,
+  6,
+  9,
+  10,
+  14,
+  15,
+  21,
+  22,
+  25,
+  26,
+  27,
+  30,
+  31,
+  33,
+  34,
+  37,
+  38,
+  42,
+  43,
+  49,
+  50,
+  53,
+  54,
+  55,
+  58,
+  59,
+  70,
+  72,
+  73
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 325,
+  "doubled_by_bass": 317,
+  "bass_attacks": 559,
+  "bass_attacks_in_guitar_rests": 70
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 41,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

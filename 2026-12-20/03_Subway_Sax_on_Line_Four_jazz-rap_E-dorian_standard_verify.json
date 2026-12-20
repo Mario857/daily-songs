@@ -1,0 +1,138 @@
+{
+ "file": "03_Subway_Sax_on_Line_Four_jazz-rap_E-dorian_standard.gp5",
+ "title": "Subway Sax on Line Four",
+ "tempo": 94,
+ "bars": 72,
+ "seconds": 183.8,
+ "length": "3:03.8",
+ "length_ok": true,
+ "metres": "4/4 x72",
+ "markers": [
+  "1:Intro: Line Four tiled archway",
+  "5:Hook 1: subway sax on Line Four",
+  "13:Verse 1: Oscar in the rain (16th flow)",
+  "25:Hook 2: subway sax on Line Four",
+  "33:Verse 2: power outage on the line (8th triplets)",
+  "45:Bridge: amber emergency lights (3v4 dotted-8th + q3)",
+  "53:Trade: bass vs guitar pocket battle",
+  "61:Hook 3: whole platform claps together",
+  "69:Outro: train doors roll open"
+ ],
+ "tracks": [
+  "1:Clean Jazz Guitar (prog 27)",
+  "2:Rhodes Electric Piano (prog 4)",
+  "3:Tenor Sax (prog 66)",
+  "4:Fingered Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 278,
+  "sung_notes": 278,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Jazz Guitar": {
+   "min": 5,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes Electric Piano": {
+   "min": 3,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Tenor Sax": {
+   "min": 3,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fingered Bass": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Clean Jazz Guitar / Fingered Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 49,
+   "compound_bars": [
+    2,
+    4,
+    7,
+    10,
+    11,
+    14,
+    16,
+    17,
+    21,
+    24,
+    27,
+    30,
+    31,
+    37,
+    41,
+    45,
+    49,
+    56,
+    57,
+    58
+   ]
+  },
+  "Rhodes Electric Piano / Fingered Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 1,
+   "compound_bars": [
+    52
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 301,
+  "other_chord_tone": 98,
+  "passing/approach": 29
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 224,
+  "doubled_by_bass": 109,
+  "bass_attacks": 428,
+  "bass_attacks_in_guitar_rests": 100
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 52,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}

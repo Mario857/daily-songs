@@ -1,0 +1,144 @@
+{
+ "file": "04_Lanterns_on_the_Salt_Marsh_cinematic-prog_D-lydian_6-8_7-8_open-D.gp5",
+ "title": "Lanterns on the Salt Marsh",
+ "tempo": 112,
+ "bars": 104,
+ "seconds": 181.1,
+ "length": "3:01.1",
+ "length_ok": true,
+ "metres": "6/8 x24, 7/8 x12, 6/8 x16, 7/8 x40, 6/8 x12",
+ "markers": [
+  "1:Intro: wooden boardwalk in the fog (6/8)",
+  "9:Verse 1: shortest night of December (6/8)",
+  "25:Chorus 1: paper lanterns over the marsh (7/8 2+2+3)",
+  "37:Verse 2: wingbeats in the winter mist (6/8)",
+  "53:Chorus 2: paper lanterns over the marsh (7/8 2+2+3)",
+  "65:Bridge: five-eighth lantern chime (7/8 2+2+3, 5v7)",
+  "73:Trade: fretless bass vs Open-D acoustic (7/8 3+2+2)",
+  "81:Climax: flamingos rise through frost (7/8 3+2+2, 5v7 + q3)",
+  "93:Outro: frost on the boardwalk (6/8, 5v6 chime)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Open D) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings Ensemble (prog 48)",
+  "4:Fretless Bass (prog 35)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 318,
+  "sung_notes": 318,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Open D)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 5,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings Ensemble": {
+   "min": 4,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fretless Bass": {
+   "min": 0,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {
+  "Acoustic Guitar (Open D) / Fretless Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 5,
+   "compound_bars": [
+    10,
+    15,
+    38,
+    43,
+    96
+   ]
+  },
+  "Piano / Fretless Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 5,
+   "compound_bars": [
+    28,
+    32,
+    36,
+    56,
+    60
+   ]
+  },
+  "Strings Ensemble / Fretless Bass": {
+   "close": 0,
+   "close_bars": [],
+   "compound": 10,
+   "compound_bars": [
+    28,
+    32,
+    36,
+    56,
+    60,
+    84,
+    88,
+    92,
+    96,
+    100
+   ]
+  }
+ },
+ "bass_notes": {
+  "root_or_5th": 299,
+  "passing/approach": 42,
+  "other_chord_tone": 131
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 112,
+  "doubled_by_bass": 88,
+  "bass_attacks": 472,
+  "bass_attacks_in_guitar_rests": 20
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 48,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}
