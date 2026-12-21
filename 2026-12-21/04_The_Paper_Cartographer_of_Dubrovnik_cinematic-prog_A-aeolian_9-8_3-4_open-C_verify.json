@@ -1,0 +1,106 @@
+{
+ "file": "04_The_Paper_Cartographer_of_Dubrovnik_cinematic-prog_A-aeolian_9-8_3-4_open-C.gp5",
+ "title": "The Paper Cartographer of Dubrovnik",
+ "tempo": 114,
+ "bars": 88,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "3/4 x8, 9/8 x20, 3/4 x4, 9/8 x32, 3/4 x24",
+ "markers": [
+  "1:Intro: linen and copper wire (3/4)",
+  "9:Verse 1: Jakov reads the reefs (9/8 2+2+2+3)",
+  "21:Chorus 1: maps you read by hand (9/8 3+2+2+2)",
+  "29:Interlude: tower window (3/4)",
+  "33:Verse 2: the jugo blows (9/8 2+2+2+3)",
+  "45:Chorus 2: maps you read by hand (9/8 3+2+2+2)",
+  "53:Bridge: four-eighth piano drift (9/8 2+2+2+3, 4v9)",
+  "61:Trade: fretless bass vs Open-C acoustic (9/8 3+2+2+2)",
+  "65:Climax: fingertips on the chart (3/4, q3 swells, 4v6)",
+  "81:Outro: safe at the city walls (3/4)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Open C) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings Ensemble (prog 48)",
+  "4:Fretless Bass (prog 35)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 241,
+  "sung_notes": 241,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Open C)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 3,
+   "max": 15,
+   "fast_jumps_gt4": 2,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings Ensemble": {
+   "min": 3,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fretless Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 309,
+  "other_chord_tone": 23,
+  "passing/approach": 24
+ },
+ "bass_onbeat_nonchord_bars": [
+  61,
+  63
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 110,
+  "doubled_by_bass": 94,
+  "bass_attacks": 356,
+  "bass_attacks_in_guitar_rests": 4
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 56,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

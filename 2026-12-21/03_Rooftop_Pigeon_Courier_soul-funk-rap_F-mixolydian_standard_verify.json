@@ -1,0 +1,102 @@
+{
+ "file": "03_Rooftop_Pigeon_Courier_soul-funk-rap_F-mixolydian_standard.gp5",
+ "title": "Rooftop Pigeon Courier",
+ "tempo": 92,
+ "bars": 70,
+ "seconds": 182.6,
+ "length": "3:02.6",
+ "length_ok": true,
+ "metres": "4/4 x70",
+ "markers": [
+  "1:Intro: coop above the repair shop",
+  "5:Hook 1: rooftop pigeon courier",
+  "13:Verse 1: strike day in Marseille (16th flow)",
+  "25:Hook 2: rooftop pigeon courier",
+  "33:Verse 2: racing the skyline (8th triplets)",
+  "45:Bridge: wings over the church (3v4 dotted-8th + q3)",
+  "53:Trade: bass vs guitar pocket chase",
+  "61:Hook 3: wedding bells ring",
+  "69:Outro: coop at dusk"
+ ],
+ "tracks": [
+  "1:Clean Funk Guitar (prog 27)",
+  "2:Rhodes Electric Piano (prog 4)",
+  "3:Trumpet Lead (prog 56)",
+  "4:Funk Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 275,
+  "sung_notes": 275,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Funk Guitar": {
+   "min": 5,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes Electric Piano": {
+   "min": 3,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Trumpet Lead": {
+   "min": 4,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Funk Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 315,
+  "other_chord_tone": 88,
+  "passing/approach": 15
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 219,
+  "doubled_by_bass": 106,
+  "bass_attacks": 418,
+  "bass_attacks_in_guitar_rests": 99
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 52,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}

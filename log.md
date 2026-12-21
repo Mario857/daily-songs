@@ -1145,3 +1145,76 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: quarter-note triplet swells in Strings Ensemble & Voice during the Climax.
   - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios in 6/8 verses vs three-loudness-level (111/79/47) ringing strums in 7/8 choruses.
 - Verification (read-back): PASS. All 104 bars sum cleanly (52 x 6/8 + 52 x 7/8) in all 6 tracks; 0 notes outside D Lydian; lyrics 318 syllables = 318 sung notes; same-string collisions 0; frets Open-D acoustic 0-4, fretless bass 0-9 (0 fast jumps > 4 on all tracks); 3:01.1; 0 true semitone rubs and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+## 2026-12-21
+
+### 01 — Salt Mine Elevator
+- File: 2026-12-21/01_Salt_Mine_Elevator_groove-metal_G-phrygian_C-standard.gp5 (build: build_song01_salt_mine_elevator.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 01_..._verify.json, rubs_exact.py, rubs_detail.py, bass_approach.py, check_strings.py, attacks.py)
+- Style: progressive groove metal, groove-first in 4/4. Hooky palm-muted power-chord 16th-quintuplet (5:4) riff with rests in varied alternating 2+3 / 3+2 hit/chug/rest cells answered by plain open quarter-note power chords (G5, Ab5, Bb5, C5, Eb5, F5 — no D5 since A natural is outside G Phrygian); 3-against-4 polymeter pre-chorus accent cycle; heavy half-time breakdown in quarter-note and half-note triplets.
+- Key: G Phrygian (G Ab Bb C D Eb F; Ab = Phrygian b2) | Tempo: 102 BPM (half-time breakdown) | Metre: 4/4 throughout | Length: 76 bars, 2:58.8
+- Tuning: C Standard guitars (C4 G3 Eb3 Bb2 F2 C2, MIDI [60, 55, 51, 46, 41, 36]; every open string is in G Phrygian); 4-string C Standard bass (Eb2 Bb1 F1 C1, MIDI [39, 34, 29, 24])
+- Tracks: Rhythm Guitar (distortion 30), Lead Guitar (overdrive 29), Clean Atmospheric Guitar (clean 27), Picked Bass (34), Voice (53, lyrics), Drums (ch 9)
+- Story: Night-shift hoist operator Tomaž lowers the final timber cage 400 metres into a flooded salt gallery during a power brownout, counting the five-tooth gear clicks of the emergency brake drum as brine rises around the lower shaft. Hook: "Down the salt mine shaft, five teeth bite / four hundred metres / lampless in the brine, Tomaž holds the line / elevator down."
+- Sections: 1 Intro: brownout in the hoist house | 5 Riff 1: five-tooth brake drum | 13 Verse 1: Tomaz at the winch | 21 Pre-chorus 1: three-against-four cables | 25 Chorus 1: salt mine elevator | 33 Verse 2: brine in the lower shaft | 41 Pre-chorus 2: the gauge goes dark | 45 Chorus 2: four hundred metres down | 53 Breakdown: half-time triplet descent | 61 Final chorus: salt mine elevator | 69 Outro: the cage touches salt
+- Rhythm: 16th-quintuplet (5:4) varied hit/chug/rest permutation cells in 2+3 / 3+2 groupings (attacks bar 5: beats 1, 7/5, 8/5, 2, 11/5, 13/5, then plain quarters on 3 and 4); 3-against-4 pre-chorus polymeter (bar 21 attacks every 3 sixteenths: 1, 7/4, 5/2, 13/4, 4, 19/4); half-time breakdown with quarter-note triplets (bar 53: 1, 5/3, 7/3) and half-note triplets. Drums 47 distinct bars, longest identical run 3.
+- Bass approach: 47 auto-pushes into guitar rests plus verse fills; 0 within a 4th of guitars.
+- Doc ideas:
+  - Slow Triplets: 5:4 quintuplets in the hook, plus quarter-note and half-note triplets in the half-time breakdown.
+  - Sixteenth-note permutations: varied hit/chug/rest cells in 2+3 / 3+2 groupings.
+  - Polymeter: 3-against-4 accent cycle across 4 bars in pre-choruses.
+  - Real Rhythm Guitar (Lizzio): accents, palm mutes, rests, plain quarter hits for space, half-time feel & crescendo fills.
+  - Understanding Meter: simple quadruple 4/4 throughout.
+- Verification (read-back): PASS. All 76 bars sum to 4/4 in all 6 tracks; 0 notes outside G Phrygian; lyrics 194 syllables = 194 sung notes; same-string collisions 0; frets rhythm 0-5, lead 8-15, clean 0-7, bass 0-3, voice 7-15 (0 fast jumps > 4); 2:58.8; 0 semitone and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 02 — Neon Laundromat on Third
+- File: 2026-12-21/02_Neon_Laundromat_on_Third_pop-rock_Bb-major_capo3.gp5 (build: build_song02_neon_laundromat_on_third.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 02_..._verify.json, topnote.py, bass_approach.py, check_strings.py, attacks.py)
+- Style: upbeat power-pop / alt-rock storytelling song. Capo-3 steel acoustic strums 16th-note permutation jangle patterns at three loudness levels (111/79/47) with dead-note chucks while its top string carries a singable chord melody (Bb4/C5 - A4 - G4/Bb4 - G4); 3-against-4 polymeter pre-chorus ending in a 2-beat stop; double-tresillo (3+3+3+3+4) chorus hook; half-time bridge with quarter-note triplet swells; 4/4 bass-vs-guitar trade before the final chorus.
+- Key: Bb major (Bb C D Eb F G A; diatonic chords Bb, F, Gm7, Eb, Cm7, Fsus4, Dm7) | Tempo: 128 BPM | Metre: 4/4 throughout | Length: 96 bars, 3:00.0
+- Tuning: Steel Acoustic & Electric Rhythm in Standard with CAPO 3 (offset = 3; open G/D/Em7/C/Am7/Dsus4/Bm7 shapes sound Bb/F/Gm7/Eb/Cm7/Fsus4/Dm7); Standard Lead Guitar, Organ, 4-string Standard Bass (no capo)
+- Tracks: Steel Acoustic Guitar (25, capo 3), Electric Rhythm Guitar (29, capo 3), Lead Guitar (27), Organ (18), Picked Bass (34), Voice (53, lyrics), Drums (ch 9)
+- Story: Two night-shift bakers, Hana and Leo, meet every Monday at 1 a.m. at the 24-hour laundromat on Third Street; when the coin changer jams and swallows their last euro, they turn the spin-cycle hum into an impromptu dance floor until sunrise. Hook: "Neon laundromat glow / Third Street after midnight / spin cycle is the drum ... turns the soap into stars, dancing until sunrise."
+- Sections: 1 Intro: one a.m. on Third Street | 5 Verse 1: flour on our sleeves | 17 Pre-chorus 1: three-against-four tumble | 21 Chorus 1: neon laundromat | 33 Verse 2: the changer jams | 45 Pre-chorus 2: windows turning grey | 49 Chorus 2: spin cycle drum | 61 Bridge: half-time triplet spin | 69 Trade: bass leads, guitar answers | 77 Final chorus: dancing until sunrise | 89 Outro: sunrise on the dryers
+- Rhythm: 16th-note permutation jangle cells at 111/79/47 with dead-note chucks and top-string melody; 3-against-4 pre-chorus (bar 17 attacks 1, 7/4, 5/2, 13/4, 4, 19/4) with 2-beat stop; double-tresillo chorus (bar 21); half-time quarter-note triplet bridge swells. Drums 41 distinct bars, longest identical run 2.
+- Bass approach: picked bass leads odd Trade bars (69, 71, 73, 75) while guitars answer even bars; verse/chorus walk-ups into guitar gaps; 0 within a 4th of guitars.
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three-loudness-level strumming (111/79/47), dead-note chucks, top-string chord melody, rests & stops.
+  - Sixteenth-note permutations: jangle cells and the 3+3+3+3+4 double-tresillo chorus.
+  - Polymeter: 3-against-4 pre-chorus accent figure.
+  - Slow Triplets: quarter-note triplet swells in the half-time bridge.
+  - Understanding Meter: simple quadruple 4/4.
+- Verification (read-back): PASS. All 96 bars sum to 4/4 in all 7 tracks; 0 notes outside Bb major (capo 3 counted); lyrics 327 syllables = 327 sung notes; same-string collisions 0; frets acoustic 0-5, electric 0-4, lead 6-13, organ 8-13, bass 0-3, voice 1-14 (0 fast jumps > 4); 3:00.0; 0 semitone and 0 maj7 rubs on every pair; 0 bass-within-4th violations.
+
+### 03 — Rooftop Pigeon Courier
+- File: 2026-12-21/03_Rooftop_Pigeon_Courier_soul-funk-rap_F-mixolydian_standard.gp5 (build: build_song03_rooftop_pigeon_courier.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 03_..._verify.json, rubs_detail.py, bass_approach.py, check_strings.py, attacks.py)
+- Style: soul-funk / boom-bap storytelling rap groove in 4/4. Clean guitar plays rotated off-beat high-register 16th-note funk chops (frets 5-10) with dead-note chucks at 111/79/47 and rests; Rhodes warm Mixolydian stabs; Trumpet lead hook answers; pocket Funk Bass with stepwise approaches (rub-filtered); boom-bap drums with ghost snares and claps. Vocal contrasts crisp 16th-note rap flow (Verse 1) and 8th-triplet flow (Verse 2) with a quarter-note-triplet sung hook and q3 bridge.
+- Key: F Mixolydian (F G A Bb C D Eb; Eb = Mixolydian b7; chords F9, Cm7, Bbmaj7, Ebmaj7, Gm7, Dm7) | Tempo: 92 BPM | Metre: 4/4 throughout | Length: 70 bars, 3:02.6
+- Tuning: Standard Clean Electric Guitar (voicings frets 5-10), Rhodes, Trumpet, 4-string Standard Bass
+- Tracks: Clean Funk Guitar (27), Rhodes Electric Piano (4), Trumpet Lead (56), Funk Bass (33), Voice (53, lyrics), Drums (ch 9)
+- Story: Old-school bike messenger Sal keeps a coop of homing pigeons above his repair shop in Marseille; when a city-wide transit strike gridlocks every boulevard before a wedding, he races the skyline with a ring box and a brass whistle. Hook: "Rooftop pigeon courier, brass whistle blows / Sal rides the sky above, jammed roads below."
+- Sections: 1 Intro: coop above the repair shop | 5 Hook 1: rooftop pigeon courier | 13 Verse 1: strike day in Marseille (16th flow) | 25 Hook 2: rooftop pigeon courier | 33 Verse 2: racing the skyline (8th triplets) | 45 Bridge: wings over the church (3v4 dotted-8th + q3) | 53 Trade: bass vs guitar pocket chase | 61 Hook 3: wedding bells ring | 69 Outro: coop at dusk
+- Rhythm: rotated off-beat 16th chops (bar 13 guitar attacks 3/2, 5/2, 7/2, 15/4, 9/2 — no downbeat); Verse 1 16th rap flow (bar 13 voice 1, 3/2, 7/4, 2, 5/2, 3, 7/2); hook in quarter-note triplets (bar 5 voice 1, 5/3, 7/3, 3, 11/3, 13/3); Bridge 3-against-4 dotted-eighth Rhodes (bar 45: 1, 7/4, 5/2, 13/4, 4, 19/4) and trumpet. Drums 52 distinct bars, longest identical run 1.
+- Bass approach: all 15 non-chord bass notes are whole-step approaches into the next root; approach candidates that would rub against the guitar/Rhodes voicing are skipped; bass leads odd Trade bars.
+- Doc ideas:
+  - Sixteenth-note permutations: rotated off-beat funk chops + 16th rap flow in Verse 1.
+  - Real Rhythm Guitar (Lizzio): dead-note chucks, 111/79/47 accents, rests & space for bass fills.
+  - Polymeter: 3-against-4 dotted-eighth Rhodes & trumpet syncopation in the Bridge.
+  - Slow Triplets: quarter-note-triplet hook, 8th-triplet Verse 2 flow, q3 horn/vocal swells in Bridge/Outro.
+  - Understanding Meter: simple quadruple 4/4 boom-bap pocket.
+- Verification (read-back): PASS. All 70 bars sum to 4/4 in all 6 tracks; 0 notes outside F Mixolydian; lyrics 275 syllables = 275 sung notes; same-string collisions 0; frets guitar 5-10, Rhodes 3-8, trumpet 4-13, bass 0-3, voice 0-13 (0 fast jumps > 4); 3:02.6; 0 semitone and 0 maj7 rubs on every pair (close and compound); 0 bass-within-4th violations; 0 on-beat non-chord bass notes.
+
+### 04 — The Paper Cartographer of Dubrovnik
+- File: 2026-12-21/04_The_Paper_Cartographer_of_Dubrovnik_cinematic-prog_A-aeolian_9-8_3-4_open-C.gp5 (build: build_song04_paper_cartographer_of_dubrovnik.py; helpers day15kit.py, day14kit.py, day09kit.py, mix06.py, gpcore.py; check: verify_day.py -> 04_..._verify.json, bass_approach.py, check_strings.py, attacks.py)
+- Style: cinematic progressive storytelling ballad alternating aksak 9/8 (2+2+2+3 in Verses/Bridge, regrouped 3+2+2+2 in Choruses/Trade) and simple triple 3/4 (Intro, Interlude, Climax, Outro) at a constant eighth pulse. Fingerpicked Open-C arpeggios in verses vs 111/79/47 ringing strums in choruses/climax; Piano 4-eighth ostinato drifting across 9/8 (4v9) in the Bridge and 3/4 (4v6) in the Climax; Strings & Voice quarter-note-triplet swells in the 3/4 Climax; lyrical Fretless Bass with stepwise approaches and an acoustic-vs-bass Trade.
+- Key: A Aeolian (A B C D E F G; chords Am7, Fmaj7, C, G, Dm7, Em7) | Tempo: quarter = 114 BPM (eighth = 228) | Metre: 9/8 x52 + 3/4 x36 | Length: 88 bars (684 eighths), 3:00.0
+- Tuning: Steel Acoustic Guitar in Open C (E4 C4 G3 C3 G2 C2, MIDI [64, 60, 55, 48, 43, 36]; low C2 always muted); Piano, Strings Ensemble, 4-string Standard Fretless Bass
+- Tracks: Acoustic Guitar Open C (25), Piano (0), Strings Ensemble (48), Fretless Bass (35), Voice (53, lyrics), Drums (ch 9)
+- Story: Blind mapmaker Jakov embosses raised-ink sea charts of the Adriatic reefs by touch using copper wire and linen paper; during a winter jugo storm, a young captain (Mara) navigates the dark channel home by tracing Jakov's latest chart with her fingertips. Hook: "Maps you read by hand, lines you cannot see / copper guides the way, safe to shore."
+- Sections: 1 Intro: linen and copper wire (3/4) | 9 Verse 1: Jakov reads the reefs (9/8 2+2+2+3) | 21 Chorus 1: maps you read by hand (9/8 3+2+2+2) | 29 Interlude: tower window (3/4) | 33 Verse 2: the jugo blows (9/8 2+2+2+3) | 45 Chorus 2 (9/8 3+2+2+2) | 53 Bridge: four-eighth piano drift (9/8, 4v9) | 61 Trade: fretless bass vs Open-C acoustic (9/8 3+2+2+2) | 65 Climax: fingertips on the chart (3/4, q3 swells, 4v6) | 81 Outro: safe at the city walls (3/4)
+- Rhythm: 9/8 groupings in guitar accents and drums (2+2+2+3: group starts 0/4/8/12 sixteenths; 3+2+2+2: 0/6/10/14); piano 4v9 accents land on eighth 1, 5, 9 | 4, 8 | 3, 7 | 2, 6 of bars 53-56; 4v6 accents 1, 5 | 3 in the Climax; Strings & Voice q3 at beats 1, 5/3, 7/3 (bar 65). Drums 56 distinct bars, longest identical run 2.
+- Bass approach: 81 stepwise (1-2 semitone) approaches into the next root, all inside the current chord's safe set; bass leads Trade bars 61 and 63.
+- Doc ideas:
+  - Understanding Meter: aksak 9/8 regrouped 2+2+2+3 vs 3+2+2+2 against simple triple 3/4 at a constant eighth pulse.
+  - Polymeter: 4-eighth piano ostinato across 9/8 (4v9) and 3/4 (4v6).
+  - Slow Triplets: Strings & Voice quarter-note triplets in the 3/4 Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios vs three-loudness-level (111/79/47) strums.
+- Verification (read-back): PASS. All 88 bars sum to their metre (9/8 x52, 3/4 x36) in all 6 tracks; 0 notes outside A Aeolian; lyrics 241 syllables = 241 sung notes; same-string collisions 0; frets acoustic 0-4, piano 3-15, strings 3-8, bass 0-3, voice 0-14; 3:00.0; 0 semitone and 0 maj7 rubs on every pair (close and compound); 0 bass-within-4th violations; all non-chord bass notes are 1-2 semitone steps.

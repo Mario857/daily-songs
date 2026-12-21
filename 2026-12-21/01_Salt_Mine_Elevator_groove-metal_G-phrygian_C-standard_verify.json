@@ -1,0 +1,111 @@
+{
+ "file": "01_Salt_Mine_Elevator_groove-metal_G-phrygian_C-standard.gp5",
+ "title": "Salt Mine Elevator",
+ "tempo": 102,
+ "bars": 76,
+ "seconds": 178.8,
+ "length": "2:58.8",
+ "length_ok": true,
+ "metres": "4/4 x76",
+ "markers": [
+  "1:Intro: brownout in the hoist house",
+  "5:Riff 1: five-tooth brake drum",
+  "13:Verse 1: Tomaz at the winch",
+  "21:Pre-chorus 1: three-against-four cables",
+  "25:Chorus 1: salt mine elevator",
+  "33:Verse 2: brine in the lower shaft",
+  "41:Pre-chorus 2: the gauge goes dark",
+  "45:Chorus 2: four hundred metres down",
+  "53:Breakdown: half-time triplet descent",
+  "61:Final chorus: salt mine elevator",
+  "69:Outro: the cage touches salt"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (C std) (prog 30)",
+  "2:Lead Guitar (C std) (prog 29)",
+  "3:Clean Atmospheric Guitar (C std) (prog 27)",
+  "4:Picked Bass (C std) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 194,
+  "sung_notes": 194,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (C std)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (C std)": {
+   "min": 8,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Clean Atmospheric Guitar (C std)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Picked Bass (C std)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 7,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 327,
+  "passing/approach": 34,
+  "other_chord_tone": 3
+ },
+ "bass_onbeat_nonchord_bars": [
+  1,
+  2,
+  13,
+  17,
+  33,
+  37
+ ],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 257,
+  "doubled_by_bass": 247,
+  "bass_attacks": 364,
+  "bass_attacks_in_guitar_rests": 28
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 47,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
