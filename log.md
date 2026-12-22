@@ -1218,3 +1218,75 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: Strings & Voice quarter-note triplets in the 3/4 Climax.
   - Real Rhythm Guitar (Lizzio): fingerpicked arpeggios vs three-loudness-level (111/79/47) strums.
 - Verification (read-back): PASS. All 88 bars sum to their metre (9/8 x52, 3/4 x36) in all 6 tracks; 0 notes outside A Aeolian; lyrics 241 syllables = 241 sung notes; same-string collisions 0; frets acoustic 0-4, piano 3-15, strings 3-8, bass 0-3, voice 0-14; 3:00.0; 0 semitone and 0 maj7 rubs on every pair (close and compound); 0 bass-within-4th violations; all non-chord bass notes are 1-2 semitone steps.
+
+## 2026-12-22
+
+### 01 — Substation Nine
+- File: 2026-12-22/01_Substation_Nine_groove-metal_C-dorian_drop-C.gp5 (build: build_song01_substation_nine.py; helpers day15kit.py, day14kit.py, day09kit.py, gpcore.py, theory.py, voicing.py; check: verify_day.py -> 01_..._verify.json)
+- Style: progressive groove metal / Tool-influenced riff battle, groove-first in 4/4. Hooky repeating palm-muted power-chord 16th-quintuplet (5:4) riff with rests in varied alternating 2+3 / 3+2 hit/chug/rest cells answered by plain open quarter-note power chords (C5, D5, Eb5, F5, G5, Bb5 — no A5 since E natural is outside C Dorian); 3-against-4 polymeter pre-chorus accent cycle; Tool-style 4/4 bass-vs-guitar trade; heavy half-time breakdown in quarter-note and half-note triplets.
+- Key: C Dorian (C D Eb F G A Bb; A natural = Dorian 6th) | Tempo: 110 BPM (half-time breakdown) | Metre: 4/4 throughout | Length: 82 bars, 2:58.9
+- Tuning: Drop C guitars (D4 A3 F3 C3 G2 C2; every open string is in C Dorian); 4-string Drop C bass (F2 C2 G1 C1)
+- Tracks: Distortion Rhythm Guitar, Lead Guitar, Picked Bass, Drums, Voice (lyrics)
+- Story: Electrician Ivo works the storm shift alone inside an aging hydro substation on the Drava river as freezing rain coats the ceramic insulators; he tracks the five-pulse arc hum on the main transformer and manually trips the bypass breakers before the grid blacks out the valley.
+- Sections: 1 Intro | 5 Riff 1 (five-pulse arc hum) | 13 Verse 1 | 21 Pre-chorus 1 (3-against-4) | 25 Chorus 1 | 33 Verse 2 | 41 Pre-chorus 2 | 45 Chorus 2 | 53 Trade (Schism-style 4/4 bass vs guitar) | 61 Half-time triplet breakdown | 69 Final chorus | 77 Outro
+- Rhythm: quintuplet (5:4) C5 cells alternating 2+3 and 3+2 hit/chug/rest permutations answered by open quarter-note power chords; 3-against-4 pre-chorus accents every 3rd sixteenth; half-time breakdown quarter-note and half-note triplets. Drums 51 distinct bars, longest identical run 3.
+- Bass approach: roots and 5ths at least a 4th below guitar; 49 pushes inside guitar rests; verse beat-3 fills; solo bass lead on odd trade bars (53/55/57/59) + beat-4 fills on even trade bars; all non-chord notes step 1-2 semitones into the next root.
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): palm-mute chug cells with rests before accents (L6, L13), accents (L3), velocity dynamics (127/95 vs 111/79), pushed phrase endings.
+  - Sixteenth-note permutations: varied 2+3 / 3+2 quintuplet hit/chug/rest cells.
+  - Polymeter: 3-against-4 accent cycle across Pre-chorus bars.
+  - Slow Triplets: half-time breakdown in quarter-note and half-note triplets.
+- Verification (read-back): PASS. All 82 bars sum to 4/4 in all 5 tracks; 0 notes outside C Dorian; lyrics 194 syllables = 194 sung notes; 0 same-string collisions; frets Rhythm 0-5, Lead 8-15, Bass 0-7, Voice 5-15, 0 jumps > 7; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 2:58.9.
+
+### 02 — Blue Ferry to Korcula
+- File: 2026-12-22/02_Blue_Ferry_to_Korcula_pop-rock_D-major_capo2.gp5 (build: build_song02_blue_ferry_to_korcula.py; helpers day15kit.py, day14kit.py, day09kit.py, gpcore.py, theory.py, voicing.py; check: verify_day.py -> 02_..._verify.json)
+- Style: upbeat coastal jangle pop-rock / folk-rock storytelling song. Capo-2 steel acoustic strums rotated 16th-note jangle cells at three loudness levels (111/79/47) with dead-note chucks while its top string carries a singable chord melody (F#4-A4-G4); 3-against-4 polymeter pre-chorus; double-tresillo (3+3+3+3+4) chorus hook; four 3/4 turnaround/breath bars; half-time bridge with quarter-note triplet swells; 4/4 bass-vs-guitar trade ending in a 2-beat stop before the final chorus.
+- Key: D major (D E F# G A B C#; chords D, A, Bm7, G, Em7, Asus4, F#m7) | Tempo: 132 BPM | Metre: 4/4 (94 bars) + 3/4 (4 breath bars) | Length: 98 bars, 2:56.4
+- Tuning: Steel Acoustic & Electric Rhythm in Standard with CAPO 2 (open C/G/Am7/F/Dm7/Gsus4/Em7 shapes sound D/A/Bm7/G/Em7/Asus4/F#m7); Standard Lead Guitar, Organ, 4-string Standard Bass (no capo)
+- Tracks: Steel Acoustic, Electric Rhythm, Lead Guitar, Organ, Picked Bass, Drums, Voice (lyrics)
+- Story: Two old school friends, Luka and Maja, miss the morning catamaran out of Split and catch the slow blue car ferry to Korcula instead; sitting on the windy top deck with thermos coffee and a battered paperback, they realize the long crossing is the best part of the holiday.
+- Sections: 1 Intro | 5 Verse 1 | 17 Pre-chorus 1 (3-against-4) | 21 Chorus 1 | 33 Breath 1 (3/4) | 35 Verse 2 | 47 Pre-chorus 2 | 51 Chorus 2 | 63 Breath 2 (3/4) | 65 Half-time triplet bridge | 73 Trade (bass vs guitar, 2-beat stop bar 80) | 81 Final chorus | 93 Outro
+- Rhythm: rotated 16th jangle cells at 111/79/47 with dead-note chucks; double-tresillo chorus hook; 3-against-4 pre-chorus accents; 4 simple triple 3/4 breath bars; quarter-note triplet bridge swells; 2-beat stop in bar 80. Drums 45 distinct bars, longest identical run 2.
+- Bass approach: bouncy two-beat roots/5ths on beats, rub-filtered 1-2 semitone scale approaches into next root, 66 attacks in guitar rests, solo bass lead on odd trade bars (73/75/77/79).
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three-loudness-level strumming (111/79/47), dead-note chucks, chord-top melody, 2-beat stop before final chorus.
+  - Sixteenth-note permutations: rotated 16th jangle cells and double-tresillo (3+3+3+3+4) chorus hook.
+  - Understanding Meter: simple quadruple 4/4 contrasted with four simple triple 3/4 breath bars.
+  - Polymeter: 3-against-4 pre-chorus accent cycle.
+  - Slow Triplets: half-time bridge quarter-note triplet organ & lead swells.
+- Verification (read-back): PASS. All 98 bars sum to their metre (4/4 x94, 3/4 x4) in all 7 tracks; 0 notes outside D major; lyrics 327 syllables = 327 sung notes; 0 same-string collisions; frets Acoustic 0-3, Electric 0-4, Lead 7-14, Organ 0-5, Bass 0-10, Voice 0-14, 0 jumps > 7; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 2:56.4.
+
+### 03 — Midnight Burek Stand
+- File: 2026-12-22/03_Midnight_Burek_Stand_funk-rap_G-aeolian_standard.gp5 (build: build_song03_midnight_burek_stand.py; helpers day15kit.py, day14kit.py, gpcore.py, theory.py, voicing.py; check: verify_day.py -> 03_..._verify.json)
+- Style: crisp 90s G-funk / boom-bap storytelling rap groove in 4/4. Clean guitar plays 5 rotated off-beat high-register 16th-note funk chop cells (frets 5-10) with dead-note chucks at 111/79/47 and wide rests; Electric Piano / Clavinet plays warm G-minor stabs (Gm7, Cm7, Ebmaj7, F9, Dm7, Bbmaj7) and 3-against-4 dotted-eighth bridge cross-rhythms; Synth Lead carries the G-funk melodic hook; Pocket Funk Bass drops pushes and stepwise approaches into guitar rests; boom-bap drums with ghost snares and layered claps in Hook 3; vocal contrasts 16th-note rap flow (V1), 8th-note triplet rap flow (V2), and quarter-note-triplet sung hook and bridge.
+- Key: G Aeolian / natural minor (G A Bb C D Eb F; chords Gm7, Cm7, Ebmaj7, F9, Dm7, Bbmaj7) | Tempo: 90 BPM | Metre: 4/4 throughout | Length: 68 bars, 3:01.3
+- Tuning: Standard Clean Electric Guitar (frets 5-10), Electric Piano / Clavinet, Synth Lead, 4-string Standard Bass
+- Tracks: Clean Electric Guitar, Electric Piano Clavinet, Synth Lead, Pocket Funk Bass, Voice (lyrics), Drums
+- Story: After a late gig in Zagreb, four tired bandmates pool their pocket change at a tiny steamy bakery window on Savska at 2 a.m.; the night baker Nikola knows every regular's order by heart and slips an extra warm cheese burek into the paper bag when he sees their guitar cases.
+- Sections: 1 Intro: last chord at the club | 3 Hook 1: midnight burek window | 11 Verse 1 (16th-note rap flow) | 23 Hook 2 | 31 Verse 2: Nikola takes the order (8th-note triplets) | 43 Bridge: steam on Savska (3-against-4 dotted 8ths + q3) | 51 Trade: bass vs guitar | 59 Hook 3: the extra cheese burek (layered claps) | 67 Outro: trams roll home
+- Rhythm: 5 rotated off-beat 16th funk chop cells with rests; 3-against-4 dotted-eighth bridge cross-rhythm; 8th-note triplet rap flow (V2) and quarter-note triplets in hook and bridge. Drums 51 distinct bars, longest identical run 1.
+- Bass approach: root or 5th on every beat, 98 attacks inside guitar rests, 1-2 semitone stepwise approaches on the last 8th of bars, bass leads odd Trade bars (51/53/55/57).
+- Doc ideas:
+  - Sixteenth-note permutations: 5 rotated off-beat 16th funk chop cells with wide rests.
+  - Real Rhythm Guitar (Lizzio): high-register 7th-chord chops and dead-note chucks at 111/79/47.
+  - Polymeter: 3-against-4 dotted-eighth e-piano, synth, and ride in the Bridge.
+  - Slow Triplets: 8th-note triplet flow in Verse 2 and quarter-note triplets in Hook and Bridge.
+- Verification (read-back): PASS. All 68 bars sum to 4/4 in all 6 tracks; 0 notes outside G Aeolian; lyrics 275 syllables = 275 sung notes; 0 same-string collisions; guitar frets 5-10 with 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:01.3.
+
+### 04 — The Glassblower of Murano
+- File: 2026-12-22/04_The_Glassblower_of_Murano_cinematic-prog_D-lydian_7-8_4-4_open-D.gp5 (build: build_song04_glassblower_of_murano.py; helpers day15kit.py, gpcore.py, theory.py, voicing.py; check: verify_day.py -> 04_..._verify.json)
+- Style: luminous cinematic progressive / chamber-folk storytelling piece alternating uneven aksak 7/8 (grouped 2+2+3 in verses, regrouped 3+2+2 in choruses/trade) and simple quadruple 4/4 (intro, interlude, climax, outro) at a constant eighth-note pulse; Open-D acoustic guitar fingerpicked arpeggios vs three-loudness-level strums; polymetric 3-eighth piano ostinato against 7/8 (3v7) and 4/4 (3v8); lush strings ensemble with quarter-note triplets in the Climax; lyrical fretless bass leading odd Trade bars.
+- Key: D Lydian (D E F# G# A B C#; G# = Lydian #4; chords D6/9, E, F#m7, A, Bm7, C#m7 — D6/9 avoids C#/D rub, G#dim avoided) | Tempo: quarter = 112 BPM (constant eighth = 224 BPM) | Metre: 7/8 (48 bars) + 4/4 (42 bars) | Length: 90 bars, 3:00.0
+- Tuning: Acoustic Guitar in Open D (D4 A3 F#3 D3 A2 D2, low D2 muted so bass stays >= 4th below); Piano, Strings Ensemble, 4-string Standard Fretless Bass (G2 D2 A1 E1), Voice, Drums
+- Tracks: Acoustic Guitar (Open D), Piano, Strings Ensemble, Fretless Bass, Voice (lyrics), Drums
+- Story: Master glassmaker Chiara works before dawn beside the 1,100-degree furnace on Murano island, spinning molten silica into a cobalt-blue chandelier for a sunken Venetian chapel; as the lagoon fog lifts, she taps the cooled bell-glass and hears the exact shimmering note she chased all winter.
+- Sections: 1 Intro (4/4) | 9 Verse 1 (7/8 2+2+3) | 21 Chorus 1 (7/8 3+2+2) | 29 Interlude (4/4) | 33 Verse 2 (7/8 2+2+3) | 45 Chorus 2 (7/8 3+2+2) | 53 Bridge: piano 3v7 (7/8 2+2+3) | 57 Trade: fretless bass vs Open-D acoustic (7/8 3+2+2) | 61 Climax: q3 swells & piano 3v8 (4/4) | 81 Outro (4/4)
+- Rhythm: aksak 7/8 regrouped 2+2+3 vs 3+2+2 against 4/4 at constant eighth pulse; 3-eighth piano ostinato against 7/8 (3v7: 53:1,4,7 -> 54:3,6 -> 55:2,5 -> 56:1,4,7) and 4/4 (3v8: 61:1,4,7 -> 62:2,5,8 -> 63:3,6 -> 64:1); Strings & Voice quarter-note triplets in Climax. Drums 71 distinct bars, longest identical run 1.
+- Bass approach: roots/5ths on beat groups, off-beat 1-2 semitone approaches in 86 bars (89 notes in guitar rests), fretless bass leads Trade bars 57 and 59.
+- Doc ideas:
+  - Understanding Meter: aksak 7/8 regrouped 2+2+3 vs 3+2+2 against simple quadruple 4/4 at a constant eighth pulse.
+  - Polymeter: 3-eighth piano ostinato across 7/8 (3v7) and 4/4 (3v8).
+  - Slow Triplets: Strings & Voice quarter-note triplets in the 4/4 Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked Open-D arpeggios vs three-loudness-level (111/79/47) strums.
+- Verification (read-back): PASS. All 90 bars sum to their metre (7/8 x48, 4/4 x42) in all 6 tracks; 0 notes outside D Lydian; lyrics 255 syllables = 255 sung notes; 0 same-string collisions; frets Acoustic 0-4, Bass 0-7, 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.
+

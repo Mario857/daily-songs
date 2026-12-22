@@ -1,0 +1,102 @@
+{
+ "file": "03_Midnight_Burek_Stand_funk-rap_G-aeolian_standard.gp5",
+ "title": "Midnight Burek Stand",
+ "tempo": 90,
+ "bars": 68,
+ "seconds": 181.3,
+ "length": "3:01.3",
+ "length_ok": true,
+ "metres": "4/4 x68",
+ "markers": [
+  "1:Intro: last chord at the club",
+  "3:Hook 1: midnight burek window",
+  "11:Verse 1: pockets on the curb (16th flow)",
+  "23:Hook 2: midnight burek window",
+  "31:Verse 2: Nikola takes the order (8th triplets)",
+  "43:Bridge: steam on Savska (3v4 dotted-8th + q3)",
+  "51:Trade: bass vs guitar pocket chase",
+  "59:Hook 3: the extra cheese burek",
+  "67:Outro: trams roll home"
+ ],
+ "tracks": [
+  "1:Clean Electric Guitar (prog 27)",
+  "2:Electric Piano Clavinet (prog 4)",
+  "3:Synth Lead (prog 81)",
+  "4:Pocket Funk Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 275,
+  "sung_notes": 275,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Electric Guitar": {
+   "min": 5,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Piano Clavinet": {
+   "min": 3,
+   "max": 8,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Synth Lead": {
+   "min": 4,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Pocket Funk Bass": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 13,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 306,
+  "other_chord_tone": 86,
+  "passing/approach": 16
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 214,
+  "doubled_by_bass": 103,
+  "bass_attacks": 408,
+  "bass_attacks_in_guitar_rests": 98
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 51,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}

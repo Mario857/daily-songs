@@ -1,0 +1,115 @@
+{
+ "file": "02_Blue_Ferry_to_Korcula_pop-rock_D-major_capo2.gp5",
+ "title": "Blue Ferry to Korcula",
+ "tempo": 132,
+ "bars": 98,
+ "seconds": 176.4,
+ "length": "2:56.4",
+ "length_ok": true,
+ "metres": "4/4 x32, 3/4 x2, 4/4 x28, 3/4 x2, 4/4 x34",
+ "markers": [
+  "1:Intro: Split harbour, 7:10",
+  "5:Verse 1: the catamaran is gone",
+  "17:Pre-chorus 1: three-against-four engine",
+  "21:Chorus 1: blue ferry to Korcula",
+  "33:Breath 1 (3/4): Brac slides past",
+  "35:Verse 2: page nineteen",
+  "47:Pre-chorus 2: coffee going cold",
+  "51:Chorus 2: blue ferry to Korcula",
+  "63:Breath 2 (3/4): gulls over the wake",
+  "65:Bridge: half-time triplet swell",
+  "73:Trade: bass leads, guitar answers",
+  "81:Final chorus: the crossing is the best part",
+  "93:Outro: Korcula on the horizon"
+ ],
+ "tracks": [
+  "1:Steel Acoustic Guitar (Capo 2) (prog 25)",
+  "2:Electric Rhythm Guitar (Capo 2) (prog 29)",
+  "3:Lead Guitar (Standard) (prog 27)",
+  "4:Organ (prog 18)",
+  "5:Picked Bass (Standard) (prog 34)",
+  "6:Drums (prog 0, drums)",
+  "7:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 7,
+  "syllables": 327,
+  "sung_notes": 327,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Steel Acoustic Guitar (Capo 2)": {
+   "min": 0,
+   "max": 3,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Electric Rhythm Guitar (Capo 2)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Standard)": {
+   "min": 7,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Organ": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Picked Bass (Standard)": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 478,
+  "passing/approach": 43,
+  "other_chord_tone": 11
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 312,
+  "doubled_by_bass": 304,
+  "bass_attacks": 532,
+  "bass_attacks_in_guitar_rests": 66
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 45,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

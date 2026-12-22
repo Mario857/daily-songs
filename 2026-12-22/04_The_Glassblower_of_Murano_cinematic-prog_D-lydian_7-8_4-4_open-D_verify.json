@@ -1,0 +1,103 @@
+{
+ "file": "04_The_Glassblower_of_Murano_cinematic-prog_D-lydian_7-8_4-4_open-D.gp5",
+ "title": "The Glassblower of Murano",
+ "tempo": 112,
+ "bars": 90,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x8, 7/8 x20, 4/4 x4, 7/8 x28, 4/4 x30",
+ "markers": [
+  "1:Intro: embers before dawn (4/4)",
+  "9:Verse 1: Chiara at the furnace (7/8 2+2+3)",
+  "21:Chorus 1: glass of the furnace (7/8 3+2+2)",
+  "29:Interlude: lagoon fog (4/4)",
+  "33:Verse 2: a winter of flat bells (7/8 2+2+3)",
+  "45:Chorus 2: glass of the furnace (7/8 3+2+2)",
+  "53:Bridge: 3-eighth piano ostinato (7/8 2+2+3, 3v7)",
+  "57:Trade: fretless bass vs Open-D acoustic (7/8 3+2+2)",
+  "61:Climax: the bell-glass sings (4/4, q3 swells, 3v8)",
+  "81:Outro: fog lifts over Murano (4/4)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Open D) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings Ensemble (prog 48)",
+  "4:Fretless Bass (prog 35)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 255,
+  "sung_notes": 255,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Open D)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 4,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings Ensemble": {
+   "min": 3,
+   "max": 9,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fretless Bass": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 288,
+  "other_chord_tone": 19,
+  "passing/approach": 39
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 74,
+  "doubled_by_bass": 66,
+  "bass_attacks": 346,
+  "bass_attacks_in_guitar_rests": 89
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 71,
+  "longest_identical_run": 1
+ },
+ "PASS": true
+}

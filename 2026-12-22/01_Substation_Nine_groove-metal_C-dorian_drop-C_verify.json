@@ -1,0 +1,96 @@
+{
+ "file": "01_Substation_Nine_groove-metal_C-dorian_drop-C.gp5",
+ "title": "Substation Nine",
+ "tempo": 110,
+ "bars": 82,
+ "seconds": 178.9,
+ "length": "2:58.9",
+ "length_ok": true,
+ "metres": "4/4 x82",
+ "markers": [
+  "1:Intro: storm shift on the Drava",
+  "5:Riff 1: five-pulse arc hum",
+  "13:Verse 1: Ivo walks the line",
+  "21:Pre-chorus 1: three-against-four sleet",
+  "25:Chorus 1: Substation Nine",
+  "33:Verse 2: frost on the busbars",
+  "41:Pre-chorus 2: the arc burns blue",
+  "45:Chorus 2: Substation Nine",
+  "53:Trade: bass vs guitar (Schism-style 4/4)",
+  "61:Breakdown: half-time triplet breakers",
+  "69:Final chorus: the valley stays lit",
+  "77:Outro: Nine sleeps"
+ ],
+ "tracks": [
+  "1:Distortion Rhythm Guitar (Drop C) (prog 30)",
+  "2:Lead Guitar (Drop C) (prog 29)",
+  "3:Picked Bass (Drop C) (prog 34)",
+  "4:Drums (prog 0, drums)",
+  "5:Voice (prog 53)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 194,
+  "sung_notes": 194,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Distortion Rhythm Guitar (Drop C)": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Drop C)": {
+   "min": 8,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Picked Bass (Drop C)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 5,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 341,
+  "passing/approach": 53,
+  "other_chord_tone": 14
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 269,
+  "doubled_by_bass": 259,
+  "bass_attacks": 408,
+  "bass_attacks_in_guitar_rests": 87
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 51,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}
