@@ -1,0 +1,96 @@
+{
+ "file": "01_Iron_Timberline_stoner-groove-metal_A-aeolian_D-standard.gp5",
+ "title": "Iron Timberline",
+ "tempo": 104,
+ "bars": 79,
+ "seconds": 182.3,
+ "length": "3:02.3",
+ "length_ok": true,
+ "metres": "4/4 x79",
+ "markers": [
+  "1:Intro: storm-felled beech",
+  "5:Main riff: diesel skidder (5:4 quintuplets)",
+  "13:Verse 1: three hundred winters",
+  "21:Pre-chorus 1: three-against-four cable",
+  "25:Chorus 1: Iron Timberline",
+  "33:Verse 2: the cable pulls",
+  "41:Pre-chorus 2: steel bites the ridge",
+  "45:Chorus 2: Iron Timberline",
+  "53:Bridge: clean snowfall (quarter-note triplets)",
+  "61:Breakdown: half-time sludge on the hairpin",
+  "65:Climax: twin-guitar harmony over the ridge",
+  "69:Final chorus: valley lights",
+  "77:Outro: engine off"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar 1 (Distortion, D Standard) (prog 30)",
+  "2:Guitar 2 (Lead / Clean Arps, D Standard) (prog 29)",
+  "3:Picked Bass (D Standard) (prog 34)",
+  "4:Voice (prog 53)",
+  "5:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 4,
+  "syllables": 195,
+  "sung_notes": 195,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar 1 (Distortion, D Standard)": {
+   "min": 0,
+   "max": 10,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Guitar 2 (Lead / Clean Arps, D Standard)": {
+   "min": 0,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Picked Bass (D Standard)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 9,
+   "max": 16,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 335,
+  "passing/approach": 35
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 238,
+  "doubled_by_bass": 231,
+  "bass_attacks": 370,
+  "bass_attacks_in_guitar_rests": 66
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 50,
+  "longest_identical_run": 3
+ },
+ "PASS": true
+}

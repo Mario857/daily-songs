@@ -1,0 +1,106 @@
+{
+ "file": "02_Half_Price_Vinyl_on_Sunday_garage-britpop_E-mixolydian_standard.gp5",
+ "title": "Half-Price Vinyl on Sunday",
+ "tempo": 124,
+ "bars": 95,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x20, 2/4 x2, 4/4 x28, 2/4 x2, 4/4 x43",
+ "markers": [
+  "1:Intro: Sunday rain in Ghent",
+  "5:Verse 1: milk crates",
+  "17:Pre-chorus 1: cold rain, cold hands",
+  "21:Stop (2/4): punch",
+  "23:Chorus 1: Half-Price Vinyl",
+  "35:Verse 2: under the polka stacks",
+  "47:Pre-chorus 2: price tag says ten",
+  "51:Stop (2/4): bargain",
+  "53:Chorus 2: Half-Price Vinyl",
+  "65:Bridge: quarter-note-triplet swell",
+  "73:Lead break: four euros",
+  "81:Final chorus: drop the needle",
+  "93:Outro: the fuzz plays"
+ ],
+ "tracks": [
+  "1:Rhythm Guitar (Crunch, Standard) (prog 29)",
+  "2:Lead Guitar (Overdrive, Standard) (prog 29)",
+  "3:Hammond Organ (prog 16)",
+  "4:Picked Bass (Standard) (prog 34)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 315,
+  "sung_notes": 315,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Rhythm Guitar (Crunch, Standard)": {
+   "min": 0,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Lead Guitar (Overdrive, Standard)": {
+   "min": 7,
+   "max": 15,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Hammond Organ": {
+   "min": 0,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Picked Bass (Standard)": {
+   "min": 0,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 0,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 616,
+  "passing/approach": 55,
+  "other_chord_tone": 8
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 310,
+  "doubled_by_bass": 292,
+  "bass_attacks": 679,
+  "bass_attacks_in_guitar_rests": 47
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 45,
+  "longest_identical_run": 2
+ },
+ "PASS": true
+}

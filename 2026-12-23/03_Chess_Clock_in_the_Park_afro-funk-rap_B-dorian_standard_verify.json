@@ -1,0 +1,174 @@
+{
+ "file": "03_Chess_Clock_in_the_Park_afro-funk-rap_B-dorian_standard.gp5",
+ "title": "Chess Clock in the Park",
+ "tempo": 96,
+ "bars": 72,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "4/4 x72",
+ "markers": [
+  "1:Intro: boombox under the plane trees",
+  "5:Hook 1: slap the brass clock",
+  "13:Verse 1: Don Esteban holds court (16th flow)",
+  "29:Hook 2: slap the brass clock",
+  "37:Verse 2: the quiet girl sits down",
+  "53:Bridge: the rook sacrifice (quarter-note triplets)",
+  "61:Hook 3: the grinning handshake",
+  "69:Outro: pigeons and plane trees"
+ ],
+ "tracks": [
+  "1:Clean Electric Guitar (prog 27)",
+  "2:Rhodes Electric Piano (prog 4)",
+  "3:Vibraphone (prog 11)",
+  "4:Pocket Funk Bass (prog 33)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 329,
+  "sung_notes": 329,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Clean Electric Guitar": {
+   "min": 7,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Rhodes Electric Piano": {
+   "min": 2,
+   "max": 6,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Vibraphone": {
+   "min": 10,
+   "max": 14,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Pocket Funk Bass": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 3,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 252,
+  "other_chord_tone": 63,
+  "passing/approach": 6
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 107,
+  "doubled_by_bass": 32,
+  "bass_attacks": 321,
+  "bass_attacks_in_guitar_rests": 24
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 43,
+  "longest_identical_run": 1
+ },
+ "PASS": true,
+ "custom": {
+  "bar_sum_errors": 0,
+  "bars": 72,
+  "duration": "3:00.0",
+  "duration_ok": true,
+  "metre_counts": {
+   "4/4": 72
+  },
+  "same_string_collisions": 0,
+  "outside_scale_notes": 0,
+  "lyrics": {
+   "syllables": 329,
+   "sung_notes": 329,
+   "match": true
+  },
+  "frets": {
+   "Clean Electric Guitar": {
+    "fretted_min": 7,
+    "fretted_max": 11,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Rhodes Electric Piano": {
+    "fretted_min": 2,
+    "fretted_max": 6,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Vibraphone": {
+    "fretted_min": 10,
+    "fretted_max": 14,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Pocket Funk Bass": {
+    "fretted_min": 1,
+    "fretted_max": 4,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Voice": {
+    "fretted_min": 3,
+    "fretted_max": 7,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   }
+  },
+  "rubs": {
+   "semitone_close": 0,
+   "semitone_compound": 0,
+   "maj7_close": 0,
+   "maj7_compound": 0
+  },
+  "bass_within_4th_violations": 0,
+  "drums": {
+   "distinct_bars": 43,
+   "longest_identical_run": 1,
+   "fill_bars": 9,
+   "distinct_fills": 8,
+   "section_avg_velocity": {
+    "Intro": 92,
+    "Hook 1": 109,
+    "Verse 1": 102,
+    "Hook 2": 108,
+    "Verse 2": 98,
+    "Bridge": 96,
+    "Hook 3": 101,
+    "Outro": 100
+   }
+  },
+  "total_errors": 0,
+  "PASS": true
+ }
+}

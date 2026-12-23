@@ -1290,3 +1290,72 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Real Rhythm Guitar (Lizzio): fingerpicked Open-D arpeggios vs three-loudness-level (111/79/47) strums.
 - Verification (read-back): PASS. All 90 bars sum to their metre (7/8 x48, 4/4 x42) in all 6 tracks; 0 notes outside D Lydian; lyrics 255 syllables = 255 sung notes; 0 same-string collisions; frets Acoustic 0-4, Bass 0-7, 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.
 
+## 2026-12-23
+
+### 01 — Iron Timberline
+- File: `2026-12-23/01_Iron_Timberline_stoner-groove-metal_A-aeolian_D-standard.gp5`
+- Style: atmospheric stoner / progressive groove metal, groove-first in 4/4. Hooky repeating palm-muted power-chord 16th-quintuplet (5:4) main riff with rests in varied alternating 2+3 / 3+2 hit/chug/rest permutations answered by plain quarter/half power chords for space; 3-against-4 cymbal/tom/guitar polymeter in pre-choruses; soft quarter-note-triplet arpeggio bridge; half-time sludge breakdown; twin-guitar diatonic-third harmony climax.
+- Key: A Aeolian / natural minor (A B C D E F G; power chords A5, C5, D5, E5, F5, G5 — no B5 since F# is outside key) | Tempo: 104 BPM (half-time breakdown) | Metre: 4/4 throughout | Length: 79 bars, 3:02.3
+- Tuning: D Standard guitars (D4 A3 F3 C3 G2 D2; every open string is in A Aeolian); 4-string D Standard bass (F2 C2 G1 D1)
+- Tracks: Rhythm Guitar 1 (Distortion), Guitar 2 (Lead / Clean-style Arps, Overdrive), Picked Bass, Voice (lyrics), Drums
+- Story: A mountain forestry crew in the Velebit peaks skids a storm-felled 300-year-old beech trunk down icy switchback logging tracks on a diesel skidder before a December blizzard closes the pass; the steel winch cable sings under tension until they clear the ridge into the quiet valley lights below.
+- Sections: 1 Intro | 5 Main riff | 13 Verse 1 | 21 Pre-chorus 1 (3v4) | 25 Chorus 1 | 33 Verse 2 | 41 Pre-chorus 2 | 45 Chorus 2 | 53 Clean bridge (q3 arps) | 61 Half-time sludge breakdown | 65 Twin-guitar harmony climax | 69 Final chorus | 77 Outro
+- Rhythm: groove-first 5:4 16th-quintuplet cells (2+3 / 3+2 varied hit/chug/rest slots, riff order H1 H2 H1 H3 H1 H2 H4 H5) balanced with plain quarter/half power chords; Verse 2 16th-note push permutations; Pre-chorus 3-sixteenth polymeter across guitar, toms/china & kick; Bridge & Breakdown quarter- and half-note triplets. Drums 50 distinct bars, longest identical run 3.
+- Bass approach: on-beat roots/5ths, fills in Verse beat-3 gaps, whole- and half-step approaches.
+- Doc ideas:
+  - Sixteenth-Note Permutations: Verse 2 pushes with rests before the accent; varied 5:4 cell slots.
+  - Real Rhythm Guitar (Lizzio): 127/95 and 111/79 accents against palm-mutes.
+  - Polymeter: 3-against-4 accents across guitar and drums in the pre-choruses.
+  - Slow Triplets: quarter-note triplet arpeggios in the bridge and quarter/half triplets in the breakdown.
+- Verification (read-back): PASS. All 79 bars sum to 4/4 in all 5 tracks; 0 notes outside A Aeolian; lyrics 195 syllables = 195 sung notes; 0 same-string collisions; frets G1 0-10, G2 0-15, Bass 0-7, Voice 9-16, 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:02.3.
+
+### 02 — Half-Price Vinyl on Sunday
+- File: `2026-12-23/02_Half_Price_Vinyl_on_Sunday_garage-britpop_E-mixolydian_standard.gp5`
+- Style: driving Britpop / garage-rock storytelling anthem in Standard tuning (no capo). Crunchy rhythm guitar rotates 3 sixteenth-note strum cells at three loudness levels (111/79/47) with dead-note chucks; Hammond organ stabs in verses and pads in choruses; tight 2/4 stop-time punch bars before Choruses 1 & 2; quarter-note-triplet bridge swell; overdrive lead answering vocal phrases.
+- Key: E Mixolydian (E F# G# A B C# D; D = Mixolydian b7; chords E, D, A, Bm7, F#m7, C#m7, Esus4 — G#dim avoided) | Tempo: 124 BPM | Metre: 4/4 (91 bars) + 2/4 (4 punch-stop bars at 21-22, 51-52) | Length: 95 bars, 3:00.0
+- Tuning: Standard guitars (E4 B3 G3 D3 A2 E2), Hammond Organ, 4-string Standard Picked Bass (G2 D2 A1 E1)
+- Tracks: Rhythm Guitar (Crunch), Lead Guitar (Overdrive), Hammond Organ, Picked Bass, Voice (lyrics), Drums
+- Story: Every Sunday morning at a rainy flea market in Ghent, teenage guitarist Bram digs through wet milk crates hunting for a rumoured 1974 Belgian fuzz-rock single; he finds a scratched 45 under polka and accordion records, bargains the seller down from ten euros to four, and runs home through the drizzle to drop the needle.
+- Sections: 1 Intro | 5 Verse 1 | 17 Pre-chorus 1 | 21 2/4 stop | 23 Chorus 1 | 35 Verse 2 | 47 Pre-chorus 2 | 51 2/4 stop | 53 Chorus 2 | 65 Bridge (q3 swell) | 73 Lead break | 81 Final chorus | 93 Outro
+- Rhythm: rotated 16th-note strum cells (VA/VB/VC, Verse 2 rotated by one cell) at 111/79/47 with dead-note chucks on beats 2 & 4; 8th-note chorus drive with pushed beat 4 every 4th bar; full-band 2/4 stop-time punches; Bridge quarter-note-triplet vocal/organ/lead swell. Drums 45 distinct bars, longest identical run 2.
+- Bass approach: driving 8ths with on-beat roots/5ths and 63 rub-checked off-beat approach notes.
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three loudness levels (111/79/47) and dead-note chucks on beats 2 & 4.
+  - Sixteenth-Note Permutations: rotating 3 sixteenth-note strum cells across verses.
+  - Understanding Meter: 2/4 stop-time punch bars against 4/4 before Choruses 1 & 2.
+  - Slow Triplets: quarter-note-triplet swell across voice, organ, and lead in the bridge.
+- Verification (read-back): PASS. All 95 bars sum to their metre (4/4 x91, 2/4 x4) in all 6 tracks; 0 notes outside E Mixolydian; lyrics 315 syllables = 315 sung notes; 0 same-string collisions; frets Rhythm 0-6, Lead 7-15, Organ 0-5, Bass 0-7, Voice 0-14, 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.
+
+### 03 — Chess Clock in the Park
+- File: `2026-12-23/03_Chess_Clock_in_the_Park_afro-funk-rap_B-dorian_standard.gp5`
+- Style: head-nodding Afro-funk / neo-soul storytelling rap groove in 4/4. Clean electric guitar plays rotated off-beat high-register 16th-note funk chops (frets 7-11) with dead-note chucks at 111/79/47 and wide rests; warm Rhodes chords; Vibraphone plays a 3-sixteenth polymetric hook against 4/4 trading call-and-response with pocket funk bass; quarter-note-triplet vocal & vibraphone bridge.
+- Key: B Dorian (B C# D E F# G# A; G# = Dorian 6th; chords Bm7, E9, A6, D6/9, F#m7, C#m7 — A6 & D6/9 avoid maj7/semitone rubs) | Tempo: 96 BPM | Metre: 4/4 throughout | Length: 72 bars, 3:00.0
+- Tuning: Standard Clean Electric Guitar (frets 7-11), Rhodes Electric Piano (frets 2-6), Vibraphone (frets 10-14), 4-string Standard Funk Bass (G2 D2 A1 E1)
+- Tracks: Clean Electric Guitar, Rhodes Electric Piano, Vibraphone, Pocket Funk Bass, Voice (lyrics), Drums
+- Story: Under the plane trees of Retiro Park in Madrid, retired watchmaker Don Esteban plays five-minute blitz chess against cocky students for two-euro stakes, slapping the brass clock in time with a boombox until a quiet twelve-year-old girl sacrifices her rook, traps his queen with three seconds left, and earns his grinning handshake.
+- Sections: 1 Intro | 5 Hook 1 | 13 Verse 1 | 29 Hook 2 | 37 Verse 2 | 53 Bridge (q3 flow) | 61 Hook 3 (handshake) | 69 Outro
+- Rhythm: rotated one-beat off-beat 16th-note funk chop cells with dead-note chucks at 111/79/47 and wide rests; 3-sixteenth polymetric vibraphone hook (16 groups across 3 bars, 4-note pitch cycle) answered by a 16th-note bass fill in bar 4; Bridge quarter-note-triplet vocal and vibraphone call-and-response. Drums 43 distinct bars, longest identical run 1, 9 fill bars (8 distinct).
+- Bass approach: roots/5ths on beats, octaves, dead ghost notes, and 61 rub-checked off-beat passing tones.
+- Doc ideas:
+  - Sixteenth-Note Permutations: rotated one-beat off-beat funk chop cells ('..X-', '.m.x', 'd.m.') with wide rests.
+  - Real Rhythm Guitar (Lizzio): loud upbeat chords (111), soft double-stops (79), dead-note chucks (111/79/47).
+  - Polymeter: 3-against-4 sixteen-group vibraphone hook in 4/4 trading with bass in bar 4.
+  - Slow Triplets: quarter-note-triplet rap flow and vibraphone answers in the bridge.
+- Verification (read-back): PASS. All 72 bars sum to 4/4 in all 6 tracks; 0 notes outside B Dorian; lyrics 329 syllables = 329 sung notes; 0 same-string collisions; 0 jumps > 4, 0 stretches > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.
+
+### 04 — The Observatory at Teide
+- File: `2026-12-23/04_The_Observatory_at_Teide_cinematic-prog_G-lydian_5-8_6-8_4-4_open-G.gp5`
+- Style: luminous cinematic progressive / chamber-folk storytelling piece alternating uneven aksak 5/8 (grouped 2+3 in verses/bridge, regrouped 3+2 in choruses/trade), compound duple 6/8 (3+3 in intro/interlude/outro), and simple quadruple 4/4 (Climax with Slow Triplets) at a constant eighth-note pulse; Open-G acoustic guitar fingerpicked arpeggios vs three-loudness-level strums; 3-eighth piano ostinato against 5/8 (3v5) and 4/4 (3v8), plus 2-eighth hemiolas against 6/8; strings ensemble; lyrical fretless bass leading odd Trade bars.
+- Key: G Lydian (G A B C# D E F#; C# = Lydian #4; chords G6/9, A, Em7, Bm7, D, F#m7 — G6/9 avoids F#/G rub, C#dim avoided) | Tempo: quarter = 110 BPM (constant eighth = 220 BPM) | Metre: 5/8 (60 bars) + 6/8 (28 bars) + 4/4 (24 bars) | Length: 112 bars (660 eighths), 3:00.0
+- Tuning: Steel Acoustic Guitar in Open G (D4 B3 G3 D3 G2 D2, plays strings 1-4 only so low strings stay muted and bass stays >= 4th below); Piano, Strings Ensemble, 4-string Standard Fretless Bass (G2 D2 A1 E1), Voice, Drums
+- Tracks: Acoustic Guitar (Open G), Piano, Strings Ensemble, Fretless Bass, Voice (lyrics), Drums
+- Story: High above the sea of clouds on Mount Teide in Tenerife, astrophysicist Elena aligns the brass-and-glass dome before midnight as a rare green-tailed comet arcs past the Pleiades; when the valley towns cut their streetlights for the blackout hour, the Milky Way reflects across the volcanic caldera like silver water.
+- Sections: 1 Intro (6/8 3+3) | 9 Verse 1 (5/8 2+3) | 25 Chorus 1 (5/8 3+2) | 33 Interlude (6/8 hemiola) | 41 Verse 2 (5/8 2+3) | 57 Chorus 2 (5/8 3+2) | 65 Bridge: piano 3v5 (5/8 2+3) | 71 Trade: bass vs Open-G acoustic (5/8 3+2) | 77 Climax: q3 swells & piano 3v8 (4/4) | 101 Outro (6/8)
+- Rhythm: aksak 5/8 regrouped 2+3 vs 3+2 against compound 6/8 (3+3) and 4/4 at constant eighth pulse; 3-eighth piano figure cycling every 3 bars in 5/8 (3v5 = 15 eighths) and against 4/4 (3v8), plus quarter-note hemiolas against 6/8; Climax voice, strings, and 8th-bar tom fills in quarter-note triplets. Drums 37 distinct bars, longest identical run 1, 11 fill bars (10 distinct).
+- Bass approach: roots/5ths across all 317 on-beat notes, lyrical fretless bass leading odd Trade bars (71, 73, 75).
+- Doc ideas:
+  - Understanding Meter: compound duple 6/8 (3+3) vs uneven aksak 5/8 (2+3 & 3+2) vs 4/4 at a constant eighth pulse.
+  - Polymeter: 3-eighth piano ostinato across 5/8 (3v5) and 4/4 (3v8), and 2-eighth hemiolas across 6/8.
+  - Slow Triplets: quarter-note-triplet voice/string swells and 8th-bar tom fills in the 4/4 Climax.
+  - Real Rhythm Guitar (Lizzio): fingerpicked Open-G arpeggios vs three-loudness-level (111/79/47) strums (soft strums on 2 strings).
+- Verification (read-back): PASS. All 112 bars sum to their metre (5/8 x60, 6/8 x28, 4/4 x24) in all 6 tracks; 0 notes outside G Lydian; lyrics 244 syllables = 244 sung notes; 0 same-string collisions; 0 jumps > 4, 0 stretches > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.

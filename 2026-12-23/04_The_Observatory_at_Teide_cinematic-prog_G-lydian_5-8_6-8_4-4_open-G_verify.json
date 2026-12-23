@@ -1,0 +1,178 @@
+{
+ "file": "04_The_Observatory_at_Teide_cinematic-prog_G-lydian_5-8_6-8_4-4_open-G.gp5",
+ "title": "The Observatory at Teide",
+ "tempo": 110,
+ "bars": 112,
+ "seconds": 180.0,
+ "length": "3:00.0",
+ "length_ok": true,
+ "metres": "6/8 x8, 5/8 x24, 6/8 x8, 5/8 x36, 4/4 x24, 6/8 x12",
+ "markers": [
+  "1:Intro: above the sea of clouds (6/8 3+3)",
+  "9:Verse 1: Elena turns the dome (5/8 2+3)",
+  "25:Chorus 1: silver water (5/8 3+2)",
+  "33:Interlude: comet over the Pleiades (6/8, 2-eighth hemiola)",
+  "41:Verse 2: the blackout hour (5/8 2+3)",
+  "57:Chorus 2: silver water (5/8 3+2)",
+  "65:Bridge: seven sisters (5/8 2+3, 3v5 piano)",
+  "71:Trade: fretless bass vs Open-G guitar (5/8 3+2)",
+  "77:Climax: the Milky Way spills (4/4, quarter-note triplets, 3v8)",
+  "101:Outro: dome closes at dawn (6/8)"
+ ],
+ "tracks": [
+  "1:Acoustic Guitar (Open G) (prog 25)",
+  "2:Piano (prog 0)",
+  "3:Strings Ensemble (prog 48)",
+  "4:Fretless Bass (prog 35)",
+  "5:Voice (prog 53)",
+  "6:Drums (prog 0, drums)"
+ ],
+ "bar_sums_ok": true,
+ "bar_sum_errors": [],
+ "in_key_ok": true,
+ "outside_notes": [],
+ "lyrics": {
+  "track": 5,
+  "syllables": 244,
+  "sung_notes": 244,
+  "match": true
+ },
+ "lyrics_ok": true,
+ "frets": {
+  "Acoustic Guitar (Open G)": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Piano": {
+   "min": 7,
+   "max": 11,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Strings Ensemble": {
+   "min": 2,
+   "max": 5,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  },
+  "Fretless Bass": {
+   "min": 0,
+   "max": 4,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": true,
+   "ok": true
+  },
+  "Voice": {
+   "min": 3,
+   "max": 7,
+   "fast_jumps_gt4": 0,
+   "fast_jumps_gt7": 0,
+   "fretted": false,
+   "ok": true
+  }
+ },
+ "frets_ok": true,
+ "half_step_rubs": {},
+ "bass_notes": {
+  "root_or_5th": 317
+ },
+ "bass_onbeat_nonchord_bars": [],
+ "bass_vs_guitar": {
+  "strong_guitar_attacks": 224,
+  "doubled_by_bass": 172,
+  "bass_attacks": 317,
+  "bass_attacks_in_guitar_rests": 0
+ },
+ "bass_within_fourth_of_guitar": 0,
+ "drums": {
+  "distinct_bars": 37,
+  "longest_identical_run": 1
+ },
+ "PASS": true,
+ "custom": {
+  "bar_sum_errors": 0,
+  "bars": 112,
+  "duration": "3:00.0",
+  "duration_ok": true,
+  "metre_counts": {
+   "6/8": 28,
+   "5/8": 60,
+   "4/4": 24
+  },
+  "same_string_collisions": 0,
+  "outside_scale_notes": 0,
+  "lyrics": {
+   "syllables": 244,
+   "sung_notes": 244,
+   "match": true
+  },
+  "frets": {
+   "Acoustic Guitar (Open G)": {
+    "fretted_min": 2,
+    "fretted_max": 4,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Piano": {
+    "fretted_min": 7,
+    "fretted_max": 11,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Strings Ensemble": {
+    "fretted_min": 2,
+    "fretted_max": 5,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Fretless Bass": {
+    "fretted_min": 2,
+    "fretted_max": 4,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   },
+   "Voice": {
+    "fretted_min": 3,
+    "fretted_max": 7,
+    "jumps_gt4": 0,
+    "stretches_gt4": 0
+   }
+  },
+  "rubs": {
+   "semitone_close": 0,
+   "semitone_compound": 0,
+   "maj7_close": 0,
+   "maj7_compound": 0
+  },
+  "bass_within_4th_violations": 0,
+  "drums": {
+   "distinct_bars": 37,
+   "longest_identical_run": 1,
+   "fill_bars": 11,
+   "distinct_fills": 10,
+   "section_avg_velocity": {
+    "Intro": 91,
+    "Verse 1": 96,
+    "Chorus 1": 98,
+    "Interlude": 92,
+    "Verse 2": 96,
+    "Chorus 2": 98,
+    "Bridge": 97,
+    "Trade": 98,
+    "Climax": 104,
+    "Outro": 91
+   }
+  },
+  "total_errors": 0,
+  "PASS": true
+ }
+}
