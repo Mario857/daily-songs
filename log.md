@@ -1359,3 +1359,23 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: quarter-note-triplet voice/string swells and 8th-bar tom fills in the 4/4 Climax.
   - Real Rhythm Guitar (Lizzio): fingerpicked Open-G arpeggios vs three-loudness-level (111/79/47) strums (soft strums on 2 strings).
 - Verification (read-back): PASS. All 112 bars sum to their metre (5/8 x60, 6/8 x28, 4/4 x24) in all 6 tracks; 0 notes outside G Lydian; lyrics 244 syllables = 244 sung notes; 0 same-string collisions; 0 jumps > 4, 0 stretches > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations; 3:00.0.
+
+## 2026-12-24
+
+### 01 — The Signalman's Last Shift
+- File: `2026-12-24/01_The_Signalmans_Last_Shift_prog-alt-rock_D-dorian_drop-D.gp5`
+- Style: melodic progressive / alternative rock storytelling song, groove-first and dynamic in 4/4. Crunch rhythm guitar in Drop D rotates one-beat 16th-note cells with wide rests in the verses, opens into loud three-level strums with dead-note chucks in the choruses; lead guitar states the signal-lamp motif (D-F-G-A rise to a peak, fall A-G) and answers vocal phrases; electric piano pads, stabs and a 3-sixteenth polymetric ostinato; picked Drop-D bass with pushes, octaves, ghost notes and a bass-vs-guitar trade.
+- Key: D Dorian (D E F G A B C; B natural = Dorian 6th; chords Dm7, G, C, Am7, F6, Em7 — F6 instead of Fmaj7, Bdim avoided; melodies use only chord-safe tones so E/F and B/C never rub) | Tempo: 116 BPM | Metre: 4/4 throughout | Length: 87 bars, 3:00.0
+- Tuning: Drop D Rhythm Guitar (Crunch/Overdrive) and Lead Guitar (Distortion) (E4 B3 G3 D3 A2 D2); Electric Piano; 4-string Drop D Picked Bass (G2 D2 A1 D1)
+- Tracks: Rhythm Guitar (Crunch, Drop D), Lead Guitar (Distortion, Drop D), Electric Piano, Bass (Picked, Drop D), Voice (lyrics), Drums
+- Story: On a snowy December 24th night in an old timber signal box above an Alpine rail junction, retiring signalman Otto pulls the heavy iron levers one final time to route the midnight mail express safely past an avalanche-cleared spur, watching its red tail-lamps vanish into the pines before hanging up his brass key.
+- Sections: 1 Intro | 5 Verse 1 | 17 Pre-Chorus 1 (3v4 keys ostinato) | 25 Chorus 1 | 33 Verse 2 | 45 Pre-Chorus 2 (3v4) | 49 Chorus 2 | 57 Bass vs Guitar Trade | 65 Bridge (quarter-note triplets) | 73 Climax Chorus | 81 Outro (theme returns)
+- Rhythm: verses use rotated one-beat 16th cells (e.g. 'p--.', '..o.', 'd...', 'X---', '..p.', '.od.') with wide rests; choruses loud accent strums (111) with medium (79), soft 2-string strums (47) and dead chucks; stop-time punch bars (hits on beats 1-2, silence on 3-4) in bars 24, 48 and 72; pre-chorus keys ostinato every 3 sixteenths (38 attacks in Pre-Chorus 1, 16 in Pre-Chorus 2, all gaps 3); Bridge voice (bars 65-71), keys (65-71), lead (66-71) and tom swells (69-71) in quarter-note triplets. Drums 53 distinct bars, longest identical run 1, 12 fill bars (8 distinct), 54 ghost snares.
+- Bass approach: roots/5ths on every on-beat note, short off-beat pushes, octave pops, 27 dead ghost notes, and 39 rub-checked stepwise diatonic approach/passing notes dropped into guitar rests; Trade (57-64): bass leads a syncopated 16th riff on odd bars 57/59/61/63 while the rhythm guitar lays out, guitar answers on even bars 58/60/62/64 over a simpler bass.
+- Doc ideas:
+  - Real Rhythm Guitar (Lizzio): three loudness levels (111/79/47), soft strums on 2 strings, dead-note chucks, palm-muted verse chugs, rests as rhythm, dynamic contrast verse vs chorus.
+  - Sixteenth-Note Permutations: rotated one-beat 16th strum/riff cells across verses with wide rests.
+  - Polymeter: 3-sixteenth (dotted-eighth) electric-piano ostinato against 4/4 in Pre-Chorus 1 (17-23) and Pre-Chorus 2 (45-47), lead outlining quarter-note pulses above it.
+  - Slow Triplets: quarter-note-triplet vocal, electric piano, lead answers and tom-fill swells in the Bridge.
+  - Understanding Meter: clear simple-quadruple 4/4 pulse, beats kept visible (0 beats hidden across beat lines), stop-time punch rests before Chorus 1, Chorus 2 and the Climax.
+- Verification (read-back): PASS. All 87 bars sum to 4/4 in all 6 tracks; 0 notes outside D Dorian; lyrics 388 syllables = 388 sung notes; 0 same-string collisions; frets Rhythm 0-7, Lead 1-18, Piano 0-15, Bass 0-7, Voice 0-9, 0 stretches > 4, 0 jumps > 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations (minimum gap 12 semitones); bass on-beat notes all roots/5ths, off-beat passing notes stepwise and rub-free; 3:00.0.

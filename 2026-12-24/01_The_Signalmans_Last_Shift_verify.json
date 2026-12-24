@@ -1,0 +1,589 @@
+{
+ "file": "01_The_Signalmans_Last_Shift_prog-alt-rock_D-dorian_drop-D.gp5",
+ "title": "The Signalman's Last Shift",
+ "tempo": 116,
+ "bars": 87,
+ "tracks": [
+  "Rhythm Guitar (Crunch, Drop D)",
+  "Lead Guitar (Distortion, Drop D)",
+  "Electric Piano",
+  "Bass (Picked, Drop D)",
+  "Voice",
+  "Drums"
+ ],
+ "bar_sum_errors": 0,
+ "bar_sum_error_list": [],
+ "non_4_4_bars": [],
+ "markers": {
+  "Intro": 1,
+  "Verse 1": 5,
+  "Pre-Chorus 1": 17,
+  "Chorus 1": 25,
+  "Verse 2": 33,
+  "Pre-Chorus 2": 45,
+  "Chorus 2": 49,
+  "Bass vs Guitar Trade": 57,
+  "Bridge": 65,
+  "Climax Chorus": 73,
+  "Outro": 81
+ },
+ "notes_outside_D_dorian": 0,
+ "outside_list": [],
+ "pitched_note_count": 2792,
+ "lyrics_track_choice": 4,
+ "lyrics_syllables": 388,
+ "sung_notes": 388,
+ "lyrics_match": true,
+ "lyrics_text": "Snow on the tim-ber stairs Ot-to climbs up a-lone One last De-cem-ber shift the brass key cold in his hand Le-vers of i-ron wait for the mid-night mail Down the cleared spur it comes through the pines and the snow He pulls the hea-vy frame and the points swing true Red lamps fade in the pines then the night is still The sig-nal lamp is green hold the line, hold it tight wheels are hum-ming near through the al-pine night One more pull, one more time route the train a-way Hold it now Let the mid-night mail go through past the spur and in-to snow I will hold the i-ron true till the red lamps leave my view Hang the brass key on the wall this is my last shift of all Snow is fall-ing, soft and slow let the night mail go For-ty years in the box frost a-long the glass Ev-ery win-ter train I have watched it pass To-night the spur is clear the a-va-lanche is gone I set the road for them and I stand a-lone The clock leans to-ward twelve a whis-tle down the line My hand is on the le-ver the last time, it is mine Hear it com-ing now through the fall-ing snow Hold, and let it pass Let the mid-night mail go through past the spur and in-to snow I will hold the i-ron true till the red lamps leave my view Hang the brass key on the wall this is my last shift of all Watch the tail-lamps dis-ap-pear in-to the pines, track clear Now the tail-lamps van-ish in-to pines hang up the key the box is still Snow keeps fall-ing down on the still line Last shift, last shift Let the mid-night mail go through past the spur and in-to snow I held the i-ron true, now till the red lamps left my view Brass key hangs up-on the wall this was my last shift of all Snow is fall-ing, soft and slow good-bye, mid-night mail, go Last shift is done",
+ "same_string_collisions": 0,
+ "chord_stretch_over_4": 0,
+ "stretch_list": [],
+ "fast_jumps_over_4_frets": 0,
+ "jump_list": [],
+ "fret_ranges": {
+  "Rhythm Guitar (Crunch, Drop D)": [
+   0,
+   7
+  ],
+  "Lead Guitar (Distortion, Drop D)": [
+   1,
+   18
+  ],
+  "Electric Piano": [
+   0,
+   15
+  ],
+  "Bass (Picked, Drop D)": [
+   0,
+   7
+  ],
+  "Voice": [
+   0,
+   9
+  ]
+ },
+ "voice_max_leap_semitones": 10,
+ "semitone_rubs": 0,
+ "maj7_rubs": 0,
+ "rub_list": [],
+ "simultaneous_cross_track_pairs_checked": 8188,
+ "bass_within_4th_violations": 0,
+ "bass_violation_list": [],
+ "min_semitones_between_bass_and_guitar_or_keys": 12,
+ "bass_notes": 472,
+ "bass_onbeat_not_root_or_fifth": 0,
+ "bass_onbeat_bad_list": [],
+ "bass_offbeat_passing_notes": 39,
+ "bass_offbeat_violations": 0,
+ "bass_offbeat_bad_list": [],
+ "bass_dead_ghost_notes": 27,
+ "duration_seconds": 180.0,
+ "duration_mmss": "3:00.0",
+ "duration_ok": true,
+ "drums": {
+  "distinct_bars": 53,
+  "longest_identical_consecutive_run": 1,
+  "fill_bars": [
+   16,
+   23,
+   32,
+   44,
+   47,
+   56,
+   64,
+   69,
+   70,
+   71,
+   80,
+   84
+  ],
+  "fill_bar_count": 12,
+  "distinct_fill_bars": 8,
+  "ghost_snare_hits_vel47": 54
+ },
+ "quarter_triplet_bars": {
+  "voice": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ],
+  "lead": [
+   66,
+   68,
+   69,
+   70,
+   71
+  ],
+  "keys": [
+   65,
+   66,
+   67,
+   68,
+   69,
+   70,
+   71
+  ],
+  "drums": [
+   69,
+   70,
+   71
+  ]
+ },
+ "polymeter": {
+  "Pre-Chorus 1": {
+   "attacks_bar_slot": [
+    [
+     17,
+     0.0
+    ],
+    [
+     17,
+     3.0
+    ],
+    [
+     17,
+     6.0
+    ],
+    [
+     17,
+     9.0
+    ],
+    [
+     17,
+     12.0
+    ],
+    [
+     17,
+     15.0
+    ],
+    [
+     18,
+     2.0
+    ],
+    [
+     18,
+     5.0
+    ],
+    [
+     18,
+     8.0
+    ],
+    [
+     18,
+     11.0
+    ],
+    [
+     18,
+     14.0
+    ],
+    [
+     19,
+     1.0
+    ],
+    [
+     19,
+     4.0
+    ],
+    [
+     19,
+     7.0
+    ],
+    [
+     19,
+     10.0
+    ],
+    [
+     19,
+     13.0
+    ],
+    [
+     20,
+     0.0
+    ],
+    [
+     20,
+     3.0
+    ],
+    [
+     20,
+     6.0
+    ],
+    [
+     20,
+     9.0
+    ],
+    [
+     20,
+     12.0
+    ],
+    [
+     20,
+     15.0
+    ],
+    [
+     21,
+     2.0
+    ],
+    [
+     21,
+     5.0
+    ],
+    [
+     21,
+     8.0
+    ],
+    [
+     21,
+     11.0
+    ],
+    [
+     21,
+     14.0
+    ],
+    [
+     22,
+     1.0
+    ],
+    [
+     22,
+     4.0
+    ],
+    [
+     22,
+     7.0
+    ],
+    [
+     22,
+     10.0
+    ],
+    [
+     22,
+     13.0
+    ],
+    [
+     23,
+     0.0
+    ],
+    [
+     23,
+     3.0
+    ],
+    [
+     23,
+     6.0
+    ],
+    [
+     23,
+     9.0
+    ],
+    [
+     23,
+     12.0
+    ],
+    [
+     23,
+     15.0
+    ]
+   ],
+   "count": 38,
+   "all_gaps_3_sixteenths": true,
+   "positions_mod_4_beats_cycle": [
+    0.0,
+    1.0,
+    2.0,
+    3.0
+   ]
+  },
+  "Pre-Chorus 2": {
+   "attacks_bar_slot": [
+    [
+     45,
+     0.0
+    ],
+    [
+     45,
+     3.0
+    ],
+    [
+     45,
+     6.0
+    ],
+    [
+     45,
+     9.0
+    ],
+    [
+     45,
+     12.0
+    ],
+    [
+     45,
+     15.0
+    ],
+    [
+     46,
+     2.0
+    ],
+    [
+     46,
+     5.0
+    ],
+    [
+     46,
+     8.0
+    ],
+    [
+     46,
+     11.0
+    ],
+    [
+     46,
+     14.0
+    ],
+    [
+     47,
+     1.0
+    ],
+    [
+     47,
+     4.0
+    ],
+    [
+     47,
+     7.0
+    ],
+    [
+     47,
+     10.0
+    ],
+    [
+     47,
+     13.0
+    ]
+   ],
+   "count": 16,
+   "all_gaps_3_sixteenths": true,
+   "positions_mod_4_beats_cycle": [
+    0.0,
+    1.0,
+    2.0,
+    3.0
+   ]
+  }
+ },
+ "rhythm_guitar_velocity_counts": {
+  "47": 96,
+  "79": 895,
+  "95": 8,
+  "111": 463
+ },
+ "rhythm_guitar_dead_chucks": 321,
+ "beats_crossing_beat_boundaries": 0,
+ "hidden_list": [],
+ "samples": {
+  "Rhythm Guitar (Crunch, Drop D)": {
+   "6": [
+    "0:2/1=C4 3/2=A3 4/0=D3 v79",
+    "2:2/1=C4 3/2=A3 4/0=D3 v79",
+    "3:rest/16",
+    "4:rest/8d",
+    "7:x x x v79",
+    "8:rest/8d",
+    "11:1/1=F4 2/1=C4 v47",
+    "12:rest/8d",
+    "15:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v79"
+   ],
+   "27": [
+    "0:1/3=G4 2/5=E4 3/5=C4 4/5=G3 v111",
+    "3:1/3=G4 2/5=E4 3/5=C4 4/5=G3 v79",
+    "4:rest/16",
+    "5:x x x v79",
+    "6:rest/16",
+    "7:1/3=G4 2/5=E4 3/5=C4 4/5=G3 v79",
+    "8:1/3=G4(tie) 2/5=E4(tie) 3/5=C4(tie) 4/5=G3(tie) v79",
+    "9:rest/16",
+    "10:1/3=G4 2/5=E4 3/5=C4 4/5=G3 v111",
+    "12:1/3=G4(tie) 2/5=E4(tie) 3/5=C4(tie) 4/5=G3(tie) v111",
+    "13:1/3=G4 2/5=E4 v47",
+    "14:rest/16",
+    "15:x x x v79"
+   ],
+   "58": [
+    "0:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v111",
+    "1:rest/16",
+    "2:x x x v79",
+    "3:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v79",
+    "4:rest/8",
+    "6:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v111",
+    "7:x x x v79",
+    "8:rest/8",
+    "10:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v79",
+    "11:rest/16",
+    "12:x x x v111",
+    "13:rest/8",
+    "15:1/1=F4 2/1=C4 3/2=A3 4/0=D3 v111"
+   ]
+  },
+  "Lead Guitar (Distortion, Drop D)": {
+   "3": [
+    "0:2/10=A4 v95",
+    "2:1/8=C5 v95",
+    "4:1/8=C5(tie) v95",
+    "5:2/10=A4 v95",
+    "6:2/8=G4 v95",
+    "8:2/6=F4 v95",
+    "12:3/7=D4 v95",
+    "14:2/6=F4 v95"
+   ],
+   "69": [
+    "0:2/10=A4 v95 q3",
+    "2.66667:1/8=C5 v95 q3",
+    "5.33333:1/10=D5 v95 q3",
+    "8:1/13=F5 v95 q3",
+    "10.6667:2/15=D5 v95 q3"
+   ]
+  },
+  "Electric Piano": {
+   "18": [
+    "0:1/5=A4(tie) v79",
+    "2:1/3=G4 v79",
+    "4:1/3=G4(tie) v79",
+    "5:1/5=A4 v79",
+    "8:1/10=D5 v95",
+    "11:1/5=A4 v79",
+    "12:1/5=A4(tie) v79",
+    "14:1/3=G4 v79"
+   ],
+   "70": [
+    "0:1/7=B4 v63 q3",
+    "2.66667:1/10=D5 v63 q3",
+    "5.33333:1/15=G5 v79 q3",
+    "8:1/10=D5 v63 q3",
+    "10.6667:1/7=B4 v63 q3",
+    "13.3333:1/5=A4 v79 q3"
+   ]
+  },
+  "Bass (Picked, Drop D)": {
+   "9": [
+    "0:4/0=D1 v95",
+    "3:rest/16",
+    "4:rest/8",
+    "6:4/0=D1 v79",
+    "8:3/0=A1 v95",
+    "11:x v47",
+    "12:rest/16",
+    "13:2/0=D2 v63",
+    "14:rest/8"
+   ],
+   "57": [
+    "0:4/0=D1 v111",
+    "3:2/0=D2 v79",
+    "4:rest/8",
+    "6:4/0=D1 v95",
+    "8:3/0=A1 v95",
+    "10:x v47",
+    "11:rest/16",
+    "12:3/0=A1 v95",
+    "14:2/0=D2 v79"
+   ],
+   "58": [
+    "0:4/0=D1 v95",
+    "4:4/0=D1 v95",
+    "6:rest/8",
+    "8:3/0=A1 v95",
+    "12:3/0=A1 v95",
+    "14:4/5=G1 v79"
+   ]
+  },
+  "Voice": {
+   "5": [
+    "0:5/5=D4 v95",
+    "2:4/3=F4 v95",
+    "4:3/2=A4 v95",
+    "8:3/0=G4 v95",
+    "10:4/3=F4 v95",
+    "12:5/5=D4 v95"
+   ],
+   "25": [
+    "0:4/0=D4 v95",
+    "2:4/3=F4 v95",
+    "4:3/2=A4 v95",
+    "6:2/3=D5 v95",
+    "8:2/3=D5(tie) v95",
+    "10:2/1=C5 v95",
+    "12:3/2=A4 v95",
+    "14:3/0=G4 v95"
+   ],
+   "65": [
+    "0:5/5=D4 v95 q3",
+    "2.66667:4/3=F4 v95 q3",
+    "5.33333:3/2=A4 v95 q3",
+    "10.6667:3/0=G4 v95 q3"
+   ]
+  },
+  "Drums": {
+   "10": [
+    "0:3/42=F#2 7/36=C2 v79",
+    "1:3/42=F#2 v79",
+    "2:rest/16",
+    "3:3/42=F#2 v79",
+    "4:3/42=F#2 5/38=D2 v79",
+    "5:rest/16",
+    "6:3/42=F#2 7/36=C2 v79",
+    "7:3/42=F#2 5/38=D2 v79",
+    "8:rest/16",
+    "9:3/42=F#2 v79",
+    "10:3/42=F#2 7/36=C2 v79",
+    "11:rest/16",
+    "12:3/42=F#2 5/38=D2 7/36=C2 v79",
+    "13:3/42=F#2 v79",
+    "14:rest/16",
+    "15:3/42=F#2 v79"
+   ],
+   "29": [
+    "0:2/51=D#3 7/36=C2 v95",
+    "1:rest/16",
+    "2:2/51=D#3 v95",
+    "3:rest/16",
+    "4:2/51=D#3 5/38=D2 v95",
+    "5:rest/16",
+    "6:2/51=D#3 v95",
+    "7:rest/16",
+    "8:2/51=D#3 7/36=C2 v95",
+    "9:rest/16",
+    "10:2/51=D#3 7/36=C2 v95",
+    "11:rest/16",
+    "12:2/51=D#3 5/38=D2 v95",
+    "13:rest/16",
+    "14:2/51=D#3 7/36=C2 v95",
+    "15:rest/16"
+   ],
+   "70": [
+    "0:4/48=C3 7/36=C2 v63 q3",
+    "2.66667:4/48=C3 v63 q3",
+    "5.33333:6/47=B2 v79 q3",
+    "8:6/47=B2 7/36=C2 v79 q3",
+    "10.6667:6/45=A2 v79 q3",
+    "13.3333:6/45=A2 v79 q3"
+   ]
+  }
+ },
+ "checks": {
+  "bar_sums": true,
+  "key": true,
+  "lyrics": true,
+  "playability": true,
+  "rubs": true,
+  "bass_register": true,
+  "bass_harmony": true,
+  "duration": true,
+  "beat_visibility": true,
+  "polymeter": true,
+  "tracks": true
+ },
+ "PASS": true
+}
