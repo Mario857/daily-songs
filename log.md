@@ -1418,3 +1418,21 @@ Shared helpers for today (copied from 2026-12-16, folder is self-contained): gpc
   - Slow Triplets: half-time Bridge featuring quarter-note triplets (3:2, bars 57-60) and half-note triplets (3:4, bars 61-62) across guitar, Rhodes, synth, bass, voice, and drums.
   - Understanding Meter: simple quadruple 4/4 contrasted with triplet-subdivided half-time Bridge and stop-time punch bars (16, 40).
 - Verification (read-back): PASS. All 74 bars sum to 4/4 (3840 ticks) in all 6 tracks; 0 notes outside F Dorian; lyrics 274 syllables = 274 sung notes; 0 same-string collisions; frets Funk Guitar 4-8, Rhodes 3-7, Lead Synth 10-13, Funk Bass 0-5, Voice 6-13, max chord stretch 3, max fast same-string jump 4; 0 semitone and 0 maj7 rubs (close and compound); 0 bass-within-4th violations (min gap 12 semitones); bass on-beat notes all roots/5ths, 50 off-beat passing notes all stepwise; 34 distinct drum bars (longest identical run = 2); 3:01.2.
+
+## 2026-12-27
+
+### 01 — Lantern Row to Tabarca
+- File: `2026-12-27/01_Lantern_Row_to_Tabarca_cinematic-folk-rock_B-aeolian_6-8_12-8_DADGAD.gp5` (build script `build_lantern_row_to_tabarca.py`, checks `verify_lantern_row_to_tabarca.py`)
+- Style: cinematic folk-rock storytelling ballad. Fingerpicked DADGAD steel acoustic in compound 6/8 verses, 3/4 hemiola pre-choruses, wide 12/8 choruses, and a 4/4 storm bridge; an overdriven lead states the "Lantern motif" (B-D-F#-A / A-G-E-D) in the Intro, answers in the choruses, plays a descant in Chorus 2 and the Climax, and closes the Outro; piano adds bell answers, ripples and a 4-beat bridge figure; fingered bass; voice with original lyrics; drums.
+- Key: B Aeolian (B C# D E F# G A; chords Bm7, Gadd9, D, A, Em7, F#m7; each part uses only the chord's pentatonic, so there are no semitone rubs) | Tempo: 112 BPM quarter (constant eighth) | Metre: 6/8 x44, 3/4 x8, 12/8 x24, 4/4 x10 | Length: 86 bars, 3:02.1
+- Tuning: acoustic in DADGAD (D4 A3 G3 D3 A2 D2); lead, piano, and voice tracks in Standard; 4-string Standard bass
+- Tracks: Acoustic Guitar (DADGAD), Lead Guitar (Overdrive), Piano, Fingered Bass, Voice (lyrics), Drums
+- Story: On a winter night the Tabarca lighthouse is dark and Lucía's father is still at sea off Santa Pola. She rows across with oil and a lantern, climbs the tower and relights the lamp through the storm. At dawn his sail comes home.
+- Sections: 1 Intro (6/8) | 9 Verse 1 (6/8) | 25 Pre-Chorus 1 (3/4 hemiola) | 29 Chorus 1 (12/8) | 37 Verse 2 (6/8) | 49 Pre-Chorus 2 (3/4) | 53 Chorus 2 (12/8) | 61 Bridge: The Storm (4/4, 5:4 polymeter) | 71 Climax Chorus (12/8) | 79 Outro (6/8)
+- Doc ideas:
+  - Understanding Meter: compound double 6/8 verses, compound quadruple 12/8 choruses, simple triple 3/4 pre-choruses (same eighths regrouped 2+2+2), simple quadruple 4/4 bridge.
+  - Slow Triplets: 3:2 in the pre-choruses (quarter-note strums, piano and voice against the bass's dotted-quarter pulse) and 3:4 in Climax bars 71 and 75 (three even hits across four dotted-quarter pulses).
+  - Polymeter: bridge bars 61-65 have a 5-beat bass phrase (B half, F# B F# quarters) against a 4-beat piano figure, with the kick on each phrase start; it realigns after 20 beats.
+  - Sixteenth-Note Permutations: one-beat 16th cells in the palm-muted bridge bars 66-69 and in the 16th-picked arpeggio cells of the verses and outro.
+  - Real Rhythm Guitar (Lizzio): arpeggio versus strumming styles (L16), three loudness levels 111/79/47 and accents (L3), percussive dead-note strums in Verse 2 (L13/L15), palm mutes (L6), a crescendo bar 70 (L15), and rests and stop space for the lead fills.
+- Verification (read-back): PASS. All 86 bars sum to their metre in all 6 tracks; 0 notes outside B Aeolian; 0 semitone or maj7 rubs between any pair of tracks; lyrics 252 syllables = 252 sung notes; frets Acoustic 0-5 (max stretch 3), Lead 5-19, Bass 0-4, Voice 0-7, 0 fast jumps > 4 on guitar or bass; bass always at least a 4th below the acoustic and piano (min gap 5); 66 distinct drum bars (the only repeat is the 4 silent intro bars); 3:02.1.
