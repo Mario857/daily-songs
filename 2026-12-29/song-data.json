@@ -1,0 +1,753 @@
+{
+ "title": "Cut the Silver Strings",
+ "tempo": 84,
+ "sections": [
+  {
+   "name": "Intro",
+   "start": 1,
+   "count": 4,
+   "meter": "4/4"
+  },
+  {
+   "name": "Verse 1",
+   "start": 5,
+   "count": 8,
+   "meter": "4/4"
+  },
+  {
+   "name": "Pre-Chorus 1",
+   "start": 13,
+   "count": 4,
+   "meter": "3/4"
+  },
+  {
+   "name": "Chorus 1",
+   "start": 17,
+   "count": 8,
+   "meter": "4/4"
+  },
+  {
+   "name": "Verse 2",
+   "start": 25,
+   "count": 8,
+   "meter": "4/4"
+  },
+  {
+   "name": "Pre-Chorus 2",
+   "start": 33,
+   "count": 4,
+   "meter": "3/4"
+  },
+  {
+   "name": "Chorus 2",
+   "start": 37,
+   "count": 8,
+   "meter": "4/4"
+  },
+  {
+   "name": "Riff Trade",
+   "start": 45,
+   "count": 4,
+   "meter": "4/4"
+  },
+  {
+   "name": "Bridge",
+   "start": 49,
+   "count": 5,
+   "meter": "4/4"
+  },
+  {
+   "name": "Final Chorus",
+   "start": 54,
+   "count": 8,
+   "meter": "4/4"
+  },
+  {
+   "name": "Outro",
+   "start": 62,
+   "count": 4,
+   "meter": "4/4"
+  }
+ ],
+ "bars": [
+  {
+   "n": 1,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 2,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 3,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 4,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 5,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 6,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 7,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 8,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 9,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 10,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 11,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 12,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 13,
+   "meter": "3/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 14,
+   "meter": "3/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 15,
+   "meter": "3/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 16,
+   "meter": "3/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 17,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 18,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 19,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 20,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": "Ab"
+  },
+  {
+   "n": 21,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 22,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 23,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 24,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 25,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 26,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 27,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 28,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 29,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 30,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 31,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 32,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 33,
+   "meter": "3/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 34,
+   "meter": "3/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 35,
+   "meter": "3/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 36,
+   "meter": "3/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 37,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 38,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 39,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 40,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": "Ab"
+  },
+  {
+   "n": 41,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 42,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 43,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 44,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 45,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 46,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 47,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 48,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 49,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 50,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 51,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 52,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 53,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 54,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 55,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 56,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 57,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": "Ab"
+  },
+  {
+   "n": 58,
+   "meter": "4/4",
+   "chord": "Ab",
+   "push": null
+  },
+  {
+   "n": 59,
+   "meter": "4/4",
+   "chord": "Fm",
+   "push": null
+  },
+  {
+   "n": 60,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 61,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 62,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 63,
+   "meter": "4/4",
+   "chord": "Db",
+   "push": null
+  },
+  {
+   "n": 64,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  },
+  {
+   "n": 65,
+   "meter": "4/4",
+   "chord": "Cm",
+   "push": null
+  }
+ ],
+ "chords": {
+  "Cm": {
+   "root": 0,
+   "fifth": 7,
+   "tones": [
+    0,
+    3,
+    7
+   ],
+   "safe": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ]
+  },
+  "Db": {
+   "root": 1,
+   "fifth": 8,
+   "tones": [
+    1,
+    5,
+    8
+   ],
+   "safe": [
+    1,
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  "Fm": {
+   "root": 5,
+   "fifth": 0,
+   "tones": [
+    5,
+    8,
+    0
+   ],
+   "safe": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  "Ab": {
+   "root": 8,
+   "fifth": 3,
+   "tones": [
+    8,
+    0,
+    3
+   ],
+   "safe": [
+    0,
+    3,
+    5,
+    8,
+    10
+   ]
+  },
+  "Eb": {
+   "root": 3,
+   "fifth": 10,
+   "tones": [
+    3,
+    7,
+    10
+   ],
+   "safe": [
+    0,
+    3,
+    5,
+    7,
+    10
+   ]
+  }
+ },
+ "lyrics": [
+  "Cor",
+  "vin",
+  "climbs",
+  "the",
+  "stairs",
+  "Dust",
+  "lies",
+  "on",
+  "these",
+  "seats",
+  "Pup",
+  "pets",
+  "wait",
+  "in",
+  "rows",
+  "For",
+  "ty",
+  "years",
+  "of",
+  "strings",
+  "For",
+  "ty",
+  "years",
+  "of",
+  "bows",
+  "Morn",
+  "ing",
+  "brings",
+  "the",
+  "flames",
+  "Sil",
+  "ver",
+  "fills",
+  "the",
+  "floor",
+  "Lace",
+  "queen",
+  "lifts",
+  "her",
+  "head",
+  "Sol",
+  "dier",
+  "drops",
+  "his",
+  "sword",
+  "Clown",
+  "un",
+  "locks",
+  "the",
+  "gate",
+  "Foot",
+  "steps",
+  "fill",
+  "the",
+  "street",
+  "Rain",
+  "falls",
+  "on",
+  "their",
+  "heads",
+  "See",
+  "the",
+  "tor",
+  "ches",
+  "See",
+  "them",
+  "trem",
+  "ble",
+  "Lift",
+  "the",
+  "scis",
+  "sors",
+  "Give",
+  "them",
+  "free",
+  "dom",
+  "Cor",
+  "vin",
+  "stays",
+  "here",
+  "Bows",
+  "to",
+  "no",
+  "one",
+  "Flames",
+  "climb",
+  "high",
+  "er",
+  "Then",
+  "they",
+  "turn",
+  "back",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "Send",
+  "them",
+  "through",
+  "the",
+  "door",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "They",
+  "will",
+  "kneel",
+  "no",
+  "more",
+  "Lit",
+  "tle",
+  "wood",
+  "en",
+  "hands",
+  "O",
+  "pen",
+  "in",
+  "the",
+  "rain",
+  "Dance",
+  "be",
+  "yond",
+  "these",
+  "walls",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "Send",
+  "them",
+  "through",
+  "the",
+  "door",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "They",
+  "will",
+  "kneel",
+  "no",
+  "more",
+  "Lit",
+  "tle",
+  "wood",
+  "en",
+  "hands",
+  "O",
+  "pen",
+  "in",
+  "the",
+  "rain",
+  "Dance",
+  "be",
+  "yond",
+  "these",
+  "walls",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "Send",
+  "them",
+  "through",
+  "the",
+  "door",
+  "Cut",
+  "the",
+  "sil",
+  "ver",
+  "strings",
+  "They",
+  "will",
+  "kneel",
+  "no",
+  "more",
+  "Lit",
+  "tle",
+  "wood",
+  "en",
+  "hands",
+  "O",
+  "pen",
+  "in",
+  "the",
+  "rain",
+  "Home",
+  "at",
+  "last",
+  "to",
+  "night",
+  "Small",
+  "hands",
+  "reach",
+  "back",
+  "Lead",
+  "him",
+  "out",
+  "side"
+ ]
+}
