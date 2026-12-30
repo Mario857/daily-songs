@@ -1,0 +1,1094 @@
+{
+ "name": "01_Twelve_by_Hand_storytelling-heartland-rock_A-mixolydian_4-4_3-4_standard",
+ "tempo": 120,
+ "scale": [
+  1,
+  2,
+  4,
+  6,
+  7,
+  9,
+  11
+ ],
+ "chords": [
+  "A",
+  "G",
+  "D",
+  "A",
+  "A",
+  "G",
+  "D",
+  "A",
+  "A",
+  "G",
+  "D",
+  "Em",
+  "A",
+  "G",
+  "D",
+  "A",
+  "Bm",
+  "D",
+  "G",
+  "A",
+  "D",
+  "Em",
+  "G",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "A",
+  "G",
+  "D",
+  "A",
+  "A",
+  "G",
+  "D",
+  "A",
+  "A",
+  "G",
+  "D",
+  "Em",
+  "A",
+  "G",
+  "D",
+  "A",
+  "Bm",
+  "D",
+  "G",
+  "A",
+  "D",
+  "Em",
+  "G",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "Bm",
+  "G",
+  "D",
+  "Em",
+  "A",
+  "A",
+  "G",
+  "G",
+  "D",
+  "D",
+  "Em",
+  "Em",
+  "G",
+  "G",
+  "A",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "D",
+  "A",
+  "G",
+  "A",
+  "A",
+  "G",
+  "D",
+  "A",
+  "G",
+  "A"
+ ],
+ "bars": [
+  {
+   "start": 0,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Intro",
+   "marker": "Intro"
+  },
+  {
+   "start": 16,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Intro",
+   "marker": null
+  },
+  {
+   "start": 32,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Intro",
+   "marker": null
+  },
+  {
+   "start": 48,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Intro",
+   "marker": null
+  },
+  {
+   "start": 64,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": "Verse 1"
+  },
+  {
+   "start": 80,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 96,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 112,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 128,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 144,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 160,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 176,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 192,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 208,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 224,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 240,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 256,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 272,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 288,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 304,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 1",
+   "marker": null
+  },
+  {
+   "start": 320,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 1",
+   "marker": "Pre-Chorus 1"
+  },
+  {
+   "start": 336,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 352,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 368,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 384,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": "Chorus 1"
+  },
+  {
+   "start": 400,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 416,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 432,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 448,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 464,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 480,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 496,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 1",
+   "marker": null
+  },
+  {
+   "start": 512,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Interlude",
+   "marker": "Interlude"
+  },
+  {
+   "start": 528,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Interlude",
+   "marker": null
+  },
+  {
+   "start": 544,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Interlude",
+   "marker": null
+  },
+  {
+   "start": 560,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Interlude",
+   "marker": null
+  },
+  {
+   "start": 576,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": "Verse 2"
+  },
+  {
+   "start": 592,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 608,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 624,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 640,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 656,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 672,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 688,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 704,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 720,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 736,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 752,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 768,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 784,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 800,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 816,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Verse 2",
+   "marker": null
+  },
+  {
+   "start": 832,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 2",
+   "marker": "Pre-Chorus 2"
+  },
+  {
+   "start": 848,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 864,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 880,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Pre-Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 896,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": "Chorus 2"
+  },
+  {
+   "start": 912,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 928,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 944,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 960,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 976,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 992,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 1008,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Chorus 2",
+   "marker": null
+  },
+  {
+   "start": 1024,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Breakdown - The Clock Stops",
+   "marker": "Breakdown - The Clock Stops"
+  },
+  {
+   "start": 1040,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Breakdown - The Clock Stops",
+   "marker": null
+  },
+  {
+   "start": 1056,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Breakdown - The Clock Stops",
+   "marker": null
+  },
+  {
+   "start": 1072,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Breakdown - The Clock Stops",
+   "marker": null
+  },
+  {
+   "start": 1088,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": "Bridge - Twelve Strikes"
+  },
+  {
+   "start": 1100,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1112,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1124,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1136,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1148,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1160,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1172,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1184,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1196,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1208,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1220,
+   "len": 12,
+   "ts": [
+    3,
+    4
+   ],
+   "sec": "Bridge - Twelve Strikes",
+   "marker": null
+  },
+  {
+   "start": 1232,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": "Final Chorus"
+  },
+  {
+   "start": 1248,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1264,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1280,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1296,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1312,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1328,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1344,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Final Chorus",
+   "marker": null
+  },
+  {
+   "start": 1360,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": "Outro"
+  },
+  {
+   "start": 1376,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": null
+  },
+  {
+   "start": 1392,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": null
+  },
+  {
+   "start": 1408,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": null
+  },
+  {
+   "start": 1424,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": null
+  },
+  {
+   "start": 1440,
+   "len": 16,
+   "ts": [
+    4,
+    4
+   ],
+   "sec": "Outro",
+   "marker": null
+  }
+ ],
+ "chord_tones": {
+  "A": [
+   9,
+   1,
+   4
+  ],
+  "G": [
+   7,
+   11,
+   2
+  ],
+  "D": [
+   2,
+   6,
+   9
+  ],
+  "Em": [
+   4,
+   7,
+   11
+  ],
+  "Bm": [
+   11,
+   2,
+   6
+  ]
+ },
+ "root": {
+  "A": 9,
+  "G": 7,
+  "D": 2,
+  "Em": 4,
+  "Bm": 11
+ },
+ "lowg": {
+  "A": 45,
+  "G": 43,
+  "D": 50,
+  "Em": 40,
+  "Bm": 47
+ },
+ "syllables": 248,
+ "lyrics": "Old To-m\u00e1s keeps the tow-er nine-ty steps a-bove the square oil and rope and rust-y keys fif-ty years of climb-ing there Ev-ery year on New Year's Eve all Al-i-can-te looks up twelve green grapes in ev-ery hand cups of ca-va filled to top and the whole pla-za holds its breath just one old man and one last chance Twelve by hand, twelve by hand let the bronze ring out the old year Twelve by hand, twelve by hand one grape for ev-ery bell you hear Five to mid-night, then he hears gears that grind and then go still both hands fro-zen, fif-ty-eight and a town be-low the hill no-one knows the clock has died grapes held up and glass-es raised Old To-m\u00e1s grabs the ham-mer climbs up through the dust and haze the long-est min-ute of the year his hands are shak-ing, mid-night's near Twelve by hand, twelve by hand let the bronze ring out the old year Twelve by hand, twelve by hand one grape for ev-ery bell you hear u-no dos tres cua-tro cin-co seis sie-te o-cho nue-ve diez on-ce do-ce Twelve by hand, twelve by hand let the bronze ring in the new year Twelve by hand, twelve by hand Old To-m\u00e1s, the whole pla-za cheers"
+}

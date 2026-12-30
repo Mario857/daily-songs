@@ -1,0 +1,263 @@
+{
+ "bar_sum_failures": 0,
+ "bars": 94,
+ "markers": [
+  [
+   1,
+   "Intro",
+   "4/4"
+  ],
+  [
+   5,
+   "Verse 1",
+   "4/4"
+  ],
+  [
+   21,
+   "Pre-Chorus 1",
+   "4/4"
+  ],
+  [
+   25,
+   "Chorus 1",
+   "4/4"
+  ],
+  [
+   33,
+   "Interlude",
+   "4/4"
+  ],
+  [
+   37,
+   "Verse 2",
+   "4/4"
+  ],
+  [
+   53,
+   "Pre-Chorus 2",
+   "4/4"
+  ],
+  [
+   57,
+   "Chorus 2",
+   "4/4"
+  ],
+  [
+   65,
+   "Breakdown - The Clock Stops",
+   "4/4"
+  ],
+  [
+   69,
+   "Bridge - Twelve Strikes",
+   "3/4"
+  ],
+  [
+   81,
+   "Final Chorus",
+   "4/4"
+  ],
+  [
+   89,
+   "Outro",
+   "4/4"
+  ]
+ ],
+ "3/4 bars": [
+  69,
+  80,
+  12
+ ],
+ "out_of_scale": 0,
+ "semitone_rubs": {},
+ "off_palette": {
+  "Acoustic Rhythm Guitar": [
+   24,
+   [
+    [
+     26,
+     67,
+     "A"
+    ],
+    [
+     26,
+     55,
+     "A"
+    ],
+    [
+     26,
+     50,
+     "A"
+    ],
+    [
+     26,
+     43,
+     "A"
+    ],
+    [
+     30,
+     67,
+     "A"
+    ],
+    [
+     30,
+     55,
+     "A"
+    ]
+   ]
+  ]
+ },
+ "acoustic_not_chord_tone": [
+  0,
+  []
+ ],
+ "lyrics": {
+  "syllables": 248,
+  "sung_notes": 248,
+  "plan": 248
+ },
+ "bass": {
+  "onbeat": 245,
+  "onbeat_not_root5": [],
+  "offbeat": 214,
+  "approach_not_step": []
+ },
+ "bass_gap": {
+  "min": 5,
+  "violations": 0,
+  "ex": []
+ },
+ "frets": {
+  "Acoustic Rhythm Guitar": [
+   0,
+   4
+  ],
+  "Lead Guitar (overdrive)": [
+   4,
+   15
+  ],
+  "Bass": [
+   0,
+   5
+  ],
+  "Drawbar Organ": [
+   3,
+   9
+  ],
+  "Voice - Tomas story": [
+   6,
+   10
+  ]
+ },
+ "fast_jumps_gt4": {
+  "Acoustic Rhythm Guitar": 0,
+  "Lead Guitar (overdrive)": 0,
+  "Bass": 0,
+  "Drawbar Organ": 0,
+  "Voice - Tomas story": 0
+ },
+ "drums": {
+  "distinct": 60,
+  "longest_identical_run": 4
+ },
+ "length": "3:02.0 (182.0 s, 364 quarter notes at 120 BPM)",
+ "pre1_bass_attack_slots": [
+  [
+   0,
+   3,
+   6,
+   9,
+   12,
+   15
+  ],
+  [
+   2,
+   5,
+   8,
+   11,
+   14
+  ],
+  [
+   1,
+   4,
+   7,
+   10,
+   13
+  ]
+ ],
+ "breakdown_acoustic_attacks(16th units)": [
+  0,
+  5.33,
+  10.67
+ ],
+ "breakdown_lead_attacks bar3": [
+  0,
+  2.67,
+  5.33,
+  8,
+  10.67,
+  13.33
+ ],
+ "bridge_bells": [
+  [
+   69,
+   69,
+   63
+  ],
+  [
+   70,
+   69,
+   63
+  ],
+  [
+   71,
+   69,
+   79
+  ],
+  [
+   72,
+   69,
+   79
+  ],
+  [
+   73,
+   69,
+   79
+  ],
+  [
+   74,
+   69,
+   95
+  ],
+  [
+   75,
+   69,
+   95
+  ],
+  [
+   76,
+   69,
+   95
+  ],
+  [
+   77,
+   69,
+   111
+  ],
+  [
+   78,
+   69,
+   111
+  ],
+  [
+   79,
+   69,
+   127
+  ],
+  [
+   80,
+   69,
+   127
+  ]
+ ]
+}
