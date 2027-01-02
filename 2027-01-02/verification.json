@@ -1,0 +1,139 @@
+{
+  "tracks": {
+    "Rhythm Guitar": {
+      "notes": 726,
+      "lowest_fret": 0,
+      "highest_fret": 5,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        66,
+        61,
+        56,
+        51,
+        46,
+        39
+      ]
+    },
+    "Lead Guitar": {
+      "notes": 108,
+      "lowest_fret": 0,
+      "highest_fret": 9,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        66,
+        61,
+        56,
+        51,
+        46,
+        39
+      ]
+    },
+    "Clean Guitar": {
+      "notes": 300,
+      "lowest_fret": 0,
+      "highest_fret": 9,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        66,
+        61,
+        56,
+        51,
+        46,
+        39
+      ]
+    },
+    "Bass": {
+      "notes": 305,
+      "lowest_fret": 0,
+      "highest_fret": 5,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        44,
+        39,
+        34,
+        27
+      ]
+    },
+    "Voice": {
+      "notes": 323,
+      "lowest_fret": 0,
+      "highest_fret": 4,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        66,
+        61,
+        56,
+        51,
+        46,
+        39
+      ]
+    },
+    "Drums": {
+      "notes": 1160,
+      "lowest_fret": null,
+      "highest_fret": null,
+      "fast_jumps": [],
+      "bars": 85,
+      "tuning": [
+        64,
+        59,
+        55,
+        50,
+        45,
+        40
+      ]
+    }
+  },
+  "status": "PASS",
+  "errors": [],
+  "bars": 85,
+  "tempo": 115,
+  "seconds": 177.391,
+  "duration": "2:57.4",
+  "outside_scale": 0,
+  "outside_palette": 0,
+  "semitone_rubs": {
+    "Rhythm Guitar / Rhythm Guitar": 0,
+    "Rhythm Guitar / Lead Guitar": 0,
+    "Rhythm Guitar / Clean Guitar": 0,
+    "Rhythm Guitar / Bass": 0,
+    "Rhythm Guitar / Voice": 0,
+    "Lead Guitar / Lead Guitar": 0,
+    "Lead Guitar / Clean Guitar": 0,
+    "Lead Guitar / Bass": 0,
+    "Lead Guitar / Voice": 0,
+    "Clean Guitar / Clean Guitar": 0,
+    "Clean Guitar / Bass": 0,
+    "Clean Guitar / Voice": 0,
+    "Bass / Bass": 0,
+    "Bass / Voice": 0,
+    "Voice / Voice": 0
+  },
+  "bass": {
+    "attacks": 305,
+    "onbeat": 198,
+    "in_rhythm_guitar_rests": 219,
+    "min_separation_semitones": 5
+  },
+  "lyrics": {
+    "syllables": 323,
+    "sung_notes": 323
+  },
+  "drums": {
+    "distinct_bars": 57,
+    "longest_identical_run": 1
+  },
+  "tuplets": {
+    "5:4 duration 8": 58,
+    "5:4 duration 16": 95,
+    "3:2 duration 8": 47,
+    "3:2 duration 2": 12,
+    "3:2 duration 4": 36
+  },
+  "chord_labels": 52
+}

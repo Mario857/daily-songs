@@ -1,0 +1,2183 @@
+{
+  "tempo": 115,
+  "bars": 85,
+  "chords": {
+    "1": "Ab5",
+    "2": "Ab5",
+    "3": "Ab5",
+    "4": "Ab5",
+    "5": "Ab5",
+    "6": "Ab5",
+    "7": "Ab5",
+    "8": "Cb5",
+    "9": "Ab5",
+    "10": "Ab5",
+    "11": "Db5",
+    "12": "Ab5",
+    "13": "Db",
+    "14": "Fm",
+    "15": "Gb",
+    "16": "Ebm",
+    "17": "Abm6",
+    "18": "Db",
+    "19": "Gb",
+    "20": "Ebm",
+    "21": "Abm6",
+    "22": "Db",
+    "23": "Fm",
+    "24": "Gb",
+    "25": "Ab5",
+    "26": "Ab5",
+    "27": "Ab5",
+    "28": "Ab5",
+    "29": "Ab5",
+    "30": "Ab5",
+    "31": "Ab5",
+    "32": "Cb5",
+    "33": "Ab5",
+    "34": "Ab5",
+    "35": "Db5",
+    "36": "Ab5",
+    "37": "Db",
+    "38": "Fm",
+    "39": "Gb",
+    "40": "Ebm",
+    "41": "Abm6",
+    "42": "Db",
+    "43": "Gb",
+    "44": "Ebm",
+    "45": "Abm6",
+    "46": "Db",
+    "47": "Fm",
+    "48": "Gb",
+    "49": "Ab5",
+    "50": "Ab5",
+    "51": "Ab5",
+    "52": "Ab5",
+    "53": "Ab5",
+    "54": "Ab5",
+    "55": "Ab5",
+    "56": "Ab5",
+    "57": "Ab5",
+    "58": "Ab5",
+    "59": "Ab5",
+    "60": "Ab5",
+    "61": "Ab5",
+    "62": "Ab5",
+    "63": "Fm",
+    "64": "Db",
+    "65": "Ab5",
+    "66": "Ab5",
+    "67": "Ab5",
+    "68": "Ab5",
+    "69": "Ab5",
+    "70": "Abm6",
+    "71": "Db",
+    "72": "Gb",
+    "73": "Ebm",
+    "74": "Abm6",
+    "75": "Db",
+    "76": "Fm",
+    "77": "Gb",
+    "78": "Ab5",
+    "79": "Ab5",
+    "80": "Ab5",
+    "81": "Ab5",
+    "82": "Ab5",
+    "83": "Cb5",
+    "84": "Db5",
+    "85": "Ab5"
+  },
+  "sections": {
+    "Intro": 1,
+    "Verse 1": 5,
+    "Pre-Chorus 1": 13,
+    "Chorus 1": 17,
+    "Riff Return": 25,
+    "Verse 2": 29,
+    "Pre-Chorus 2": 37,
+    "Chorus 2": 41,
+    "Riff Battle": 49,
+    "Quiet Bridge": 61,
+    "Polymetric Rise": 65,
+    "Final Chorus": 70,
+    "Final Riff": 78,
+    "Outro": 82
+  },
+  "markers": {
+    "1": "Intro",
+    "5": "Verse 1",
+    "13": "Pre-Chorus 1",
+    "17": "Chorus 1",
+    "25": "Riff Return",
+    "29": "Verse 2",
+    "37": "Pre-Chorus 2",
+    "41": "Chorus 2",
+    "49": "Riff Battle",
+    "61": "Quiet Bridge",
+    "65": "Polymetric Rise",
+    "70": "Final Chorus",
+    "78": "Final Riff",
+    "82": "Outro"
+  },
+  "anticipated": {
+    "20": "Abm6",
+    "44": "Abm6",
+    "73": "Abm6"
+  },
+  "palettes": {
+    "M": [
+      1,
+      3,
+      6,
+      8,
+      11
+    ],
+    "D": [
+      1,
+      3,
+      5,
+      8,
+      11
+    ],
+    "G": [
+      1,
+      3,
+      6,
+      8,
+      10
+    ]
+  },
+  "chord_info": {
+    "Ab5": {
+      "root": 8,
+      "fifth": 3,
+      "palette": "M",
+      "voicing": [
+        44,
+        51,
+        56
+      ]
+    },
+    "Abm6": {
+      "root": 8,
+      "fifth": 3,
+      "palette": "D",
+      "voicing": [
+        44,
+        51,
+        59
+      ]
+    },
+    "Cb5": {
+      "root": 11,
+      "fifth": 6,
+      "palette": "M",
+      "voicing": [
+        47,
+        54,
+        59
+      ]
+    },
+    "Db5": {
+      "root": 1,
+      "fifth": 8,
+      "palette": "M",
+      "voicing": [
+        49,
+        56,
+        61
+      ]
+    },
+    "Gb5": {
+      "root": 6,
+      "fifth": 1,
+      "palette": "M",
+      "voicing": [
+        54,
+        61,
+        66
+      ]
+    },
+    "Db": {
+      "root": 1,
+      "fifth": 8,
+      "palette": "D",
+      "voicing": [
+        49,
+        56,
+        65
+      ]
+    },
+    "Gb": {
+      "root": 6,
+      "fifth": 1,
+      "palette": "G",
+      "voicing": [
+        49,
+        54,
+        58
+      ]
+    },
+    "Ebm": {
+      "root": 3,
+      "fifth": 10,
+      "palette": "G",
+      "voicing": [
+        51,
+        58,
+        66
+      ]
+    },
+    "Fm": {
+      "root": 5,
+      "fifth": 11,
+      "palette": "D",
+      "voicing": [
+        53,
+        59,
+        65
+      ]
+    }
+  },
+  "lyrics": [
+    {
+      "bar": 5,
+      "start": 15840,
+      "lyric": "A-",
+      "pitch": 56
+    },
+    {
+      "bar": 5,
+      "start": 16320,
+      "lyric": "da",
+      "pitch": 56
+    },
+    {
+      "bar": 5,
+      "start": 16560,
+      "lyric": "pulls",
+      "pitch": 59
+    },
+    {
+      "bar": 5,
+      "start": 16800,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 5,
+      "start": 17280,
+      "lyric": "black",
+      "pitch": 63
+    },
+    {
+      "bar": 5,
+      "start": 17760,
+      "lyric": "wool",
+      "pitch": 61
+    },
+    {
+      "bar": 5,
+      "start": 18240,
+      "lyric": "tight",
+      "pitch": 59
+    },
+    {
+      "bar": 6,
+      "start": 19680,
+      "lyric": "Yu-",
+      "pitch": 63
+    },
+    {
+      "bar": 6,
+      "start": 20160,
+      "lyric": "na",
+      "pitch": 61
+    },
+    {
+      "bar": 6,
+      "start": 20640,
+      "lyric": "threads",
+      "pitch": 59
+    },
+    {
+      "bar": 6,
+      "start": 20880,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 6,
+      "start": 21120,
+      "lyric": "cop-",
+      "pitch": 59
+    },
+    {
+      "bar": 6,
+      "start": 21600,
+      "lyric": "per",
+      "pitch": 56
+    },
+    {
+      "bar": 6,
+      "start": 22080,
+      "lyric": "yarn",
+      "pitch": 56
+    },
+    {
+      "bar": 7,
+      "start": 23280,
+      "lyric": "Each",
+      "pitch": 56
+    },
+    {
+      "bar": 7,
+      "start": 23520,
+      "lyric": "one",
+      "pitch": 59
+    },
+    {
+      "bar": 7,
+      "start": 24000,
+      "lyric": "keeps",
+      "pitch": 63
+    },
+    {
+      "bar": 7,
+      "start": 24480,
+      "lyric": "her",
+      "pitch": 66
+    },
+    {
+      "bar": 7,
+      "start": 24960,
+      "lyric": "half",
+      "pitch": 63
+    },
+    {
+      "bar": 7,
+      "start": 25440,
+      "lyric": "a-",
+      "pitch": 61
+    },
+    {
+      "bar": 7,
+      "start": 25680,
+      "lyric": "part",
+      "pitch": 56
+    },
+    {
+      "bar": 8,
+      "start": 27360,
+      "lyric": "Nei-",
+      "pitch": 59
+    },
+    {
+      "bar": 8,
+      "start": 27840,
+      "lyric": "ther",
+      "pitch": 59
+    },
+    {
+      "bar": 8,
+      "start": 28080,
+      "lyric": "speaks",
+      "pitch": 61
+    },
+    {
+      "bar": 8,
+      "start": 28320,
+      "lyric": "be-",
+      "pitch": 63
+    },
+    {
+      "bar": 8,
+      "start": 28800,
+      "lyric": "side",
+      "pitch": 66
+    },
+    {
+      "bar": 8,
+      "start": 29280,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 8,
+      "start": 29760,
+      "lyric": "fire",
+      "pitch": 59
+    },
+    {
+      "bar": 9,
+      "start": 31200,
+      "lyric": "Af-",
+      "pitch": 56
+    },
+    {
+      "bar": 9,
+      "start": 31680,
+      "lyric": "ter",
+      "pitch": 56
+    },
+    {
+      "bar": 9,
+      "start": 31920,
+      "lyric": "dark",
+      "pitch": 59
+    },
+    {
+      "bar": 9,
+      "start": 32160,
+      "lyric": "they",
+      "pitch": 61
+    },
+    {
+      "bar": 9,
+      "start": 32640,
+      "lyric": "wake",
+      "pitch": 63
+    },
+    {
+      "bar": 9,
+      "start": 33120,
+      "lyric": "a-",
+      "pitch": 61
+    },
+    {
+      "bar": 9,
+      "start": 33600,
+      "lyric": "gain",
+      "pitch": 59
+    },
+    {
+      "bar": 10,
+      "start": 35040,
+      "lyric": "Each",
+      "pitch": 63
+    },
+    {
+      "bar": 10,
+      "start": 35520,
+      "lyric": "un-",
+      "pitch": 61
+    },
+    {
+      "bar": 10,
+      "start": 36000,
+      "lyric": "picks",
+      "pitch": 59
+    },
+    {
+      "bar": 10,
+      "start": 36240,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 10,
+      "start": 36480,
+      "lyric": "oth-",
+      "pitch": 59
+    },
+    {
+      "bar": 10,
+      "start": 36960,
+      "lyric": "er's",
+      "pitch": 56
+    },
+    {
+      "bar": 10,
+      "start": 37440,
+      "lyric": "row",
+      "pitch": 56
+    },
+    {
+      "bar": 11,
+      "start": 38880,
+      "lyric": "Half",
+      "pitch": 61
+    },
+    {
+      "bar": 11,
+      "start": 39360,
+      "lyric": "a",
+      "pitch": 63
+    },
+    {
+      "bar": 11,
+      "start": 39840,
+      "lyric": "tap-",
+      "pitch": 63
+    },
+    {
+      "bar": 11,
+      "start": 40080,
+      "lyric": "es-",
+      "pitch": 61
+    },
+    {
+      "bar": 11,
+      "start": 40320,
+      "lyric": "try",
+      "pitch": 56
+    },
+    {
+      "bar": 11,
+      "start": 40800,
+      "lyric": "re-",
+      "pitch": 59
+    },
+    {
+      "bar": 11,
+      "start": 41280,
+      "lyric": "mains",
+      "pitch": 61
+    },
+    {
+      "bar": 12,
+      "start": 42720,
+      "lyric": "Win-",
+      "pitch": 59
+    },
+    {
+      "bar": 12,
+      "start": 43200,
+      "lyric": "ter",
+      "pitch": 61
+    },
+    {
+      "bar": 12,
+      "start": 43680,
+      "lyric": "knocks",
+      "pitch": 63
+    },
+    {
+      "bar": 12,
+      "start": 44160,
+      "lyric": "up-",
+      "pitch": 61
+    },
+    {
+      "bar": 12,
+      "start": 44400,
+      "lyric": "on",
+      "pitch": 59
+    },
+    {
+      "bar": 12,
+      "start": 44640,
+      "lyric": "the",
+      "pitch": 56
+    },
+    {
+      "bar": 12,
+      "start": 45120,
+      "lyric": "door",
+      "pitch": 56
+    },
+    {
+      "bar": 13,
+      "start": 46080,
+      "lyric": "Thun-",
+      "pitch": 61
+    },
+    {
+      "bar": 13,
+      "start": 46560,
+      "lyric": "der",
+      "pitch": 61
+    },
+    {
+      "bar": 13,
+      "start": 47040,
+      "lyric": "splits",
+      "pitch": 65
+    },
+    {
+      "bar": 13,
+      "start": 47520,
+      "lyric": "the",
+      "pitch": 65
+    },
+    {
+      "bar": 13,
+      "start": 48000,
+      "lyric": "ce-",
+      "pitch": 68
+    },
+    {
+      "bar": 13,
+      "start": 48720,
+      "lyric": "dar",
+      "pitch": 65
+    },
+    {
+      "bar": 13,
+      "start": 48960,
+      "lyric": "beam",
+      "pitch": 63
+    },
+    {
+      "bar": 14,
+      "start": 49920,
+      "lyric": "Rain",
+      "pitch": 65
+    },
+    {
+      "bar": 14,
+      "start": 50400,
+      "lyric": "comes",
+      "pitch": 65
+    },
+    {
+      "bar": 14,
+      "start": 50880,
+      "lyric": "down",
+      "pitch": 68
+    },
+    {
+      "bar": 14,
+      "start": 51360,
+      "lyric": "up-",
+      "pitch": 68
+    },
+    {
+      "bar": 14,
+      "start": 51840,
+      "lyric": "on",
+      "pitch": 65
+    },
+    {
+      "bar": 14,
+      "start": 52320,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 14,
+      "start": 52800,
+      "lyric": "floor",
+      "pitch": 59
+    },
+    {
+      "bar": 15,
+      "start": 53760,
+      "lyric": "Chil-",
+      "pitch": 58
+    },
+    {
+      "bar": 15,
+      "start": 54240,
+      "lyric": "dren",
+      "pitch": 61
+    },
+    {
+      "bar": 15,
+      "start": 54720,
+      "lyric": "run",
+      "pitch": 63
+    },
+    {
+      "bar": 15,
+      "start": 55200,
+      "lyric": "in",
+      "pitch": 66
+    },
+    {
+      "bar": 15,
+      "start": 55680,
+      "lyric": "from",
+      "pitch": 63
+    },
+    {
+      "bar": 15,
+      "start": 56400,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 15,
+      "start": 56640,
+      "lyric": "square",
+      "pitch": 58
+    },
+    {
+      "bar": 16,
+      "start": 57600,
+      "lyric": "Who",
+      "pitch": 63
+    },
+    {
+      "bar": 16,
+      "start": 58080,
+      "lyric": "will",
+      "pitch": 63
+    },
+    {
+      "bar": 16,
+      "start": 58560,
+      "lyric": "close",
+      "pitch": 66
+    },
+    {
+      "bar": 16,
+      "start": 59040,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 16,
+      "start": 59520,
+      "lyric": "bro-",
+      "pitch": 66
+    },
+    {
+      "bar": 16,
+      "start": 60240,
+      "lyric": "ken",
+      "pitch": 66
+    },
+    {
+      "bar": 16,
+      "start": 60480,
+      "lyric": "door",
+      "pitch": 63
+    },
+    {
+      "bar": 17,
+      "start": 61920,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 17,
+      "start": 62400,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 17,
+      "start": 62880,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 17,
+      "start": 63600,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 17,
+      "start": 63840,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 17,
+      "start": 64320,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 18,
+      "start": 65760,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 18,
+      "start": 66240,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 18,
+      "start": 66720,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 18,
+      "start": 67440,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 18,
+      "start": 67680,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 18,
+      "start": 68160,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 19,
+      "start": 69360,
+      "lyric": "Cross",
+      "pitch": 61
+    },
+    {
+      "bar": 19,
+      "start": 69600,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 19,
+      "start": 70080,
+      "lyric": "threads",
+      "pitch": 66
+    },
+    {
+      "bar": 19,
+      "start": 70800,
+      "lyric": "a-",
+      "pitch": 63
+    },
+    {
+      "bar": 19,
+      "start": 71040,
+      "lyric": "bove",
+      "pitch": 61
+    },
+    {
+      "bar": 19,
+      "start": 72000,
+      "lyric": "us",
+      "pitch": 58
+    },
+    {
+      "bar": 20,
+      "start": 73440,
+      "lyric": "Shel-",
+      "pitch": 63
+    },
+    {
+      "bar": 20,
+      "start": 74160,
+      "lyric": "ter",
+      "pitch": 61
+    },
+    {
+      "bar": 20,
+      "start": 74400,
+      "lyric": "from",
+      "pitch": 58
+    },
+    {
+      "bar": 20,
+      "start": 74880,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 20,
+      "start": 75360,
+      "lyric": "rain",
+      "pitch": 63
+    },
+    {
+      "bar": 21,
+      "start": 77280,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 21,
+      "start": 77760,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 21,
+      "start": 78240,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 21,
+      "start": 78960,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 21,
+      "start": 79200,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 21,
+      "start": 79680,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 22,
+      "start": 81120,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 22,
+      "start": 81600,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 22,
+      "start": 82080,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 22,
+      "start": 82800,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 22,
+      "start": 83040,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 22,
+      "start": 83520,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 23,
+      "start": 84960,
+      "lyric": "Lift",
+      "pitch": 65
+    },
+    {
+      "bar": 23,
+      "start": 85440,
+      "lyric": "the",
+      "pitch": 68
+    },
+    {
+      "bar": 23,
+      "start": 85920,
+      "lyric": "heav-",
+      "pitch": 68
+    },
+    {
+      "bar": 23,
+      "start": 86400,
+      "lyric": "y",
+      "pitch": 65
+    },
+    {
+      "bar": 23,
+      "start": 86880,
+      "lyric": "cloth",
+      "pitch": 59
+    },
+    {
+      "bar": 24,
+      "start": 88800,
+      "lyric": "Two",
+      "pitch": 66
+    },
+    {
+      "bar": 24,
+      "start": 89280,
+      "lyric": "hands",
+      "pitch": 63
+    },
+    {
+      "bar": 24,
+      "start": 89760,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 24,
+      "start": 90480,
+      "lyric": "as",
+      "pitch": 63
+    },
+    {
+      "bar": 24,
+      "start": 90720,
+      "lyric": "one",
+      "pitch": 61
+    },
+    {
+      "bar": 29,
+      "start": 108000,
+      "lyric": "A-",
+      "pitch": 56
+    },
+    {
+      "bar": 29,
+      "start": 108480,
+      "lyric": "da",
+      "pitch": 56
+    },
+    {
+      "bar": 29,
+      "start": 108720,
+      "lyric": "throws",
+      "pitch": 59
+    },
+    {
+      "bar": 29,
+      "start": 108960,
+      "lyric": "her",
+      "pitch": 61
+    },
+    {
+      "bar": 29,
+      "start": 109440,
+      "lyric": "shut-",
+      "pitch": 63
+    },
+    {
+      "bar": 29,
+      "start": 109920,
+      "lyric": "tle",
+      "pitch": 61
+    },
+    {
+      "bar": 29,
+      "start": 110400,
+      "lyric": "down",
+      "pitch": 59
+    },
+    {
+      "bar": 30,
+      "start": 111840,
+      "lyric": "Yu-",
+      "pitch": 63
+    },
+    {
+      "bar": 30,
+      "start": 112320,
+      "lyric": "na",
+      "pitch": 61
+    },
+    {
+      "bar": 30,
+      "start": 112800,
+      "lyric": "holds",
+      "pitch": 59
+    },
+    {
+      "bar": 30,
+      "start": 113040,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 30,
+      "start": 113280,
+      "lyric": "fall-",
+      "pitch": 59
+    },
+    {
+      "bar": 30,
+      "start": 113760,
+      "lyric": "en",
+      "pitch": 56
+    },
+    {
+      "bar": 30,
+      "start": 114240,
+      "lyric": "beam",
+      "pitch": 56
+    },
+    {
+      "bar": 31,
+      "start": 115440,
+      "lyric": "Take",
+      "pitch": 56
+    },
+    {
+      "bar": 31,
+      "start": 115680,
+      "lyric": "my",
+      "pitch": 59
+    },
+    {
+      "bar": 31,
+      "start": 116160,
+      "lyric": "cor-",
+      "pitch": 63
+    },
+    {
+      "bar": 31,
+      "start": 116640,
+      "lyric": "ner",
+      "pitch": 66
+    },
+    {
+      "bar": 31,
+      "start": 117120,
+      "lyric": "Yu-",
+      "pitch": 63
+    },
+    {
+      "bar": 31,
+      "start": 117600,
+      "lyric": "na",
+      "pitch": 61
+    },
+    {
+      "bar": 31,
+      "start": 117840,
+      "lyric": "shouts",
+      "pitch": 56
+    },
+    {
+      "bar": 32,
+      "start": 119520,
+      "lyric": "A-",
+      "pitch": 59
+    },
+    {
+      "bar": 32,
+      "start": 120000,
+      "lyric": "da",
+      "pitch": 59
+    },
+    {
+      "bar": 32,
+      "start": 120240,
+      "lyric": "turns",
+      "pitch": 61
+    },
+    {
+      "bar": 32,
+      "start": 120480,
+      "lyric": "a-",
+      "pitch": 63
+    },
+    {
+      "bar": 32,
+      "start": 120960,
+      "lyric": "way",
+      "pitch": 66
+    },
+    {
+      "bar": 32,
+      "start": 121440,
+      "lyric": "in",
+      "pitch": 63
+    },
+    {
+      "bar": 32,
+      "start": 121920,
+      "lyric": "rage",
+      "pitch": 59
+    },
+    {
+      "bar": 33,
+      "start": 123120,
+      "lyric": "Wa-",
+      "pitch": 56
+    },
+    {
+      "bar": 33,
+      "start": 123360,
+      "lyric": "ter",
+      "pitch": 59
+    },
+    {
+      "bar": 33,
+      "start": 123840,
+      "lyric": "soaks",
+      "pitch": 63
+    },
+    {
+      "bar": 33,
+      "start": 124320,
+      "lyric": "the",
+      "pitch": 66
+    },
+    {
+      "bar": 33,
+      "start": 124800,
+      "lyric": "cop-",
+      "pitch": 63
+    },
+    {
+      "bar": 33,
+      "start": 125280,
+      "lyric": "per",
+      "pitch": 61
+    },
+    {
+      "bar": 33,
+      "start": 125520,
+      "lyric": "yarn",
+      "pitch": 56
+    },
+    {
+      "bar": 34,
+      "start": 127200,
+      "lyric": "Chil-",
+      "pitch": 63
+    },
+    {
+      "bar": 34,
+      "start": 127680,
+      "lyric": "dren",
+      "pitch": 61
+    },
+    {
+      "bar": 34,
+      "start": 128160,
+      "lyric": "hud-",
+      "pitch": 59
+    },
+    {
+      "bar": 34,
+      "start": 128400,
+      "lyric": "dle",
+      "pitch": 61
+    },
+    {
+      "bar": 34,
+      "start": 128640,
+      "lyric": "by",
+      "pitch": 59
+    },
+    {
+      "bar": 34,
+      "start": 129120,
+      "lyric": "the",
+      "pitch": 56
+    },
+    {
+      "bar": 34,
+      "start": 129600,
+      "lyric": "wall",
+      "pitch": 56
+    },
+    {
+      "bar": 35,
+      "start": 131040,
+      "lyric": "Both",
+      "pitch": 61
+    },
+    {
+      "bar": 35,
+      "start": 131520,
+      "lyric": "re-",
+      "pitch": 63
+    },
+    {
+      "bar": 35,
+      "start": 132000,
+      "lyric": "mem-",
+      "pitch": 63
+    },
+    {
+      "bar": 35,
+      "start": 132240,
+      "lyric": "ber",
+      "pitch": 61
+    },
+    {
+      "bar": 35,
+      "start": 132480,
+      "lyric": "fa-",
+      "pitch": 56
+    },
+    {
+      "bar": 35,
+      "start": 132960,
+      "lyric": "ther's",
+      "pitch": 59
+    },
+    {
+      "bar": 35,
+      "start": 133440,
+      "lyric": "hands",
+      "pitch": 61
+    },
+    {
+      "bar": 36,
+      "start": 134880,
+      "lyric": "Nei-",
+      "pitch": 59
+    },
+    {
+      "bar": 36,
+      "start": 135360,
+      "lyric": "ther",
+      "pitch": 61
+    },
+    {
+      "bar": 36,
+      "start": 135840,
+      "lyric": "one",
+      "pitch": 63
+    },
+    {
+      "bar": 36,
+      "start": 136320,
+      "lyric": "can",
+      "pitch": 61
+    },
+    {
+      "bar": 36,
+      "start": 136560,
+      "lyric": "lift",
+      "pitch": 59
+    },
+    {
+      "bar": 36,
+      "start": 136800,
+      "lyric": "a-",
+      "pitch": 56
+    },
+    {
+      "bar": 36,
+      "start": 137280,
+      "lyric": "lone",
+      "pitch": 56
+    },
+    {
+      "bar": 37,
+      "start": 138240,
+      "lyric": "Snow",
+      "pitch": 61
+    },
+    {
+      "bar": 37,
+      "start": 138720,
+      "lyric": "blows",
+      "pitch": 61
+    },
+    {
+      "bar": 37,
+      "start": 139200,
+      "lyric": "through",
+      "pitch": 65
+    },
+    {
+      "bar": 37,
+      "start": 139680,
+      "lyric": "the",
+      "pitch": 65
+    },
+    {
+      "bar": 37,
+      "start": 140160,
+      "lyric": "gap",
+      "pitch": 68
+    },
+    {
+      "bar": 37,
+      "start": 140880,
+      "lyric": "a-",
+      "pitch": 65
+    },
+    {
+      "bar": 37,
+      "start": 141120,
+      "lyric": "bove",
+      "pitch": 63
+    },
+    {
+      "bar": 38,
+      "start": 142080,
+      "lyric": "Neigh-",
+      "pitch": 65
+    },
+    {
+      "bar": 38,
+      "start": 142560,
+      "lyric": "bors",
+      "pitch": 65
+    },
+    {
+      "bar": 38,
+      "start": 143040,
+      "lyric": "crowd",
+      "pitch": 68
+    },
+    {
+      "bar": 38,
+      "start": 143520,
+      "lyric": "be-",
+      "pitch": 68
+    },
+    {
+      "bar": 38,
+      "start": 144000,
+      "lyric": "neath",
+      "pitch": 65
+    },
+    {
+      "bar": 38,
+      "start": 144480,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 38,
+      "start": 144960,
+      "lyric": "loom",
+      "pitch": 59
+    },
+    {
+      "bar": 39,
+      "start": 145920,
+      "lyric": "Yours",
+      "pitch": 58
+    },
+    {
+      "bar": 39,
+      "start": 146400,
+      "lyric": "or",
+      "pitch": 61
+    },
+    {
+      "bar": 39,
+      "start": 146880,
+      "lyric": "mine",
+      "pitch": 63
+    },
+    {
+      "bar": 39,
+      "start": 147360,
+      "lyric": "their",
+      "pitch": 66
+    },
+    {
+      "bar": 39,
+      "start": 147840,
+      "lyric": "voic-",
+      "pitch": 63
+    },
+    {
+      "bar": 39,
+      "start": 148560,
+      "lyric": "es",
+      "pitch": 61
+    },
+    {
+      "bar": 39,
+      "start": 148800,
+      "lyric": "rise",
+      "pitch": 58
+    },
+    {
+      "bar": 40,
+      "start": 149760,
+      "lyric": "Nei-",
+      "pitch": 63
+    },
+    {
+      "bar": 40,
+      "start": 150240,
+      "lyric": "ther",
+      "pitch": 63
+    },
+    {
+      "bar": 40,
+      "start": 150720,
+      "lyric": "sis-",
+      "pitch": 66
+    },
+    {
+      "bar": 40,
+      "start": 151200,
+      "lyric": "ter",
+      "pitch": 63
+    },
+    {
+      "bar": 40,
+      "start": 151680,
+      "lyric": "will",
+      "pitch": 66
+    },
+    {
+      "bar": 40,
+      "start": 152400,
+      "lyric": "give",
+      "pitch": 66
+    },
+    {
+      "bar": 40,
+      "start": 152640,
+      "lyric": "in",
+      "pitch": 63
+    },
+    {
+      "bar": 41,
+      "start": 154080,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 41,
+      "start": 154560,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 41,
+      "start": 155040,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 41,
+      "start": 155760,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 41,
+      "start": 156000,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 41,
+      "start": 156480,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 42,
+      "start": 157920,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 42,
+      "start": 158400,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 42,
+      "start": 158880,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 42,
+      "start": 159600,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 42,
+      "start": 159840,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 42,
+      "start": 160320,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 43,
+      "start": 161520,
+      "lyric": "Cross",
+      "pitch": 61
+    },
+    {
+      "bar": 43,
+      "start": 161760,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 43,
+      "start": 162240,
+      "lyric": "threads",
+      "pitch": 66
+    },
+    {
+      "bar": 43,
+      "start": 162960,
+      "lyric": "a-",
+      "pitch": 63
+    },
+    {
+      "bar": 43,
+      "start": 163200,
+      "lyric": "bove",
+      "pitch": 61
+    },
+    {
+      "bar": 43,
+      "start": 164160,
+      "lyric": "us",
+      "pitch": 58
+    },
+    {
+      "bar": 44,
+      "start": 165600,
+      "lyric": "Shel-",
+      "pitch": 63
+    },
+    {
+      "bar": 44,
+      "start": 166320,
+      "lyric": "ter",
+      "pitch": 61
+    },
+    {
+      "bar": 44,
+      "start": 166560,
+      "lyric": "from",
+      "pitch": 58
+    },
+    {
+      "bar": 44,
+      "start": 167040,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 44,
+      "start": 167520,
+      "lyric": "rain",
+      "pitch": 63
+    },
+    {
+      "bar": 45,
+      "start": 169440,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 45,
+      "start": 169920,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 45,
+      "start": 170400,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 45,
+      "start": 171120,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 45,
+      "start": 171360,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 45,
+      "start": 171840,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 46,
+      "start": 173280,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 46,
+      "start": 173760,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 46,
+      "start": 174240,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 46,
+      "start": 174960,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 46,
+      "start": 175200,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 46,
+      "start": 175680,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 47,
+      "start": 177120,
+      "lyric": "Lift",
+      "pitch": 65
+    },
+    {
+      "bar": 47,
+      "start": 177600,
+      "lyric": "the",
+      "pitch": 68
+    },
+    {
+      "bar": 47,
+      "start": 178080,
+      "lyric": "heav-",
+      "pitch": 68
+    },
+    {
+      "bar": 47,
+      "start": 178560,
+      "lyric": "y",
+      "pitch": 65
+    },
+    {
+      "bar": 47,
+      "start": 179040,
+      "lyric": "cloth",
+      "pitch": 59
+    },
+    {
+      "bar": 48,
+      "start": 180960,
+      "lyric": "Two",
+      "pitch": 66
+    },
+    {
+      "bar": 48,
+      "start": 181440,
+      "lyric": "hands",
+      "pitch": 63
+    },
+    {
+      "bar": 48,
+      "start": 181920,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 48,
+      "start": 182640,
+      "lyric": "as",
+      "pitch": 63
+    },
+    {
+      "bar": 48,
+      "start": 182880,
+      "lyric": "one",
+      "pitch": 61
+    },
+    {
+      "bar": 63,
+      "start": 238080,
+      "lyric": "Our",
+      "pitch": 65
+    },
+    {
+      "bar": 63,
+      "start": 238720,
+      "lyric": "fa-",
+      "pitch": 68
+    },
+    {
+      "bar": 63,
+      "start": 239360,
+      "lyric": "ther",
+      "pitch": 65
+    },
+    {
+      "bar": 63,
+      "start": 240000,
+      "lyric": "hummed",
+      "pitch": 63
+    },
+    {
+      "bar": 63,
+      "start": 240640,
+      "lyric": "this",
+      "pitch": 61
+    },
+    {
+      "bar": 63,
+      "start": 241280,
+      "lyric": "tune",
+      "pitch": 59
+    },
+    {
+      "bar": 64,
+      "start": 241920,
+      "lyric": "Now",
+      "pitch": 61
+    },
+    {
+      "bar": 64,
+      "start": 242560,
+      "lyric": "sing",
+      "pitch": 63
+    },
+    {
+      "bar": 64,
+      "start": 243200,
+      "lyric": "it",
+      "pitch": 65
+    },
+    {
+      "bar": 64,
+      "start": 243840,
+      "lyric": "back",
+      "pitch": 68
+    },
+    {
+      "bar": 64,
+      "start": 244480,
+      "lyric": "to",
+      "pitch": 65
+    },
+    {
+      "bar": 64,
+      "start": 245120,
+      "lyric": "me",
+      "pitch": 63
+    },
+    {
+      "bar": 70,
+      "start": 265440,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 70,
+      "start": 265920,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 70,
+      "start": 266400,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 70,
+      "start": 267120,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 70,
+      "start": 267360,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 70,
+      "start": 267840,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 71,
+      "start": 269280,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 71,
+      "start": 269760,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 71,
+      "start": 270240,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 71,
+      "start": 270960,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 71,
+      "start": 271200,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 71,
+      "start": 271680,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 72,
+      "start": 272880,
+      "lyric": "Cross",
+      "pitch": 61
+    },
+    {
+      "bar": 72,
+      "start": 273120,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 72,
+      "start": 273600,
+      "lyric": "threads",
+      "pitch": 66
+    },
+    {
+      "bar": 72,
+      "start": 274320,
+      "lyric": "a-",
+      "pitch": 63
+    },
+    {
+      "bar": 72,
+      "start": 274560,
+      "lyric": "bove",
+      "pitch": 61
+    },
+    {
+      "bar": 72,
+      "start": 275520,
+      "lyric": "us",
+      "pitch": 58
+    },
+    {
+      "bar": 73,
+      "start": 276960,
+      "lyric": "Shel-",
+      "pitch": 58
+    },
+    {
+      "bar": 73,
+      "start": 277680,
+      "lyric": "ter",
+      "pitch": 61
+    },
+    {
+      "bar": 73,
+      "start": 277920,
+      "lyric": "for",
+      "pitch": 63
+    },
+    {
+      "bar": 73,
+      "start": 278400,
+      "lyric": "us",
+      "pitch": 66
+    },
+    {
+      "bar": 73,
+      "start": 278880,
+      "lyric": "all",
+      "pitch": 63
+    },
+    {
+      "bar": 74,
+      "start": 280800,
+      "lyric": "Pull",
+      "pitch": 59
+    },
+    {
+      "bar": 74,
+      "start": 281280,
+      "lyric": "the",
+      "pitch": 63
+    },
+    {
+      "bar": 74,
+      "start": 281760,
+      "lyric": "thread",
+      "pitch": 63
+    },
+    {
+      "bar": 74,
+      "start": 282480,
+      "lyric": "hold",
+      "pitch": 61
+    },
+    {
+      "bar": 74,
+      "start": 282720,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 74,
+      "start": 283200,
+      "lyric": "line",
+      "pitch": 56
+    },
+    {
+      "bar": 75,
+      "start": 284640,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 75,
+      "start": 285120,
+      "lyric": "hands",
+      "pitch": 65
+    },
+    {
+      "bar": 75,
+      "start": 285600,
+      "lyric": "weave",
+      "pitch": 65
+    },
+    {
+      "bar": 75,
+      "start": 286320,
+      "lyric": "through",
+      "pitch": 63
+    },
+    {
+      "bar": 75,
+      "start": 286560,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 75,
+      "start": 287040,
+      "lyric": "night",
+      "pitch": 56
+    },
+    {
+      "bar": 76,
+      "start": 288480,
+      "lyric": "Lift",
+      "pitch": 65
+    },
+    {
+      "bar": 76,
+      "start": 288960,
+      "lyric": "the",
+      "pitch": 68
+    },
+    {
+      "bar": 76,
+      "start": 289440,
+      "lyric": "heav-",
+      "pitch": 68
+    },
+    {
+      "bar": 76,
+      "start": 289920,
+      "lyric": "y",
+      "pitch": 65
+    },
+    {
+      "bar": 76,
+      "start": 290400,
+      "lyric": "cloth",
+      "pitch": 59
+    },
+    {
+      "bar": 77,
+      "start": 292320,
+      "lyric": "Both",
+      "pitch": 63
+    },
+    {
+      "bar": 77,
+      "start": 292800,
+      "lyric": "our",
+      "pitch": 66
+    },
+    {
+      "bar": 77,
+      "start": 293280,
+      "lyric": "names",
+      "pitch": 63
+    },
+    {
+      "bar": 77,
+      "start": 294000,
+      "lyric": "will",
+      "pitch": 61
+    },
+    {
+      "bar": 77,
+      "start": 294240,
+      "lyric": "stay",
+      "pitch": 58
+    },
+    {
+      "bar": 84,
+      "start": 319200,
+      "lyric": "Two",
+      "pitch": 61
+    },
+    {
+      "bar": 84,
+      "start": 319680,
+      "lyric": "names",
+      "pitch": 63
+    },
+    {
+      "bar": 84,
+      "start": 320160,
+      "lyric": "on",
+      "pitch": 59
+    },
+    {
+      "bar": 84,
+      "start": 320880,
+      "lyric": "the",
+      "pitch": 61
+    },
+    {
+      "bar": 84,
+      "start": 321120,
+      "lyric": "loom",
+      "pitch": 56
+    },
+    {
+      "bar": 85,
+      "start": 323520,
+      "lyric": "Hold",
+      "pitch": 59
+    },
+    {
+      "bar": 85,
+      "start": 324480,
+      "lyric": "the",
+      "pitch": 59
+    },
+    {
+      "bar": 85,
+      "start": 324960,
+      "lyric": "line",
+      "pitch": 56
+    }
+  ]
+}
